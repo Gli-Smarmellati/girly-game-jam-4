@@ -1,0 +1,27 @@
+using UnityEngine;
+
+#ROOTNAMESPACEBEGIN#
+    public class #SCRIPTNAME#
+    {
+        #region Public Variables
+        #endregion
+
+        #region Private Variables
+        #endregion
+
+        #region Properties
+        #endregion
+
+        #region Constructors
+        #endregion
+
+        #region Public Methods
+        #endregion
+
+        #region Private Methods
+        #endregion
+
+        #region Event Methods
+        #endregion
+    }
+#ROOTNAMESPACEEND#
