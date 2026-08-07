@@ -1,3 +1,4 @@
+using Runtime.Audio;
 using SmartUI.Runtime.UI.Components;
 using UnityEngine;
 
@@ -10,12 +11,6 @@ namespace Runtime.UI.Pages {
         [SerializeField] private UiSlider m_MainVolumeSlider;
         [SerializeField] private UiSlider m_MusicVolumeSlider;
         [SerializeField] private UiSlider m_SfxVolumeSlider;
-        #endregion
-
-        #region Private Variables
-        #endregion
-
-        #region Properties
         #endregion
 
         #region Behaviour Callbacks
@@ -34,16 +29,10 @@ namespace Runtime.UI.Pages {
         {
             base.OnEnable();
 
-            // m_MainVolumeSlider.SetValueSilently(AudioManager.Singleton.GetBusVolume(Bus.Main));
-            // m_MusicVolumeSlider.SetValueSilently(AudioManager.Singleton.GetBusVolume(Bus.Music));
-            // m_SfxVolumeSlider.SetValueSilently(AudioManager.Singleton.GetBusVolume(Bus.SFX));
+            m_MainVolumeSlider.SetValueSilently(AudioManager.Singleton.GetBusVolume(Bus.Main));
+            m_MusicVolumeSlider.SetValueSilently(AudioManager.Singleton.GetBusVolume(Bus.Music));
+            m_SfxVolumeSlider.SetValueSilently(AudioManager.Singleton.GetBusVolume(Bus.SFX));
         }
-        #endregion
-
-        #region Public Methods
-        #endregion
-
-        #region Private Methods
         #endregion
 
         #region Event Methods
@@ -52,7 +41,7 @@ namespace Runtime.UI.Pages {
             if (silent)
                 return;
 
-            // AudioManager.Singleton.SetBusVolume(value, Bus.Main);
+            AudioManager.Singleton.SetBusVolume(value);
         }
 
         private void OnMusicVolumeChanged(UiSlider caller, float value, bool silent)
@@ -60,7 +49,7 @@ namespace Runtime.UI.Pages {
             if (silent)
                 return;
 
-            // AudioManager.Singleton.SetBusVolume(value, Bus.Music);
+            AudioManager.Singleton.SetBusVolume(value, Bus.Music);
         }
 
         private void OnSfxVolumeChanged(UiSlider caller, float value, bool silent)
@@ -68,7 +57,7 @@ namespace Runtime.UI.Pages {
             if (silent)
                 return;
 
-            // AudioManager.Singleton.SetBusVolume(value, Bus.SFX);
+            AudioManager.Singleton.SetBusVolume(value, Bus.SFX);
         }
         #endregion
     }
