@@ -9,28 +9,46 @@ namespace Runtime
         [SerializeField] private float jumpHeight = 2f;
         [SerializeField] private InputActionAsset inputActions;
 
+        [SerializeField] private float coyoteTime = 0.2f;
+        [SerializeField] private float inputBuffer = 0.2f;
+
         private Vector2 velocity;
+
         private InputAction moveAction;
         private InputAction jumpAction;
+
         private Rigidbody2D rb;
         private SpriteRenderer sprite;
 
         private bool onGround = true;
- 
 
-        void Awake()
+        private float coyoteTimer;
+        private float inputTimer;
+
+        private void Awake()
         {
             rb = GetComponent<Rigidbody2D>();
             sprite = GetComponent<SpriteRenderer>();
 
-            velocity = new Vector2(0, 0);
-            
             moveAction = inputActions.FindAction("Player/Move");
+            jumpAction = inputActions.FindAction("Player/Jump");
+
             moveAction.performed += OnMove;
             moveAction.canceled += OnMove;
 
-            jumpAction = inputActions.FindAction("Player/Jump");
             jumpAction.performed += OnJump;
+        }
+
+        private void OnEnable()
+        {
+            moveAction.Enable();
+            jumpAction.Enable();
+        }
+
+        private void OnDisable()
+        {
+            moveAction.Disable();
+            jumpAction.Disable();
         }
 
         private void OnMove(InputAction.CallbackContext context)
@@ -40,21 +58,51 @@ namespace Runtime
 
         private void OnJump(InputAction.CallbackContext context)
         {
+            inputTimer = inputBuffer;
+        }
+
+        private void FixedUpdate()
+        {
+            rb.linearVelocity = new Vector2(
+                velocity.x * speed,
+                rb.linearVelocity.y
+            );
+
+            if (velocity.x > 0)
+            {
+                sprite.flipX = false;
+            }
+            else if (velocity.x < 0)
+            {
+                sprite.flipX = true;
+            }
+
             if (onGround)
+            {
+                coyoteTimer = coyoteTime;
+            }
+            else
+            {
+                coyoteTimer -= Time.fixedDeltaTime;
+            }
+
+            inputTimer -= Time.fixedDeltaTime;
+
+            OnJumpBuffer();
+        }
+
+        private void OnJumpBuffer()
+        {
+            if (inputTimer > 0 && coyoteTimer > 0)
             {
                 rb.linearVelocity = new Vector2(
                     rb.linearVelocity.x,
                     jumpHeight
                 );
 
-                onGround = false;
+                inputTimer = 0;
+                coyoteTimer = 0;
             }
-        }
-
-        private void FixedUpdate()
-        {
-            if (velocity.x > 0) { sprite.flipX = false; } else { sprite.flipX = true; }
-            rb.linearVelocity = new Vector2(velocity.x * speed, rb.linearVelocity.y );
         }
 
         private void OnCollisionEnter2D(Collision2D collision)
@@ -72,6 +120,5 @@ namespace Runtime
                 onGround = false;
             }
         }
-
     }
 }
