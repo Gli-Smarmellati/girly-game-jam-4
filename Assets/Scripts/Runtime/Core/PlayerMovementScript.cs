@@ -42,21 +42,19 @@ namespace Runtime
         {
             if (onGround)
             {
-                rb.linearVelocity = new Vector2(velocity.x * speed, jumpHeight);
+                rb.linearVelocity = new Vector2(
+                    rb.linearVelocity.x,
+                    jumpHeight
+                );
+
                 onGround = false;
             }
         }
 
-        void Update()
+        private void FixedUpdate()
         {
-            if(velocity.x > 0)
-            {
-                sprite.flipX = false;
-            } else
-            {
-                sprite.flipX = true;
-            }
-            rb.linearVelocity = new Vector2(velocity.x * speed, rb.linearVelocityY);
+            if (velocity.x > 0) { sprite.flipX = false; } else { sprite.flipX = true; }
+            rb.linearVelocity = new Vector2(velocity.x * speed, rb.linearVelocity.y );
         }
 
         private void OnCollisionEnter2D(Collision2D collision)
@@ -64,6 +62,14 @@ namespace Runtime
             if (collision.gameObject.CompareTag("Ground"))
             {
                 onGround = true;
+            }
+        }
+
+        private void OnCollisionExit2D(Collision2D collision)
+        {
+            if (collision.gameObject.CompareTag("Ground"))
+            {
+                onGround = false;
             }
         }
 
