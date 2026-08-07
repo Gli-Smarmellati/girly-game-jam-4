@@ -61,3 +61,6 @@
 *.bin filter=lfs diff=lfs merge=lfs -text
 **/*.framework/* filter=lfs diff=lfs merge=lfs -text
 **/*.framework/*.meta filter=text diff=text merge=text text
+#FMOD
+Assets/Plugins/FMOD/**/*.bundle text eol=lf
+Assets/Plugins/FMOD/**/Info.plist text eol=lf
