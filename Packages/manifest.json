@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "com.itstheconnection.combatsystem": "https://www.gitlab.com/untold/combat-system.git",
     "com.itstheconnection.izinspector": "https://www.gitlab.com/untold/izinspector.git",
     "com.itstheconnection.scriptedstatemachine": "https://www.gitlab.com/untold/scripted-state-machine.git",
     "com.itstheconnection.smart-ui": "https://www.gitlab.com/untold/unity-smart-ui.git",

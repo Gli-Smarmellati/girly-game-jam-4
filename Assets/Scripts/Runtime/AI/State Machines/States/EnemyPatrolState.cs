@@ -15,14 +15,14 @@ namespace Runtime.AI.StateMachines
         #region Private Variables
         private int _direction = 1;
 
-        private static readonly int AnimState_Run = Animator.StringToHash("Run");
+        private static readonly int AnimState_Walk = Animator.StringToHash("Walk");
         #endregion
 
         #region Overrides
         protected override void OnEnable()
         {
             var anim = Context.Animator;
-            anim.Play(AnimState_Run);
+            anim.Play(AnimState_Walk);
 
             if (m_EscapeOnReachEnd)
                 _direction *= -1;
@@ -40,7 +40,7 @@ namespace Runtime.AI.StateMachines
             var body = Context.Body;
 
             var nextPosition = body.position + _direction * m_MoveSpeed * Time.fixedDeltaTime * Vector2.right;
-            if (nextPosition.x < min.x || nextPosition.x > max.x)
+            if ((nextPosition.x < min.x && _direction < 0) || (nextPosition.x > max.x && _direction > 0))
             {
                 if (m_EscapeOnReachEnd)
                     Escape(); // Move to idle if present

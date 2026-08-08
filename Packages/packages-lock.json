@@ -1,5 +1,12 @@
 {
   "dependencies": {
+    "com.itstheconnection.combatsystem": {
+      "version": "https://www.gitlab.com/untold/combat-system.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "d9bc8c685a1d85fd10e3fdf03acf6d90c6b77211"
+    },
     "com.itstheconnection.izinspector": {
       "version": "https://www.gitlab.com/untold/izinspector.git",
       "depth": 0,

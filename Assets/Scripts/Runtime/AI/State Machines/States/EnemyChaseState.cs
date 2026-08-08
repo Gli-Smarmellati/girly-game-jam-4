@@ -8,13 +8,13 @@ namespace Runtime.AI.StateMachines {
     {
         #region Public Variables
         [SerializeField] private float m_MoveSpeed = 2f;
-        [SerializeField] private float m_AnimSpeedModifier = 1.25f;
         #endregion
 
         #region Private Variables
         private int _direction = 1;
 
         private static readonly int AnimState_Run = Animator.StringToHash("Run");
+        private static readonly int AnimState_Idle = Animator.StringToHash("Idle");
         #endregion
 
         #region Overrides
@@ -30,7 +30,6 @@ namespace Runtime.AI.StateMachines {
 
             var anim = Context.Animator;
             anim.Play(AnimState_Run);
-            anim.speed = m_AnimSpeedModifier;
         }
 
         protected override void OnUpdate()
@@ -43,10 +42,7 @@ namespace Runtime.AI.StateMachines {
         {
             var target = Context.Target;
             if (!target)
-            {
-                Escape();
                 return;
-            }
 
             var dir = target.position - transform.position;
             dir.y = 0f;
@@ -62,7 +58,7 @@ namespace Runtime.AI.StateMachines {
         protected override void OnDisable()
         {
             var anim = Context.Animator;
-            anim.speed = 1f;
+            anim.Play(AnimState_Idle);
         }
         #endregion
     }

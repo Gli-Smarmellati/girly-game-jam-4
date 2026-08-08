@@ -48,7 +48,7 @@ namespace Runtime.AI
 
             var width = m_PatrolArea.x + m_PatrolArea.y;
             if (Application.isPlaying)
-                Gizmos.DrawWireCube(_originalPosition - Vector2.right * m_PatrolArea.x, new Vector2(width, 0.1f));
+                Gizmos.DrawWireCube(_originalPosition - Vector2.right * (m_PatrolArea.x - m_PatrolArea.y) * .5f, new Vector2(width, 0.1f));
             else
                 Gizmos.DrawWireCube(transform.position - Vector3.right * (m_PatrolArea.x - m_PatrolArea.y) * .5f, new Vector2(width, 0.1f));
 
