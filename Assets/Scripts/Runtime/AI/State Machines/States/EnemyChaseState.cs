@@ -14,7 +14,6 @@ namespace Runtime.AI.StateMachines {
         private int _direction = 1;
 
         private static readonly int AnimState_Run = Animator.StringToHash("Run");
-        private static readonly int AnimState_Idle = Animator.StringToHash("Idle");
         #endregion
 
         #region Overrides
@@ -53,12 +52,6 @@ namespace Runtime.AI.StateMachines {
 
             var nextPosition = body.position + _direction * m_MoveSpeed * Time.fixedDeltaTime * Vector2.right;
             body.MovePosition(nextPosition);
-        }
-
-        protected override void OnDisable()
-        {
-            var anim = Context.Animator;
-            anim.Play(AnimState_Idle);
         }
         #endregion
     }

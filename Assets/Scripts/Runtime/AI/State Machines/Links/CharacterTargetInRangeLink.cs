@@ -3,9 +3,9 @@ using UnityEngine;
 
 namespace Runtime.AI.StateMachines
 {
-    [AddLogicMenu("Enemy/Is Target In Range (Enemy)")]
+    [AddLogicMenu("Characters/Is Target In Range (Character)")]
     [System.Serializable]
-    public class EnemyTargetInRangeLink : ContextAwareSSC<EnemyContext>
+    public class CharacterTargetInRangeLink : ContextAwareSSC<CharacterContextBase>
     {
         #region Public Variables
         [SerializeField] private float m_Range = 1f;

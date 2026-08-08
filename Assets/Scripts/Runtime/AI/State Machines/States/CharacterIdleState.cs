@@ -2,9 +2,9 @@ using ScriptedStateMachine.Runtime.PropertyAttributes;
 using UnityEngine;
 
 namespace Runtime.AI.StateMachines {
-    [AddLogicMenu("Enemy/Idle (Enemy)")]
+    [AddLogicMenu("Characters/Idle (Character)")]
     [System.Serializable]
-    public class EnemyIdleState : ContextAwareSSB<EnemyContext>
+    public class CharacterIdleState : ContextAwareSSB<CharacterContextBase>
     {
         #region Private Variables
         private static readonly int AnimState_Idle = Animator.StringToHash("Idle");

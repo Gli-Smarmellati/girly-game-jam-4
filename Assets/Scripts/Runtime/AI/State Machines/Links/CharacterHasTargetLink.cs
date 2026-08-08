@@ -3,9 +3,9 @@ using UnityEngine;
 
 namespace Runtime.AI.StateMachines
 {
-    [AddLogicMenu("Enemy/Has Target (Enemy)")]
+    [AddLogicMenu("Characters/Has Target (Character)")]
     [System.Serializable]
-    public class EnemyHasTargetLink : ContextAwareSSC<EnemyContext>
+    public class CharacterHasTargetLink : ContextAwareSSC<CharacterContextBase>
     {
         #region Public Variables
         [SerializeField] private bool m_Invert;

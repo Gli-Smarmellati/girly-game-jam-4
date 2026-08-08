@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 694774c96fab4158b3563cf348f0bd98, type: 3}
-  m_Name: Enemy Barin - Basic
+  m_Name: Enemy AI - Basic
   m_EditorClassIdentifier: ItsTheConnection.ScriptedStateMachine.Runtime::ScriptedStateMachine.Runtime.Core.ScriptedStateMachineSO
   m_didInit: 1
   m_selectedLayerIndex: 0
@@ -104,7 +104,8 @@ MonoBehaviour:
         m_uid: d7c565ca-9605-475f-8d40-56877f4f1cc6
         m_linkAllowance: -1
         m_position: {x: 270, y: 180}
-        m_behaviours: []
+        m_behaviours:
+        - rid: 1023
         m_tags: []
     - rid: 1005
       type: {class: SSMLink, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
@@ -264,19 +265,19 @@ MonoBehaviour:
         m_conditions:
         - rid: 1018
     - rid: 1018
-      type: {class: EnemyHasTargetLink, ns: Runtime.AI.StateMachines, asm: Assembly-CSharp}
+      type: {class: CharacterHasTargetLink, ns: Runtime.AI.StateMachines, asm: Assembly-CSharp}
       data:
         <Uid>k__BackingField: 49c94b18-3ca4-47a2-b1fc-a834d0153ffc
         <Calculate>k__BackingField: 1
         m_Invert: 1
     - rid: 1019
-      type: {class: EnemyHasTargetLink, ns: Runtime.AI.StateMachines, asm: Assembly-CSharp}
+      type: {class: CharacterHasTargetLink, ns: Runtime.AI.StateMachines, asm: Assembly-CSharp}
       data:
         <Uid>k__BackingField: 8b0c5a89-dfe6-4c03-8388-5ed6500f693a
         <Calculate>k__BackingField: 1
         m_Invert: 0
     - rid: 1020
-      type: {class: EnemyTargetInRangeLink, ns: Runtime.AI.StateMachines, asm: Assembly-CSharp}
+      type: {class: CharacterTargetInRangeLink, ns: Runtime.AI.StateMachines, asm: Assembly-CSharp}
       data:
         <Uid>k__BackingField: 6659449e-c8db-46ef-be9d-172b2e9a277b
         <Calculate>k__BackingField: 1
@@ -300,11 +301,16 @@ MonoBehaviour:
         m_conditions:
         - rid: 1022
     - rid: 1022
-      type: {class: EnemyHasTargetLink, ns: Runtime.AI.StateMachines, asm: Assembly-CSharp}
+      type: {class: CharacterHasTargetLink, ns: Runtime.AI.StateMachines, asm: Assembly-CSharp}
       data:
         <Uid>k__BackingField: 6e07ff65-c240-47a7-b8c4-14b6d2ff60a5
         <Calculate>k__BackingField: 1
         m_Invert: 0
+    - rid: 1023
+      type: {class: CharacterIdleState, ns: Runtime.AI.StateMachines, asm: Assembly-CSharp}
+      data:
+        <Uid>k__BackingField: 3216695b-5cf0-448f-a1b4-f5f6e3009edb
+        <Execute>k__BackingField: 1
     - rid: 8622305503934939404
       type: {class: SSMState, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
       data:
