@@ -1,0 +1,63 @@
+using Izinspector.Runtime.Types;
+using SmartUI.Runtime.UI;
+using SmartUI.Runtime.UI.Components;
+using UnityEngine;
+using UnityEngine.EventSystems;
+
+namespace Runtime.UI
+{
+    [AddComponentMenu("UI/Main Menu Controller (UI)")]
+    public class UiMainMenuController : UIBehaviour
+    {
+        #region Public Variables
+        [Header("References")]
+        [SerializeField] private UiButton m_PlayButton;
+        [SerializeField] private UiButton m_SettingsButton;
+        [SerializeField] private UiButton m_QuitButton;
+
+        [Space]
+        [SerializeField] private UiPage m_SettingsPage;
+
+        [Header("Settings")]
+        [SerializeField] private SceneReference m_GamePlayScene;
+        #endregion
+
+        #region Private Variables
+        #endregion
+
+        #region Properties
+        #endregion
+
+        #region Behaviour Callbacks
+        protected override void Awake()
+        {
+            m_PlayButton.onClickedEvent.AddListener(OnPlay);
+            m_SettingsButton.onClickedEvent.AddListener(OnSettings);
+            m_QuitButton.onClickedEvent.AddListener(OnQuit);
+
+            m_SettingsPage.Hide();
+        }
+        #endregion
+
+        #region Public Methods
+        #endregion
+
+        #region Private Methods
+        #endregion
+
+        #region Event Methods
+        private void OnPlay(UiButton _) => UiLoadingScreen.Singleton.TryLoadScenes(m_GamePlayScene);
+
+        private void OnSettings(UiButton _) => m_SettingsPage.Show();
+
+        private void OnQuit(UiButton _)
+        {
+#if UNITY_EDITOR
+            UnityEditor.EditorApplication.ExitPlaymode();
+#else
+            Application.Quit();
+#endif
+        }
+        #endregion
+    }
+}
