@@ -439,6 +439,8 @@ MonoBehaviour:
   speed: 3.5
   jumpHeight: 8
   inputActions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  coyoteTime: 0.2
+  inputBuffer: 0.2
 --- !u!1 &1265014220
 GameObject:
   m_ObjectHideFlags: 0

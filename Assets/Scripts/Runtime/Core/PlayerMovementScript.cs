@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -11,6 +12,7 @@ namespace Runtime
 
         [SerializeField] private float coyoteTime = 0.2f;
         [SerializeField] private float inputBuffer = 0.2f;
+        [SerializeField] private float jumpCanceler = 0.5f;
 
         private Vector2 velocity;
 
@@ -37,6 +39,15 @@ namespace Runtime
             moveAction.canceled += OnMove;
 
             jumpAction.performed += OnJump;
+            jumpAction.canceled += OnJumpCanceld;
+        }
+
+        private void OnJumpCanceld(InputAction.CallbackContext context)
+        {
+           if(rb.linearVelocity.y > 0)
+            {
+                rb.linearVelocity = new Vector2(rb.linearVelocity.x, rb.linearVelocity.y * jumpCanceler);
+            }
         }
 
         private void OnEnable()

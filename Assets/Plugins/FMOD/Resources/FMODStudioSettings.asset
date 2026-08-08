@@ -486,8 +486,8 @@ MonoBehaviour:
   StopEventsOutsideMaxDistance: 0
   BoltUnitOptionsBuildPending: 0
   EnableErrorCallback: 0
-  SharedLibraryUpdateStage: 2
-  SharedLibraryTimeSinceStart: 506.77482879999997
+  SharedLibraryUpdateStage: 0
+  SharedLibraryTimeSinceStart: 0
   CurrentVersion: 131637
   HideSetupWizard: 0
   LastEventReferenceScanVersion: 131637
