@@ -99,6 +99,7 @@ namespace Runtime
 
             inputTimer -= Time.fixedDeltaTime;
 
+            onGround = false;
             OnJumpBuffer();
         }
 
@@ -116,21 +117,20 @@ namespace Runtime
             }
         }
 
-        private void OnCollisionEnter2D(Collision2D collision)
+        private void OnCollisionStay2D(Collision2D collision)
         {
-            // TODO - Check collision normal to make sure it's not a wall
-            if (collision.gameObject.CompareTag("Ground"))
-            {
-                onGround = true;
-            }
-        }
+            if (!collision.gameObject.CompareTag("Ground")) return;
 
-        private void OnCollisionExit2D(Collision2D collision)
-        {
-            // TODO - Check collision normal to make sure it's not a wall
-            if (collision.gameObject.CompareTag("Ground"))
+            ContactPoint2D[] contacts = new ContactPoint2D[10];
+            int contactCount = collision.GetContacts(contacts);
+
+            for (int i = 0; i < contactCount; i++)
             {
-                onGround = false;
+                if (contacts[i].normal.y > 0.5f)
+                {
+                    onGround = true;
+                    return;
+                }
             }
         }
     }
