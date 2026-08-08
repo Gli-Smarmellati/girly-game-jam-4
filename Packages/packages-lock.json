@@ -1,5 +1,12 @@
 {
   "dependencies": {
+    "com.itstheconnection.combatsystem": {
+      "version": "https://www.gitlab.com/untold/combat-system.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "d9bc8c685a1d85fd10e3fdf03acf6d90c6b77211"
+    },
     "com.itstheconnection.izinspector": {
       "version": "https://www.gitlab.com/untold/izinspector.git",
       "depth": 0,
@@ -7,12 +14,36 @@
       "dependencies": {},
       "hash": "80e3a0fdc1a0c965559ab2ec9ff5e5eaea47abe1"
     },
+    "com.itstheconnection.scriptedstatemachine": {
+      "version": "https://www.gitlab.com/untold/scripted-state-machine.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.unity.nuget.newtonsoft-json": "3.0.2",
+        "com.itstheconnection.variables-system": "0.0.1"
+      },
+      "hash": "6c3f3eace330f49f8ddb8e1a5d93085794f46f59"
+    },
     "com.itstheconnection.smart-ui": {
       "version": "https://www.gitlab.com/untold/unity-smart-ui.git",
       "depth": 0,
       "source": "git",
       "dependencies": {},
       "hash": "7fd9c8b882aa32711baf7a266881dcfe076b287f"
+    },
+    "com.itstheconnection.totalgraph": {
+      "version": "https://www.gitlab.com/untold/total-graph.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "dfaf15e59972bc102ae0f5a13e77adaba6f2aee8"
+    },
+    "com.itstheconnection.variables-system": {
+      "version": "https://www.gitlab.com/untold/variables-system.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "02ddbe95227802fbf67cac580800d1c26b822d88"
     },
     "com.unity.2d.animation": {
       "version": "13.0.5",
@@ -187,6 +218,13 @@
     "com.unity.nuget.mono-cecil": {
       "version": "1.11.6",
       "depth": 2,
+      "source": "registry",
+      "dependencies": {},
+      "url": "https://packages.unity.com"
+    },
+    "com.unity.nuget.newtonsoft-json": {
+      "version": "3.2.2",
+      "depth": 1,
       "source": "registry",
       "dependencies": {},
       "url": "https://packages.unity.com"

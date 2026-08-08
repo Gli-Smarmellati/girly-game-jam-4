@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd0a90f5b0824e9c957649f4174e9f6a, type: 3}
+  m_Name: Attack - Beetroot - Slash
+  m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Melee.AttackData2DSO
+  <Type>k__BackingField: {fileID: 11400000, guid: 7afc38d5d0d4f0a49bb6445ce14f8f28, type: 2}
+  <Damage>k__BackingField: 2
+  <LungeImpulse>k__BackingField: 2
+  <KnockBackForce>k__BackingField: 2
+  <IsHeavy>k__BackingField: 0
+  <Shape>k__BackingField: 1
+  <Point>k__BackingField: {x: 0.6, y: 0.25}
+  <Size>k__BackingField: {x: 0.5, y: 1.2}
+  <Angle>k__BackingField: 90
+  <HintRange>k__BackingField: 0.5
+  <Persistence>k__BackingField: 0.2
