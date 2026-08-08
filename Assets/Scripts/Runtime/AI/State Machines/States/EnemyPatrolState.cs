@@ -1,4 +1,3 @@
-using System.Net.NetworkInformation;
 using ScriptedStateMachine.Runtime.PropertyAttributes;
 using UnityEngine;
 
@@ -10,15 +9,13 @@ namespace Runtime.AI.StateMachines
     {
         #region Public Variables
         [SerializeField] private float m_MoveSpeed = 1f;
+        [SerializeField] private bool m_EscapeOnReachEnd = true;
         #endregion
 
         #region Private Variables
         private int _direction = 1;
 
-        private static readonly int AnimState_Run = Animator.StringToHash("run");
-        #endregion
-
-        #region Properties
+        private static readonly int AnimState_Run = Animator.StringToHash("Run");
         #endregion
 
         #region Overrides
@@ -26,6 +23,9 @@ namespace Runtime.AI.StateMachines
         {
             var anim = Context.Animator;
             anim.Play(AnimState_Run);
+
+            if (m_EscapeOnReachEnd)
+                _direction *= -1;
         }
 
         protected override void OnUpdate()
@@ -41,16 +41,15 @@ namespace Runtime.AI.StateMachines
 
             var nextPosition = body.position + _direction * m_MoveSpeed * Time.fixedDeltaTime * Vector2.right;
             if (nextPosition.x < min.x || nextPosition.x > max.x)
-                _direction *= -1;
+            {
+                if (m_EscapeOnReachEnd)
+                    Escape(); // Move to idle if present
+                else
+                    _direction *= -1;
+            }
 
             body.MovePosition(nextPosition);
         }
-        #endregion
-
-        #region Public Methods
-        #endregion
-
-        #region Private Methods
         #endregion
     }
 }

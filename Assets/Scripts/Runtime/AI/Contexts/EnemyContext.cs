@@ -19,6 +19,7 @@ namespace Runtime.AI
         #endregion
 
         #region Properties
+        public Transform Target { get; private set; }
         #endregion
 
         #region Behaviour Callbacks
@@ -61,6 +62,9 @@ namespace Runtime.AI
             return (_originalPosition - Vector2.right * m_PatrolArea.x,
                 _originalPosition + Vector2.right * m_PatrolArea.y);
         }
+
+        public void SetTarget(Transform target) => Target = target;
+        public void ClearTarget() => Target = null;
         #endregion
 
         #region Private Methods
