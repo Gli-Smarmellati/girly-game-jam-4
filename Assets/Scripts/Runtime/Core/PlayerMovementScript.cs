@@ -59,6 +59,7 @@ namespace Runtime
 
         private void OnCollisionEnter2D(Collision2D collision)
         {
+            // TODO - Check collision normal to make sure it's not a wall
             if (collision.gameObject.CompareTag("Ground"))
             {
                 onGround = true;
@@ -67,6 +68,7 @@ namespace Runtime
 
         private void OnCollisionExit2D(Collision2D collision)
         {
+            // TODO - Check collision normal to make sure it's not a wall
             if (collision.gameObject.CompareTag("Ground"))
             {
                 onGround = false;
