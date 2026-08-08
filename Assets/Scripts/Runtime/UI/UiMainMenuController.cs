@@ -13,10 +13,12 @@ namespace Runtime.UI
         [Header("References")]
         [SerializeField] private UiButton m_PlayButton;
         [SerializeField] private UiButton m_SettingsButton;
+        [SerializeField] private UiButton m_CreditsButton;
         [SerializeField] private UiButton m_QuitButton;
 
         [Space]
         [SerializeField] private UiPage m_SettingsPage;
+        [SerializeField] private UiPage m_CreditsPage;
 
         [Header("Settings")]
         [SerializeField] private SceneReference m_GamePlayScene;
@@ -33,9 +35,11 @@ namespace Runtime.UI
         {
             m_PlayButton.onClickedEvent.AddListener(OnPlay);
             m_SettingsButton.onClickedEvent.AddListener(OnSettings);
+            m_CreditsButton.onClickedEvent.AddListener(OnCredits);
             m_QuitButton.onClickedEvent.AddListener(OnQuit);
 
             m_SettingsPage.Hide();
+            m_CreditsPage.Hide();
         }
         #endregion
 
@@ -49,6 +53,8 @@ namespace Runtime.UI
         private void OnPlay(UiButton _) => UiLoadingScreen.Singleton.TryLoadScenes(m_GamePlayScene);
 
         private void OnSettings(UiButton _) => m_SettingsPage.Show();
+
+        private void OnCredits(UiButton _) => m_CreditsPage.Show();
 
         private void OnQuit(UiButton _)
         {

@@ -21,13 +21,14 @@ namespace Runtime.UI.Pages {
             m_MainVolumeSlider.OnValueChanged += OnMainVolumeChanged;
             m_MusicVolumeSlider.OnValueChanged += OnMusicVolumeChanged;
             m_SfxVolumeSlider.OnValueChanged += OnSfxVolumeChanged;
-
-            // TODO - Attach the audio settings to the manager
         }
 
         protected override void OnEnable()
         {
             base.OnEnable();
+
+            if (!AudioManager.Singleton)
+                return;
 
             m_MainVolumeSlider.SetValueSilently(AudioManager.Singleton.GetBusVolume(Bus.Main));
             m_MusicVolumeSlider.SetValueSilently(AudioManager.Singleton.GetBusVolume(Bus.Music));
