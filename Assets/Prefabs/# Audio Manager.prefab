@@ -9,6 +9,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1527528718150962260}
+  - component: {fileID: 9036424879266540179}
+  - component: {fileID: 9004646809970771721}
   m_Layer: 0
   m_Name: '# Audio Manager'
   m_TagString: Untagged
@@ -31,3 +33,57 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9036424879266540179
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2557880764602074255}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9cbd9d1bfe0c2104b84fe6faee63eb80, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Audio.AudioManager
+  m_surviveSceneChanges: 1
+  <Severity>k__BackingField: 7
+  m_audioSettings: {fileID: 11400000, guid: e83ed00b855b13b4fab83542e87817e8, type: 2}
+--- !u!114 &9004646809970771721
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2557880764602074255}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbf192ff3ec043fc936dedc85f1ba3a8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Audio.MusicManager
+  m_surviveSceneChanges: 0
+  <Severity>k__BackingField: 7
+  m_MusicTracks:
+  - <EventReference>k__BackingField:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+    <MusicStatement>k__BackingField: 0
+  - <EventReference>k__BackingField:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+    <MusicStatement>k__BackingField: 1
+  - <EventReference>k__BackingField:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+    <MusicStatement>k__BackingField: 2

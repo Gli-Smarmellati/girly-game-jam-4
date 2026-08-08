@@ -1,12 +1,11 @@
 using System.Collections;
 using Izinspector.Runtime.Types;
-using SmartUI.Runtime.UI;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
 namespace Runtime.Core
 {
-    [AddComponentMenu("Runtime/Core/Bootstrapper")]
+    [AddComponentMenu("Core/Bootstrapper")]
     public class Bootstrapper : MonoBehaviour
     {
         #region Public Variables
