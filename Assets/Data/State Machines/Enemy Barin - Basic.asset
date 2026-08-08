@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 694774c96fab4158b3563cf348f0bd98, type: 3}
+  m_Name: Enemy Barin - Basic
+  m_EditorClassIdentifier: ItsTheConnection.ScriptedStateMachine.Runtime::ScriptedStateMachine.Runtime.Core.ScriptedStateMachineSO
+  m_didInit: 1
+  m_selectedLayerIndex: 0
+  m_logLevel: 3
+  m_nodes:
+  - rid: 8622305503934939404
+  - rid: 8622305503934939405
+  - rid: 8622305503934939406
+  - rid: 1000
+  m_links:
+  - rid: 1001
+  m_uid: 1cdf5464-b77f-4fab-9e1f-1f5a0bb94779
+  m_name: Base Layer
+  m_subGraphs: []
+  m_variables: []
+  m_exposedVariables:
+  - displayName: Move Speed
+    groupName: Patrol
+    propertyPath: m_nodes.Array.data[3].m_behaviours.Array.data[0].m_MoveSpeed
+  m_exposedGroupInfos:
+  - isExpanded: 1
+    groupName: Patrol
+  references:
+    version: 2
+    RefIds:
+    - rid: 1000
+      type: {class: SSMState, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        m_name: Patrol
+        m_uid: 87e25c43-5199-432c-8de7-61bf9a56d4ee
+        m_linkAllowance: -1
+        m_position: {x: 270, y: 180}
+        m_behaviours:
+        - rid: 1003
+        m_tags: []
+    - rid: 1001
+      type: {class: SSMLink, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 1
+        colorKey: Default
+        m_name: 
+        m_uid: b93b7780-a0a8-4257-ac97-0656e58d9847
+        m_virtualizeConnection: 0
+        m_virtualConnectionLocalPosition: {x: 0, y: 0}
+        m_sourceId: entry
+        m_targetId: 87e25c43-5199-432c-8de7-61bf9a56d4ee
+        <colorDim>k__BackingField: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+        <color>k__BackingField: {r: 1, g: 1, b: 1, a: 1}
+        <colorHighlight>k__BackingField: {r: 0.27, g: 0.75, b: 1, a: 1}
+        <Mute>k__BackingField: 0
+        m_conditions:
+        - rid: 1002
+    - rid: 1002
+      type: {class: AutoExitCondition, ns: ScriptedStateMachine.Runtime.Conditions, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        <Uid>k__BackingField: 88a7aab4-2084-4987-a718-c8f7b188b57e
+        <Calculate>k__BackingField: 1
+    - rid: 1003
+      type: {class: EnemyPatrolState, ns: Runtime.AI.StateMachines, asm: Assembly-CSharp}
+      data:
+        <Uid>k__BackingField: 615a619c-b135-4936-b6f2-bbb00bfbba92
+        <Execute>k__BackingField: 1
+        m_MoveSpeed: 1
+    - rid: 8622305503934939404
+      type: {class: SSMState, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 1
+        colorKey: entry
+        m_name: Entry
+        m_uid: entry
+        m_linkAllowance: 0
+        m_position: {x: 290, y: 110}
+        m_behaviours: []
+        m_tags: []
+    - rid: 8622305503934939405
+      type: {class: SSMState, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 1
+        colorKey: exit
+        m_name: Exit
+        m_uid: exit
+        m_linkAllowance: 1
+        m_position: {x: 290, y: 70}
+        m_behaviours: []
+        m_tags: []
+    - rid: 8622305503934939406
+      type: {class: SSMState, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 1
+        colorKey: any
+        m_name: Any
+        m_uid: any
+        m_linkAllowance: 2
+        m_position: {x: 430, y: 110}
+        m_behaviours: []
+        m_tags: []
