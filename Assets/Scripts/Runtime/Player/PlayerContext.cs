@@ -1,7 +1,7 @@
 using CombatSystem.Runtime.Core;
 using UnityEngine;
 
-namespace Runtime.Core
+namespace Runtime.Player
 {
     [AddComponentMenu("Core/Player Context")]
     public class PlayerContext : MonoBehaviour
@@ -9,7 +9,7 @@ namespace Runtime.Core
         #region Public Variables
         [field: Header("References")]
         [field: SerializeField] public Health Health { get; private set; }
-        [field: SerializeField] public PlayerMovementScript PlayerMovement { get; private set; }
+        [field: SerializeField] public PlayerMovementController PlayerMovement { get; private set; }
         // [field: SerializeField] public KeysHolder Keys { get; private set; }
         #endregion
 
