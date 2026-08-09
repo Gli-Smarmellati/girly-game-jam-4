@@ -10,6 +10,6 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 23eb96ba0ed84dfb8829040683ede9cc, type: 3}
-  m_Name: Damage Type - Normale
+  m_Name: Damage Type - Fire
   m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Core.DamageTypeSO
-  <Name>k__BackingField: Normal
+  <Name>k__BackingField: Fire

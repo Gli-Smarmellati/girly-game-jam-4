@@ -10,8 +10,9 @@ GameObject:
   m_Component:
   - component: {fileID: 3431614697780429915}
   - component: {fileID: 1249753923333648352}
+  - component: {fileID: 460568942048980491}
   m_Layer: 0
-  m_Name: Triangle
+  m_Name: Sprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -91,6 +92,28 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!95 &460568942048980491
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4133881491606299498}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 96c71d392efcf6c40a474993d5361830, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &9051983584467882288
 GameObject:
   m_ObjectHideFlags: 0
@@ -103,6 +126,7 @@ GameObject:
   - component: {fileID: 2790675337086997528}
   - component: {fileID: 3852951455340328918}
   - component: {fileID: 2697107231918751581}
+  - component: {fileID: 4218096989455743308}
   m_Layer: 6
   m_Name: Princess - Cute
   m_TagString: Untagged
@@ -213,3 +237,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: ItsTheConnection.ScriptedStateMachine.Runtime::Components.MachineExecutor
   m_stateMachine: {fileID: 11400000, guid: 10c33cf2c05e98f4a9bde5d7adfe07eb, type: 2}
   m_supportValueChangeEventsForVariables: 1
+--- !u!114 &4218096989455743308
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9051983584467882288}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c374f4e81144449fa8b1ab9999b1f9c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.AI.PrincessCutieContext
+  <Body>k__BackingField: {fileID: 3852951455340328918}
+  <Animator>k__BackingField: {fileID: 460568942048980491}
+  <Sprite>k__BackingField: {fileID: 1249753923333648352}

@@ -12,7 +12,7 @@ namespace Runtime.AI
         [SerializeField] private Collider2D m_Collider;
 
         [Space]
-        [SerializeField] private EnemyContext m_Context;
+        [SerializeField] private CharacterContextBase m_Context;
         #endregion
 
         #region Private Variables
