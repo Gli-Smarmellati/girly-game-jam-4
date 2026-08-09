@@ -22007,31 +22007,6 @@ MonoBehaviour:
   m_CameraTransform: {fileID: 0}
   m_ParallaxWeightX: -0.2
   m_ParallaxWeightY: 0
---- !u!1 &1417737464 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2852593821178700799, guid: f06eddb94f07f434cac83bef3c37ffe3, type: 3}
-  m_PrefabInstance: {fileID: 4309527294213696584}
-  m_PrefabAsset: {fileID: 0}
---- !u!212 &1417737467 stripped
-SpriteRenderer:
-  m_CorrespondingSourceObject: {fileID: 2782038997487209933, guid: f06eddb94f07f434cac83bef3c37ffe3, type: 3}
-  m_PrefabInstance: {fileID: 4309527294213696584}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1417737470
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1417737464}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bbedcc0731914fb1a073ad356982db5d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Runtime.VisualEffects.VfxTrailGhost
-  m_ParticlePrefab: {fileID: 5568960293826723607, guid: b447a0a1922260e478c5b70c358883a2, type: 3}
-  m_SpriteRenderer: {fileID: 1417737467}
-  m_MaxParticles: 3
 --- !u!1 &1470609418
 GameObject:
   m_ObjectHideFlags: 0
@@ -32009,36 +31984,8 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 2852593821178700799, guid: f06eddb94f07f434cac83bef3c37ffe3, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 2095980943}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f06eddb94f07f434cac83bef3c37ffe3, type: 3}
---- !u!212 &2095980941 stripped
-SpriteRenderer:
-  m_CorrespondingSourceObject: {fileID: 2782038997487209933, guid: f06eddb94f07f434cac83bef3c37ffe3, type: 3}
-  m_PrefabInstance: {fileID: 2095980940}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &2095980942 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2852593821178700799, guid: f06eddb94f07f434cac83bef3c37ffe3, type: 3}
-  m_PrefabInstance: {fileID: 2095980940}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &2095980943
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2095980942}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bbedcc0731914fb1a073ad356982db5d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Runtime.VisualEffects.VfxTrailGhost
-  m_ParticlePrefab: {fileID: 5568960293826723607, guid: b447a0a1922260e478c5b70c358883a2, type: 3}
-  m_SpriteRenderer: {fileID: 2095980941}
-  m_MaxParticles: 3
 --- !u!1001 &1787484146429967554
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -32151,10 +32098,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 2852593821178700799, guid: f06eddb94f07f434cac83bef3c37ffe3, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1417737470}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f06eddb94f07f434cac83bef3c37ffe3, type: 3}
 --- !u!1001 &6399885047602187288
 PrefabInstance:
