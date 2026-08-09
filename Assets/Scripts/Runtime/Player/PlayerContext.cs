@@ -1,7 +1,7 @@
 using CombatSystem.Runtime.Core;
 using UnityEngine;
 
-namespace Runtime.Core
+namespace Runtime.Player
 {
     [AddComponentMenu("Core/Player Context")]
     public class PlayerContext : MonoBehaviour
