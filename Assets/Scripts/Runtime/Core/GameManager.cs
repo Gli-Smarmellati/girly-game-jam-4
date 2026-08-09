@@ -7,6 +7,7 @@ namespace Runtime.Core
     public class GameManager : SingletonBehaviour<GameManager>
     {
         #region Public Variables
+        [Header("References")]
         [SerializeField] private PlayerContext m_Player;
         #endregion
 

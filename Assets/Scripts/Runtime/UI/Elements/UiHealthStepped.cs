@@ -9,21 +9,12 @@ namespace Runtime.UI.Elements
     [AddComponentMenu("UI/Elements/Health Stepped (UI)")]
     public class UiHealthStepped : UIBehaviour
     {
-        #region Types
-        #endregion
-
         #region Public Variables
         [SerializeField] private List<Image> m_HealthSteps = new();
         #endregion
 
         #region Private Variables
         private Health _health;
-        #endregion
-
-        #region Properties
-        #endregion
-
-        #region Behaviour Callbacks
         #endregion
 
         #region Public Methods
@@ -36,9 +27,6 @@ namespace Runtime.UI.Elements
             _health.OnHealthChanged += OnHealthChanged;
             OnHealthChanged(_health, Health.ChangeType.Heal, _health.Current);
         }
-        #endregion
-
-        #region Private Methods
         #endregion
 
         #region Event Methods

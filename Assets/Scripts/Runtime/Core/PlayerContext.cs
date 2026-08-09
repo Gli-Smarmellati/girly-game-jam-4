@@ -10,6 +10,7 @@ namespace Runtime.Core
         [field: Header("References")]
         [field: SerializeField] public Health Health { get; private set; }
         [field: SerializeField] public PlayerMovementScript PlayerMovement { get; private set; }
+        // [field: SerializeField] public KeysHolder Keys { get; private set; }
         #endregion
 
         #region Private Variables

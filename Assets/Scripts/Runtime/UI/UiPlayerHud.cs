@@ -10,7 +10,7 @@ namespace Runtime.UI
     {
         #region Public Variables
         [SerializeField] private UiHealthStepped m_PlayerHealth;
-        // [SerializeField] private UiKeys m_PlayerKeys;
+        [SerializeField] private UiKeys m_PlayerKeys;
         #endregion
 
         #region Private Variables
@@ -24,6 +24,7 @@ namespace Runtime.UI
         {
             var player = GameManager.Singleton.GetPlayer();
             m_PlayerHealth.Bind(player.Health);
+            // m_PlayerKeys.Bind(player.Keys);
         }
         #endregion
 
