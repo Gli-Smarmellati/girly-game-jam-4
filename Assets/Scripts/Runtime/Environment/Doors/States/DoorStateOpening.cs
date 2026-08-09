@@ -13,10 +13,7 @@ namespace Runtime.Environment
             Debug.Log("State: Opening door....");
             animationTimer = 0f;
 
-            if (doorContext.doorAnimator != null)
-            {
-                doorContext.doorAnimator.SetTrigger("Open");
-            }
+            doorContext.doorAnimator?.SetBool("Open", true);
         }
 
         public void Interact(DoorContext doorContext, PlayerContext player)

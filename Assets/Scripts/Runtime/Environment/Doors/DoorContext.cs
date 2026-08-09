@@ -1,5 +1,6 @@
 using Runtime.Core;
 using System;
+using Izinspector.Runtime.Types;
 using Runtime.Player;
 using UnityEngine;
 
@@ -17,6 +18,7 @@ namespace Runtime.Environment
         [Header("Configuration")]
         public int maxLayers = 3;
         public int currentKeysInserted = 0;
+        public SceneReference nextScene; // TODO - Implement next scene loading...
 
         [Header("References")]
         public Collider physicalCollider;

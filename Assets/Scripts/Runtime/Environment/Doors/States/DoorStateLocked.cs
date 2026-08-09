@@ -11,7 +11,7 @@ namespace Runtime.Environment
 
             if (doorContext.physicalCollider != null)
             {
-                doorContext.physicalCollider.enabled = true; 
+                doorContext.physicalCollider.enabled = true;
             }
         }
 

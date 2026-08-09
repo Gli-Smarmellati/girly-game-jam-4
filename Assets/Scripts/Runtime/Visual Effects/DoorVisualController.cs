@@ -61,5 +61,5 @@ namespace Runtime.VisualEffects
         {
         }
         #endregion
-        }
+    }
 }
