@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 3582040415414223342}
   - component: {fileID: 6992868186230861607}
   - component: {fileID: 6338388778528101602}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Projectile - Seed
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -193,8 +193,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 997043453
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5190122018432248766, guid: 06b6e8dd0e47ae948b2b73ceb7deb32d, type: 3}

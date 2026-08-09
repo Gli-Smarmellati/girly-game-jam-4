@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 2416908488698764773}
   - component: {fileID: 8506113983774160813}
   - component: {fileID: 2342823216983780237}
-  m_Layer: 0
+  m_Layer: 12
   m_Name: Platform - Wood 1x
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -147,7 +147,7 @@ PlatformEffector2D:
   m_UseColliderMask: 1
   m_ColliderMask:
     serializedVersion: 2
-    m_Bits: 4294967295
+    m_Bits: 193
   m_RotationalOffset: 0
   m_UseOneWay: 1
   m_UseOneWayGrouping: 0

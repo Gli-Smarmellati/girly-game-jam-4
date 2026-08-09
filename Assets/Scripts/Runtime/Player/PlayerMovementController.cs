@@ -1,3 +1,4 @@
+using System.Collections;
 using SmartUI.Runtime.UI.Utility;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -34,6 +35,7 @@ namespace Runtime.Player
 
         private InputAction _moveAction;
         private InputAction _jumpAction;
+        private InputAction _dropAction;
 
         private Rigidbody2D _rb;
         private Collider2D _col;
@@ -43,6 +45,7 @@ namespace Runtime.Player
 
         private bool _onGround = true;
         private bool _onLadder;
+        private PlatformEffector2D _platform;
 
         private Vector2Bool _isInput;
 
@@ -59,18 +62,22 @@ namespace Runtime.Player
 
             _moveAction = inputActions.FindAction("Player/Move");
             _jumpAction = inputActions.FindAction("Player/Jump");
+            _dropAction = inputActions.FindAction("Player/Drop");
 
             _moveAction.performed += OnMove;
             _moveAction.canceled += OnMove;
 
             _jumpAction.performed += OnJump;
             _jumpAction.canceled += OnJumpCanceled;
+
+            _dropAction.performed += OnDrop;
         }
 
         private void OnEnable()
         {
             _moveAction.Enable();
             _jumpAction.Enable();
+            _dropAction.Enable();
         }
 
         private void FixedUpdate()
@@ -109,10 +116,24 @@ namespace Runtime.Player
                 _onLadder = false;
         }
 
+        private void OnCollisionEnter2D(Collision2D other) => other.collider.TryGetComponent(out _platform);
+
+        private void OnCollisionStay2D(Collision2D other)
+        {
+            if (!other.collider.TryGetComponent(out PlatformEffector2D platform))
+                return;
+
+            if (_platform != platform)
+                return;
+
+            _platform = null;
+        }
+
         private void OnDisable()
         {
             _moveAction.Disable();
             _jumpAction.Disable();
+            _dropAction.Disable();
         }
         #endregion
 
@@ -158,6 +179,19 @@ namespace Runtime.Player
                 _coyoteTimer = 0;
             }
         }
+
+        private IEnumerator DropThroughPlatformCO(PlatformEffector2D platform)
+        {
+            if (!platform.TryGetComponent(out Collider2D platCollider))
+                yield break;
+
+            Physics2D.IgnoreCollision(_col, platCollider);
+            _rb.AddForce(Vector2.down * 2f, ForceMode2D.Impulse);
+
+            yield return new WaitForSeconds(0.1f);
+
+            Physics2D.IgnoreCollision(_col, platCollider, false);
+        }
         #endregion
 
         #region Event Methods
@@ -174,6 +208,14 @@ namespace Runtime.Player
         {
             if(_rb.linearVelocity.y > 0)
                 _rb.linearVelocity = new Vector2(_rb.linearVelocity.x, _rb.linearVelocity.y * jumpCanceler);
+        }
+
+        private void OnDrop(InputAction.CallbackContext context)
+        {
+            if (!_platform)
+                return;
+
+            StartCoroutine(DropThroughPlatformCO(_platform));
         }
         #endregion
     }
