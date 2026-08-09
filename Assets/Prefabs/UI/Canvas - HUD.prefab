@@ -100,7 +100,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.UI.UiHelper
   m_surviveSceneChanges: 0
   m_PlayerHealth: {fileID: 1521600765870838180}
-  m_PlayerKeys: {fileID: 0}
+  m_PlayerKeys: {fileID: 3556907084959353082}
 --- !u!1001 &2182306794127136016
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -383,6 +383,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1d17bde20fbbe71459905724f299cac8, type: 3}
+--- !u!114 &3556907084959353082 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6102740661697621838, guid: 1d17bde20fbbe71459905724f299cac8, type: 3}
+  m_PrefabInstance: {fileID: 7344779911640590260}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 563285690f5b46cab4a6321117016ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.UI.Elements.UiKeys
 --- !u!224 &5437047585093916663 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 3357894846834028611, guid: 1d17bde20fbbe71459905724f299cac8, type: 3}

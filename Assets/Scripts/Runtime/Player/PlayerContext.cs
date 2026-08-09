@@ -1,4 +1,5 @@
 using CombatSystem.Runtime.Core;
+using Runtime.Core;
 using UnityEngine;
 
 namespace Runtime.Player
@@ -9,7 +10,7 @@ namespace Runtime.Player
         #region Public Variables
         [field: Header("References")]
         [field: SerializeField] public Health Health { get; private set; }
-        [field: SerializeField] public PlayerMovementScript PlayerMovement { get; private set; }
+        [field: SerializeField] public PlayerMovementController PlayerMovement { get; private set; }
         [field: SerializeField] public KeysHolder Keys { get; private set; }
         #endregion
 

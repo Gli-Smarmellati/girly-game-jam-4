@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 2367430553057357125}
   - component: {fileID: 6675914546008539086}
   - component: {fileID: 5761102168993844888}
+  - component: {fileID: 2775671703761703808}
   - component: {fileID: 6426308601430101179}
   - component: {fileID: 6462871950161284743}
   m_Layer: 6
@@ -204,6 +205,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.Core.PlayerContext
   <Health>k__BackingField: {fileID: 6525713231563752441}
   <PlayerMovement>k__BackingField: {fileID: 9141156631948577809}
+  <Keys>k__BackingField: {fileID: 2775671703761703808}
+--- !u!114 &2775671703761703808
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2382247144118151968}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd3baad330a2fdf469171a2c9e079447, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Core.KeysHolder
 --- !u!114 &6426308601430101179
 MonoBehaviour:
   m_ObjectHideFlags: 0
