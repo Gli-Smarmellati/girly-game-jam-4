@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
+using Runtime.Core;
 
 namespace Runtime.UI.Elements {
     [AddComponentMenu("UI/Elements/Keys (UI)")]
@@ -12,11 +13,11 @@ namespace Runtime.UI.Elements {
         #endregion
 
         #region Private Variables
-        // private KeysHolder _keysHolder;
+        private KeysHolder _keysHolder;
         #endregion
 
         #region Public Methods
-        /*public void Bind(KeysHolder holder)
+        public void Bind(KeysHolder holder)
         {
             if (_keysHolder)
                 _keysHolder.OnKeysChanged -= OnKeysChanged;
@@ -24,7 +25,7 @@ namespace Runtime.UI.Elements {
 
             _keysHolder.OnKeysChanged += OnKeysChanged;
             OnKeysChanged(_keysHolder.KeyCount);
-        }*/
+        }
         #endregion
 
         #region Event Methods

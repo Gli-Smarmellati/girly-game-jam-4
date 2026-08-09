@@ -24,7 +24,7 @@ namespace Runtime.UI
         {
             var player = GameManager.Singleton.GetPlayer();
             m_PlayerHealth.Bind(player.Health);
-            // m_PlayerKeys.Bind(player.Keys);
+            m_PlayerKeys.Bind(player.Keys);
         }
         #endregion
 
