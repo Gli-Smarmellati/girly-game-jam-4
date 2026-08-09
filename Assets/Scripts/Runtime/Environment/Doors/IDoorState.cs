@@ -1,0 +1,16 @@
+using Runtime.Core;
+
+namespace Runtime.Environment
+{
+    public interface IDoorState
+    {
+        #region Properties
+        #endregion
+
+        #region Public Methods
+        void EnterState(DoorContext doorContext);
+        void UpdateState(DoorContext doorContext);
+        void Interact(DoorContext doorContext, PlayerContext player);
+        #endregion
+    }
+}
