@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 2827440198823876113}
   - component: {fileID: 2947750853803488503}
   - component: {fileID: 8563378505486197160}
+  - component: {fileID: 2803542610051177900}
   m_Layer: 0
   m_Name: Sprite
   m_TagString: Untagged
@@ -179,6 +180,18 @@ MonoBehaviour:
       Data4: -252687830
     Path: event:/SFX/Footsteps
   m_DefaultGroundType: Grass
+--- !u!114 &2803542610051177900
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2852593821178700799}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a4d8dc5b61b54b1e931a5c0aaea8fdd2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Audio.ActionSoundPlayer
 --- !u!1 &3908075499643660409
 GameObject:
   m_ObjectHideFlags: 0
