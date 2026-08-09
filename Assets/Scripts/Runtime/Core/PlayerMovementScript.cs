@@ -1,4 +1,4 @@
-using System;
+using System.Linq;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -10,9 +10,15 @@ namespace Runtime
         [SerializeField] private float jumpHeight = 2f;
         [SerializeField] private InputActionAsset inputActions;
 
+        [Space]
         [SerializeField] private float coyoteTime = 0.2f;
         [SerializeField] private float inputBuffer = 0.2f;
         [SerializeField] private float jumpCanceler = 0.5f;
+
+        [Space]
+        [SerializeField] private float groundAngleThreshold = 45f;
+        [SerializeField] private float groundCheckDistance = 0.1f;
+        [SerializeField] private ContactFilter2D groundCastFilter;
 
         private Vector2 velocity;
 
@@ -20,6 +26,7 @@ namespace Runtime
         private InputAction jumpAction;
 
         private Rigidbody2D rb;
+        private Collider2D col;
         private SpriteRenderer sprite;
 
         private bool onGround = true;
@@ -30,7 +37,8 @@ namespace Runtime
         private void Awake()
         {
             rb = GetComponent<Rigidbody2D>();
-            sprite = GetComponent<SpriteRenderer>();
+            col = GetComponent<Collider2D>();
+            sprite = GetComponentInChildren<SpriteRenderer>();
 
             moveAction = inputActions.FindAction("Player/Move");
             jumpAction = inputActions.FindAction("Player/Jump");
@@ -45,9 +53,9 @@ namespace Runtime
         private void OnJumpCanceld(InputAction.CallbackContext context)
         {
            if(rb.linearVelocity.y > 0)
-            {
-                rb.linearVelocity = new Vector2(rb.linearVelocity.x, rb.linearVelocity.y * jumpCanceler);
-            }
+           {
+               rb.linearVelocity = new Vector2(rb.linearVelocity.x, rb.linearVelocity.y * jumpCanceler);
+           }
         }
 
         private void OnEnable()
@@ -74,6 +82,8 @@ namespace Runtime
 
         private void FixedUpdate()
         {
+            onGround = RaycastGround();
+
             rb.linearVelocity = new Vector2(
                 velocity.x * speed,
                 rb.linearVelocity.y
@@ -102,6 +112,36 @@ namespace Runtime
             OnJumpBuffer();
         }
 
+        private bool RaycastGround()
+        {
+            var bounds = col.bounds;
+            var hitCount = Physics2D.BoxCast(
+                bounds.center,
+                bounds.size,
+                0f,
+                Vector2.down,
+                groundCastFilter,
+                results,
+                groundCheckDistance
+            );
+
+            for (var i = 0; i < hitCount; i++)
+            {
+                var hit = results[i];
+                if (hit.collider == col) continue;
+
+                var angle = Vector2.Angle(hit.normal, Vector2.up);
+                if (angle <= groundAngleThreshold)
+                {
+                    return true;
+                }
+            }
+
+            return false;
+        }
+
+        private RaycastHit2D[] results = new RaycastHit2D[10];
+
         private void OnJumpBuffer()
         {
             if (inputTimer > 0 && coyoteTimer > 0)
@@ -113,24 +153,6 @@ namespace Runtime
 
                 inputTimer = 0;
                 coyoteTimer = 0;
-            }
-        }
-
-        private void OnCollisionEnter2D(Collision2D collision)
-        {
-            // TODO - Check collision normal to make sure it's not a wall
-            if (collision.gameObject.CompareTag("Ground"))
-            {
-                onGround = true;
-            }
-        }
-
-        private void OnCollisionExit2D(Collision2D collision)
-        {
-            // TODO - Check collision normal to make sure it's not a wall
-            if (collision.gameObject.CompareTag("Ground"))
-            {
-                onGround = false;
             }
         }
     }
