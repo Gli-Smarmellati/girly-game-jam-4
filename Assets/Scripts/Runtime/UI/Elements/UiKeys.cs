@@ -3,6 +3,8 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 using Runtime.Core;
+using Runtime.Environment;
+using UnityEngine.SceneManagement;
 
 namespace Runtime.UI.Elements {
     [AddComponentMenu("UI/Elements/Keys (UI)")]
@@ -14,6 +16,21 @@ namespace Runtime.UI.Elements {
 
         #region Private Variables
         private KeysHolder _keysHolder;
+        private int _keysRequired;
+        #endregion
+
+        #region Behaviour Callbacks
+        protected override void OnEnable()
+        {
+            base.OnEnable();
+            SceneManager.sceneLoaded += OnSceneLoaded;
+        }
+
+        protected override void OnDisable()
+        {
+            base.OnDisable();
+            SceneManager.sceneLoaded -= OnSceneLoaded;
+        }
         #endregion
 
         #region Public Methods
@@ -21,22 +38,56 @@ namespace Runtime.UI.Elements {
         {
             if (_keysHolder)
                 _keysHolder.OnKeysChanged -= OnKeysChanged;
-            _keysHolder = holder;
 
+            _keysHolder = holder;
             _keysHolder.OnKeysChanged += OnKeysChanged;
-            OnKeysChanged(_keysHolder.KeyCount);
+
+            RefreshDoorRequirements();
+        }
+        #endregion
+
+        #region Private Methods
+        private void RefreshDoorRequirements()
+        {
+            var doorInScene = FindFirstObjectByType<DoorContext>();
+            _keysRequired = doorInScene != null ? doorInScene.keysRequired : m_Keys.Count;
+
+            for (int i = 0; i < m_Keys.Count; i++)
+            {
+                if (m_Keys[i].transform.parent != null)
+                {
+                    m_Keys[i].transform.parent.gameObject.SetActive(i < _keysRequired);
+                }
+                else
+                {
+                    m_Keys[i].gameObject.SetActive(i < _keysRequired);
+                }
+            }
+
+            if (_keysHolder != null)
+            {
+                OnKeysChanged(_keysHolder.KeyCount);
+            }
         }
         #endregion
 
         #region Event Methods
+        private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+        {
+            RefreshDoorRequirements();
+        }
+
         private void OnKeysChanged(int count)
         {
             Debug.Log($"Keys: {count}\n", this);
-            for (var i = 0; i < m_Keys.Count; i++)
+            for (var i = 0; i < _keysRequired; i++)
             {
-                var step = m_Keys[i];
-                step.enabled = i < count;
-            }
+                if (i < m_Keys.Count)
+                {
+                    var step = m_Keys[i];
+                    step.enabled = i < count;
+                }
+            }                   
         }
         #endregion
     }
