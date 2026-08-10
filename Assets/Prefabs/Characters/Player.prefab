@@ -456,6 +456,7 @@ MonoBehaviour:
   rightArmPivot: {fileID: 5402390028641753748}
   leftArmPivot: {fileID: 3929284765129003628}
   leftHandTarget: {fileID: 4940786795684192790}
+  hasWeapon: 1
   armAimSmoothing: 20
   headAimSmoothing: 12
   headRotationLimit: 15
@@ -464,7 +465,6 @@ MonoBehaviour:
   rightArmAngleOffset: 0
   leftArmAngleOffset: 0
   headAngleOffset: 0
-  hasWeapon: 1
 --- !u!1 &3057859021063328588
 GameObject:
   m_ObjectHideFlags: 0
@@ -1610,12 +1610,12 @@ SpriteRenderer:
   m_SortingLayer: 2
   m_SortingOrder: 3
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 3645751405391101385, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
+  m_Sprite: {fileID: 7971785372702560523, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 0.34375, y: 0.265625}
+  m_Size: {x: 0.6875, y: 0.53125}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1

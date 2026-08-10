@@ -100,12 +100,14 @@ namespace Runtime.Player
 
 
 
-            
-            playerAnimation.SetMovementState(
-                _onGround,
-                _velocity.x,
-                _rb.linearVelocity.y
-            );
+            if (playerAnimation != null)
+            {
+                playerAnimation.SetMovementState(
+                    _onGround,
+                    _velocity.x,
+                    _rb.linearVelocity.y
+                );
+            }
 
 
 

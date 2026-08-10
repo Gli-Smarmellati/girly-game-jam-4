@@ -144,15 +144,15 @@ AnimationClip:
   - serializedVersion: 2
     curve:
     - time: 0
-      value: {fileID: 3645751405391101385, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
+      value: {fileID: 7971785372702560523, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
     - time: 0.16666667
-      value: {fileID: 1718785163541276229, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
+      value: {fileID: 6777221531344893188, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
     - time: 0.33333334
-      value: {fileID: 5754980282297664587, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
+      value: {fileID: -8039860778887032636, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
     - time: 0.5
-      value: {fileID: -4761393417680473092, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
+      value: {fileID: -6374049338509419907, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
     - time: 0.6666667
-      value: {fileID: 8900367713032083187, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
+      value: {fileID: -1018384508264415312, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
     attribute: m_Sprite
     path: Dress
     classID: 212
@@ -307,11 +307,11 @@ AnimationClip:
       isIntCurve: 0
       isSerializeReferenceCurve: 0
     pptrCurveMapping:
-    - {fileID: 3645751405391101385, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
-    - {fileID: 1718785163541276229, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
-    - {fileID: 5754980282297664587, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
-    - {fileID: -4761393417680473092, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
-    - {fileID: 8900367713032083187, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
+    - {fileID: 7971785372702560523, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
+    - {fileID: 6777221531344893188, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
+    - {fileID: -8039860778887032636, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
+    - {fileID: -6374049338509419907, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
+    - {fileID: -1018384508264415312, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
     - {fileID: -1296737169386798746, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
     - {fileID: -7930740800058574900, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
     - {fileID: 1487435760197178093, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
