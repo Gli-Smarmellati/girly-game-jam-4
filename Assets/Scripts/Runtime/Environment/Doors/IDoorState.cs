@@ -11,6 +11,7 @@ namespace Runtime.Environment
         void EnterState(DoorContext doorContext);
         void UpdateState(DoorContext doorContext);
         void Interact(DoorContext doorContext, PlayerContext player);
+        void OnPlayerEnterTrigger(DoorContext doorContext, PlayerContext player);
         #endregion
     }
 }

@@ -35,7 +35,7 @@ namespace Runtime.UI.Elements {
             for (var i = 0; i < m_Keys.Count; i++)
             {
                 var step = m_Keys[i];
-                step.enabled = i >= count;
+                step.enabled = i < count;
             }
         }
         #endregion

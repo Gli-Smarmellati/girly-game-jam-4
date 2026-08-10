@@ -10,8 +10,6 @@ namespace Runtime.VisualEffects
         #region Public Variables
         [Header("References")]
         [SerializeField] private DoorContext m_DoorContext;
-        [SerializeField] private List<GameObject> m_OnionLayers = new();
-
         #endregion
 
         #region Private Variables
@@ -25,7 +23,7 @@ namespace Runtime.VisualEffects
         {
             if (m_DoorContext)
             {
-                m_DoorContext.OnKeyInserted += HandleKeyInserted;
+                m_DoorContext.OnDoorUnlocked += HandleDoorUnlocked;
                 m_DoorContext.OnDoorOpened += HandleDoorOpened;
             }
         }
@@ -34,7 +32,7 @@ namespace Runtime.VisualEffects
         {
             if (m_DoorContext)
             {
-                m_DoorContext.OnKeyInserted -= HandleKeyInserted;
+                m_DoorContext.OnDoorUnlocked -= HandleDoorUnlocked;
                 m_DoorContext.OnDoorOpened -= HandleDoorOpened;
             }
         }
@@ -47,14 +45,8 @@ namespace Runtime.VisualEffects
         #endregion
 
         #region Event Methods
-        private void HandleKeyInserted(int keysInserted)
+        private void HandleDoorUnlocked()
         {
-            int layerIndex = keysInserted - 1;
-
-            if (layerIndex >= 0 && layerIndex < m_OnionLayers.Count)
-            {
-                m_OnionLayers[layerIndex].SetActive(true);
-            }
         }
 
         private void HandleDoorOpened()

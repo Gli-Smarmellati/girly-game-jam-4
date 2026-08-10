@@ -13,7 +13,7 @@ namespace Runtime.Audio
         [SerializeField] private AudioSource m_AudioSource;
 
         [Header("Audio Clips")]
-        [SerializeField] private AudioClip m_KeyInsertedClip;
+        [SerializeField] private AudioClip m_DoorUnlockedClip;
         [SerializeField] private AudioClip m_DoorOpenedClip;
         #endregion
 
@@ -34,7 +34,7 @@ namespace Runtime.Audio
         {
             if (m_DoorContext)
             {
-                m_DoorContext.OnKeyInserted += HandleKeyInserted;
+                m_DoorContext.OnDoorUnlocked += HandleDoorUnlocked;
                 m_DoorContext.OnDoorOpened += HandleDoorOpened;
             }
         }
@@ -43,7 +43,7 @@ namespace Runtime.Audio
         {
             if (m_DoorContext)
             {
-                m_DoorContext.OnKeyInserted -= HandleKeyInserted;
+                m_DoorContext.OnDoorUnlocked -= HandleDoorUnlocked;
                 m_DoorContext.OnDoorOpened -= HandleDoorOpened;
             }
         }
@@ -56,14 +56,13 @@ namespace Runtime.Audio
         #endregion
 
         #region Event Methods
-        private void HandleKeyInserted(int keysInserted)
+        private void HandleDoorUnlocked()
         {
-            if (m_KeyInsertedClip)
+            if (m_DoorUnlockedClip)
             {
-                m_AudioSource.PlayOneShot(m_KeyInsertedClip);
+                m_AudioSource.PlayOneShot(m_DoorUnlockedClip);
             }
         }
-
         private void HandleDoorOpened()
         {
             if (m_DoorOpenedClip)

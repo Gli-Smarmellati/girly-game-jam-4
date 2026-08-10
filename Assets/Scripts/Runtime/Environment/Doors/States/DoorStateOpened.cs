@@ -10,6 +10,8 @@ namespace Runtime.Environment
         {
             Debug.Log("State: Open Door.");
 
+            doorContext.spriteRenderer.sprite = doorContext.openSprite;
+
             if (doorContext.physicalCollider != null)
             {
                 doorContext.physicalCollider.enabled = false;
@@ -19,6 +21,10 @@ namespace Runtime.Environment
         }
 
         public void Interact(DoorContext doorContext, PlayerContext player)
+        {
+        }
+
+        public void OnPlayerEnterTrigger(DoorContext doorContext, PlayerContext player)
         {
         }
 

@@ -18,22 +18,21 @@ namespace Runtime.Environment
 
         public void Interact(DoorContext doorContext, PlayerContext player)
         {
-            if (player.Keys != null && player.Keys.UseKey())
+        }
+
+        public void OnPlayerEnterTrigger(DoorContext doorContext, PlayerContext player)
+        {
+            if (player.Keys != null && player.Keys.KeyCount >= doorContext.keysRequired)
             {
-                doorContext.currentKeysInserted++; 
+                player.Keys.UseKey(doorContext.keysRequired);
+                Debug.Log("Door unlocked");
 
-                Debug.Log($"Key inserted. Progress: {doorContext.currentKeysInserted} / {doorContext.maxLayers}");
-
-                doorContext.TriggerKeyInserted(doorContext.currentKeysInserted);
-
-                if (doorContext.currentKeysInserted >= doorContext.maxLayers)
-                {
-                    doorContext.TransitionToState(doorContext.OpeningState);
-                }
+                doorContext.TransitionToState(doorContext.UnlockedState);
             }
             else
             {
-                Debug.Log("The player has no keys left.");
+                int missingKeys = doorContext.keysRequired - player.Keys.KeyCount;
+                Debug.Log($"Not enough keys! You need {missingKeys} more.");
             }
         }
 
