@@ -126,7 +126,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -484,6 +484,116 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: UI_Onion_Panel_Normal
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 519
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 5, y: 5, z: 5, w: 5}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37f7faa4df413ae4b99f743030c34638
+      internalID: 2106002790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Onion_Button
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 522
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 3, y: 3, z: 3, w: 3}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f987e01e1d112b54e97a9b49227b9ebe
+      internalID: -1152990506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Onion_Button_Peel
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 522
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 3, y: 3, z: 3, w: 3}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c93075c90c124d74794e3dda080f64fe
+      internalID: -912784721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Onion_Container
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 492
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 5, y: 5, z: 5, w: 5}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ba495dccafdf0544b6d79d446debdc7
+      internalID: -718203916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Onion_Panel_Hover
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 546
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 5, y: 5, z: 5, w: 5}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 156925658e669914cbe480fcd9108088
+      internalID: 596573300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -516,6 +626,11 @@ TextureImporter:
       UI_OnionBig_Pressed: 2516942137645910468
       UI_OnionBig_Skin: 8097127464626971225
       UI_OnionBig_SkinRipped: -5274892111743932200
+      UI_Onion_Button: -1152990506
+      UI_Onion_Button_Peel: -912784721
+      UI_Onion_Container: -718203916
+      UI_Onion_Panel_Hover: 596573300
+      UI_Onion_Panel_Normal: 2106002790
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
