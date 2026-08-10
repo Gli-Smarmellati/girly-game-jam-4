@@ -1,3 +1,4 @@
+using Izinspector.Runtime.Types;
 using Runtime.Core;
 using System;
 using Runtime.Player;
@@ -10,20 +11,27 @@ namespace Runtime.Environment
     {
         #region Public Variables
         // Events
-        public event Action<int> OnKeyInserted;
         public event Action OnDoorOpened;
+        public event Action OnDoorUnlocked;
 
         // States
         [Header("Configuration")]
-        public int maxLayers = 3;
-        public int currentKeysInserted = 0;
+        public int keysRequired = 3;
+
+        [Header("Level Transition")]
+        public SceneReference sceneToLoad;
 
         [Header("References")]
-        public Collider physicalCollider;
-        public Animator doorAnimator;
+        public Collider2D physicalCollider;
+        public SpriteRenderer spriteRenderer;
+
+        [Header("Sprites")]
+        public Sprite lockedSprite;
+        public Sprite unlockedSprite;
+        public Sprite openSprite; 
 
         public DoorStateLocked LockedState { get; private set; }
-        public DoorStateOpening OpeningState { get; private set; }
+        public DoorStateUnlocked UnlockedState { get; private set; }
         public DoorStateOpened OpenedState { get; private set; }
 
         #endregion
@@ -39,7 +47,7 @@ namespace Runtime.Environment
         private void Awake()
         {
             LockedState = new DoorStateLocked();
-            OpeningState = new DoorStateOpening();
+            UnlockedState = new DoorStateUnlocked();
             OpenedState = new DoorStateOpened();
         }
 
@@ -57,14 +65,14 @@ namespace Runtime.Environment
         #region Public Methods
         
         // Events
-        public void TriggerKeyInserted(int currentKeys)
-        {
-            OnKeyInserted?.Invoke(currentKeys);
-        }
-
         public void TriggerDoorOpened()
         {
             OnDoorOpened?.Invoke();
+        }
+
+        public void TriggerDoorUnlocked()
+        {
+            OnDoorUnlocked?.Invoke();
         }
 
         // States
@@ -78,10 +86,16 @@ namespace Runtime.Environment
             currentState = newState;
             currentState.EnterState(this);
         }
-
         #endregion
 
         #region Private Methods
+        private void OnTriggerEnter2D(Collider2D collision)
+        {
+            if (collision.TryGetComponent<PlayerContext>(out var player))
+            {
+                currentState?.OnPlayerEnterTrigger(this, player);
+            }
+        }
         #endregion
 
         #region Event Methods

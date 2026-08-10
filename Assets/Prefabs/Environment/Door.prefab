@@ -10,11 +10,12 @@ GameObject:
   m_Component:
   - component: {fileID: 7732242581231761183}
   - component: {fileID: 8651977051589332294}
-  - component: {fileID: 6056125767390622941}
+  - component: {fileID: 897999982262916821}
   - component: {fileID: 1113558089635787259}
   - component: {fileID: 6766114248896494689}
   - component: {fileID: 5219775637686125830}
   - component: {fileID: 3928465019550034675}
+  - component: {fileID: 8509587615473564625}
   m_Layer: 0
   m_Name: Door
   m_TagString: Untagged
@@ -32,7 +33,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 4, y: 2, z: 0}
-  m_LocalScale: {x: 1, y: 2, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -86,7 +87,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Sprite: {fileID: 5213229242370633579, guid: e15710210b9558645867e0e8b6169b56, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -96,7 +97,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!114 &6056125767390622941
+--- !u!114 &897999982262916821
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -108,10 +109,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 96cf41bb5f0676c48bcc26d8d8b8179d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.Environment.DoorContext
-  maxLayers: 3
-  currentKeysInserted: 0
-  physicalCollider: {fileID: 0}
-  doorAnimator: {fileID: 0}
+  keysRequired: 3
+  physicalCollider: {fileID: 3928465019550034675}
+  spriteRenderer: {fileID: 8651977051589332294}
+  lockedSprite: {fileID: 5213229242370633579, guid: e15710210b9558645867e0e8b6169b56, type: 3}
+  unlockedSprite: {fileID: 373412526, guid: e15710210b9558645867e0e8b6169b56, type: 3}
+  openSprite: {fileID: 770173490, guid: e15710210b9558645867e0e8b6169b56, type: 3}
 --- !u!114 &1113558089635787259
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -124,8 +127,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ab7c16ff6c6a5fa47a9c07796e27f784, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.VisualEffects.DoorVisualController
-  m_DoorContext: {fileID: 6056125767390622941}
-  m_OnionLayers: []
+  m_DoorContext: {fileID: 897999982262916821}
 --- !u!114 &6766114248896494689
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -138,9 +140,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cac58f2f78042044e9d8481989377eca, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.Audio.DoorAudioController
-  m_DoorContext: {fileID: 6056125767390622941}
+  m_DoorContext: {fileID: 897999982262916821}
   m_AudioSource: {fileID: 5219775637686125830}
-  m_KeyInsertedClip: {fileID: 0}
+  m_DoorUnlockedClip: {fileID: 0}
   m_DoorOpenedClip: {fileID: 0}
 --- !u!82 &5219775637686125830
 AudioSource:
@@ -269,6 +271,52 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1.5}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1.5}
+  m_EdgeRadius: 0
+--- !u!61 &8509587615473564625
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5545337687976960197}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
   m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
@@ -277,11 +325,11 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
+    oldSize: {x: 1, y: 1.5}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 2, y: 1.5}
   m_EdgeRadius: 0
