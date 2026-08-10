@@ -24,7 +24,7 @@ namespace Runtime.Environment
 
                 Debug.Log($"Key inserted. Progress: {doorContext.currentKeysInserted} / {doorContext.maxLayers}");
 
-                doorContext.TriggerKeyInserted(player.Keys.KeyCount);
+                doorContext.TriggerKeyInserted(doorContext.currentKeysInserted);
 
                 if (doorContext.currentKeysInserted >= doorContext.maxLayers)
                 {

@@ -15,17 +15,15 @@ namespace Runtime.Environment
                 doorContext.physicalCollider.enabled = false;
             }
 
-            throw new System.NotImplementedException();
+            doorContext.TriggerDoorOpened();
         }
 
         public void Interact(DoorContext doorContext, PlayerContext player)
         {
-            throw new System.NotImplementedException();
         }
 
         public void UpdateState(DoorContext doorContext)
         {
-            throw new System.NotImplementedException();
         }
     }
 }

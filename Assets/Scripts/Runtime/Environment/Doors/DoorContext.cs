@@ -18,7 +18,7 @@ namespace Runtime.Environment
         public int currentKeysInserted = 0;
 
         [Header("References")]
-        public Collider physicalCollider;
+        public Collider2D physicalCollider;
         public Animator doorAnimator;
 
         public DoorStateLocked LockedState { get; private set; }
