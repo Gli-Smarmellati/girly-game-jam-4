@@ -21773,7 +21773,7 @@ TilemapRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1865550611
-  m_SortingLayer: 1
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
@@ -31986,6 +31986,10 @@ PrefabInstance:
     - target: {fileID: 70388603913311984, guid: 38443a219d7476e48872a5e023e8a44a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1228893412097306847, guid: 38443a219d7476e48872a5e023e8a44a, type: 3}
+      propertyPath: far clip plane
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3114737799449082074, guid: 38443a219d7476e48872a5e023e8a44a, type: 3}
       propertyPath: m_Name

@@ -885,7 +885,7 @@ ScriptedImporter:
     uvTransform: {x: 143, y: 423}
   - name: LeftArm_Frame_0
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.4545455}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -906,7 +906,7 @@ ScriptedImporter:
     uvTransform: {x: 168, y: 223}
   - name: LeftArm_Frame_1
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.4545455}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -927,7 +927,7 @@ ScriptedImporter:
     uvTransform: {x: 168, y: 242}
   - name: LeftArm_Frame_2
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.5454546}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -948,7 +948,7 @@ ScriptedImporter:
     uvTransform: {x: 168, y: 261}
   - name: LeftArm_Frame_3
     originalName: 
-    pivot: {x: 0.25, y: 0.8181819}
+    pivot: {x: -0.25, y: 1.5454546}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -969,7 +969,7 @@ ScriptedImporter:
     uvTransform: {x: 188, y: 395}
   - name: LeftArm_Frame_4
     originalName: 
-    pivot: {x: 0.25, y: 0.8181819}
+    pivot: {x: -0.25, y: 1.5454546}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -990,7 +990,7 @@ ScriptedImporter:
     uvTransform: {x: 188, y: 414}
   - name: LeftArm_Frame_5
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.4545455}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1011,7 +1011,7 @@ ScriptedImporter:
     uvTransform: {x: 168, y: 280}
   - name: LeftArm_Frame_6
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.4545455}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1032,7 +1032,7 @@ ScriptedImporter:
     uvTransform: {x: 168, y: 299}
   - name: LeftArm_Frame_7
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.4545455}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1053,7 +1053,7 @@ ScriptedImporter:
     uvTransform: {x: 168, y: 318}
   - name: LeftArm_Frame_8
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.4545455}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1074,7 +1074,7 @@ ScriptedImporter:
     uvTransform: {x: 168, y: 337}
   - name: LeftArm_Frame_9
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.4545455}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1095,7 +1095,7 @@ ScriptedImporter:
     uvTransform: {x: 168, y: 356}
   - name: LeftArm_Frame_10
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.3636364}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1116,7 +1116,7 @@ ScriptedImporter:
     uvTransform: {x: 168, y: 375}
   - name: LeftArm_Frame_11
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.3636364}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1137,7 +1137,7 @@ ScriptedImporter:
     uvTransform: {x: 168, y: 394}
   - name: LeftArm_Frame_12
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.3636364}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1158,7 +1158,7 @@ ScriptedImporter:
     uvTransform: {x: 168, y: 413}
   - name: LeftArm_Frame_13
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.4545455}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1200,7 +1200,7 @@ ScriptedImporter:
     uvTransform: {x: 168, y: 451}
   - name: LeftArm_Frame_15
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.4545455}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1221,7 +1221,7 @@ ScriptedImporter:
     uvTransform: {x: 168, y: 470}
   - name: LeftArm_Frame_16
     originalName: 
-    pivot: {x: 0.22444661, y: 0.81636465}
+    pivot: {x: -0.22222222, y: 1.4545455}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1242,7 +1242,7 @@ ScriptedImporter:
     uvTransform: {x: 168, y: 489}
   - name: LeftArm_Frame_17
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.4545455}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1263,7 +1263,7 @@ ScriptedImporter:
     uvTransform: {x: 188, y: 72}
   - name: LeftArm_Frame_18
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.4545455}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1284,7 +1284,7 @@ ScriptedImporter:
     uvTransform: {x: 188, y: 91}
   - name: LeftArm_Frame_19
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.4545455}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1305,7 +1305,7 @@ ScriptedImporter:
     uvTransform: {x: 188, y: 110}
   - name: LeftArm_Frame_20
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.4545455}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1326,7 +1326,7 @@ ScriptedImporter:
     uvTransform: {x: 188, y: 129}
   - name: LeftArm_Frame_21
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.4545455}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1347,7 +1347,7 @@ ScriptedImporter:
     uvTransform: {x: 188, y: 148}
   - name: LeftArm_Frame_22
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.5454546}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1368,7 +1368,7 @@ ScriptedImporter:
     uvTransform: {x: 188, y: 167}
   - name: LeftArm_Frame_23
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.5454546}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1389,7 +1389,7 @@ ScriptedImporter:
     uvTransform: {x: 188, y: 186}
   - name: LeftArm_Frame_24
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.4545455}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1410,7 +1410,7 @@ ScriptedImporter:
     uvTransform: {x: 188, y: 205}
   - name: LeftArm_Frame_25
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.4545455}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1431,7 +1431,7 @@ ScriptedImporter:
     uvTransform: {x: 188, y: 224}
   - name: LeftArm_Frame_26
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.4545455}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1452,7 +1452,7 @@ ScriptedImporter:
     uvTransform: {x: 188, y: 243}
   - name: LeftArm_Frame_27
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.4545455}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1473,7 +1473,7 @@ ScriptedImporter:
     uvTransform: {x: 188, y: 262}
   - name: LeftArm_Frame_28
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.4545455}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1494,7 +1494,7 @@ ScriptedImporter:
     uvTransform: {x: 188, y: 281}
   - name: LeftArm_Frame_29
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.4545455}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1515,7 +1515,7 @@ ScriptedImporter:
     uvTransform: {x: 188, y: 300}
   - name: LeftArm_Frame_30
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.4545455}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1536,7 +1536,7 @@ ScriptedImporter:
     uvTransform: {x: 188, y: 319}
   - name: LeftArm_Frame_31
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.5454546}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1557,7 +1557,7 @@ ScriptedImporter:
     uvTransform: {x: 188, y: 338}
   - name: LeftArm_Frame_32
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.6363637}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1578,7 +1578,7 @@ ScriptedImporter:
     uvTransform: {x: 188, y: 357}
   - name: LeftArm_Frame_33
     originalName: 
-    pivot: {x: 0.22222222, y: 0.8181819}
+    pivot: {x: -0.22222222, y: 1.4545455}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -1606,7 +1606,7 @@ ScriptedImporter:
     rect:
       serializedVersion: 2
       x: 239
-      y: 472
+      y: 487
       width: 6
       height: 11
     spriteID: 03579732c4ef97a4f86129ac5f5c1a3d
@@ -1617,7 +1617,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 239, y: 472}
+    uvTransform: {x: 239, y: 487}
   - name: LeftArm_Frame_35
     originalName: 
     pivot: {x: -0.22222222, y: 1.7142859}
@@ -1626,8 +1626,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 239
-      y: 491
+      x: 259
+      y: 52
       width: 9
       height: 7
     spriteID: 239368557aefe434e8c730a4d5e4b064
@@ -1638,7 +1638,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 239, y: 491}
+    uvTransform: {x: 259, y: 52}
   - name: Dress_Frame_0
     originalName: 
     pivot: {x: 0.54545456, y: 1.7058823}
@@ -2404,7 +2404,7 @@ ScriptedImporter:
     rect:
       serializedVersion: 2
       x: 239
-      y: 52
+      y: 67
       width: 10
       height: 7
     spriteID: 5da4a29ef5f159345a6fddd043124050
@@ -2415,7 +2415,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 239, y: 52}
+    uvTransform: {x: 239, y: 67}
   - name: UperTorso_Frame_1
     originalName: 
     pivot: {x: 0.5, y: 1.7142859}
@@ -2425,7 +2425,7 @@ ScriptedImporter:
     rect:
       serializedVersion: 2
       x: 239
-      y: 67
+      y: 82
       width: 10
       height: 7
     spriteID: b335e6dff271051489ad0c8a148ba8bb
@@ -2436,29 +2436,8 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 239, y: 67}
-  - name: UperTorso_Frame_2
-    originalName: 
-    pivot: {x: 0.5, y: 1.8571429}
-    alignment: 9
-    border: {x: 0, y: 0, z: 0, w: 0}
-    customData: 
-    rect:
-      serializedVersion: 2
-      x: 239
-      y: 82
-      width: 10
-      height: 7
-    spriteID: 7143afad60a258f4aad51b51290c9596
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
     uvTransform: {x: 239, y: 82}
-  - name: UperTorso_Frame_3
+  - name: UperTorso_Frame_2
     originalName: 
     pivot: {x: 0.5, y: 1.8571429}
     alignment: 9
@@ -2470,7 +2449,7 @@ ScriptedImporter:
       y: 97
       width: 10
       height: 7
-    spriteID: c36b359166e765a41b9a02e7fca7d0e1
+    spriteID: 7143afad60a258f4aad51b51290c9596
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -2479,7 +2458,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 239, y: 97}
-  - name: UperTorso_Frame_4
+  - name: UperTorso_Frame_3
     originalName: 
     pivot: {x: 0.5, y: 1.8571429}
     alignment: 9
@@ -2491,7 +2470,7 @@ ScriptedImporter:
       y: 112
       width: 10
       height: 7
-    spriteID: 5a4d791293f37b449ae57f3e42196704
+    spriteID: c36b359166e765a41b9a02e7fca7d0e1
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -2500,9 +2479,9 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 239, y: 112}
-  - name: UperTorso_Frame_5
+  - name: UperTorso_Frame_4
     originalName: 
-    pivot: {x: 0.5, y: 1.7142859}
+    pivot: {x: 0.5, y: 1.8571429}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -2512,7 +2491,7 @@ ScriptedImporter:
       y: 127
       width: 10
       height: 7
-    spriteID: 3f8bd9f0035b57649a64afa330b98be0
+    spriteID: 5a4d791293f37b449ae57f3e42196704
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -2521,7 +2500,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 239, y: 127}
-  - name: UperTorso_Frame_6
+  - name: UperTorso_Frame_5
     originalName: 
     pivot: {x: 0.5, y: 1.7142859}
     alignment: 9
@@ -2533,7 +2512,7 @@ ScriptedImporter:
       y: 142
       width: 10
       height: 7
-    spriteID: d4511259723c3c74780b05db7924f6d0
+    spriteID: 3f8bd9f0035b57649a64afa330b98be0
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -2542,7 +2521,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 239, y: 142}
-  - name: UperTorso_Frame_7
+  - name: UperTorso_Frame_6
     originalName: 
     pivot: {x: 0.5, y: 1.7142859}
     alignment: 9
@@ -2554,7 +2533,7 @@ ScriptedImporter:
       y: 157
       width: 10
       height: 7
-    spriteID: d62de908c300ebf439592eeb58831da1
+    spriteID: d4511259723c3c74780b05db7924f6d0
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -2563,7 +2542,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 239, y: 157}
-  - name: UperTorso_Frame_8
+  - name: UperTorso_Frame_7
     originalName: 
     pivot: {x: 0.5, y: 1.7142859}
     alignment: 9
@@ -2575,7 +2554,7 @@ ScriptedImporter:
       y: 172
       width: 10
       height: 7
-    spriteID: e1732cd31e654e6458d98198a71b95aa
+    spriteID: d62de908c300ebf439592eeb58831da1
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -2584,7 +2563,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 239, y: 172}
-  - name: UperTorso_Frame_9
+  - name: UperTorso_Frame_8
     originalName: 
     pivot: {x: 0.5, y: 1.7142859}
     alignment: 9
@@ -2596,7 +2575,7 @@ ScriptedImporter:
       y: 187
       width: 10
       height: 7
-    spriteID: b8695d2e67e3f6e4492ff20adcbe9802
+    spriteID: e1732cd31e654e6458d98198a71b95aa
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -2605,9 +2584,9 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 239, y: 187}
-  - name: UperTorso_Frame_10
+  - name: UperTorso_Frame_9
     originalName: 
-    pivot: {x: 0.5, y: 1.5714287}
+    pivot: {x: 0.5, y: 1.7142859}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -2617,7 +2596,7 @@ ScriptedImporter:
       y: 202
       width: 10
       height: 7
-    spriteID: b45aeb020d22c6249952b69932c63e35
+    spriteID: b8695d2e67e3f6e4492ff20adcbe9802
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -2626,7 +2605,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 239, y: 202}
-  - name: UperTorso_Frame_11
+  - name: UperTorso_Frame_10
     originalName: 
     pivot: {x: 0.5, y: 1.5714287}
     alignment: 9
@@ -2638,7 +2617,7 @@ ScriptedImporter:
       y: 217
       width: 10
       height: 7
-    spriteID: f5410725226b89d469fa005810cb2291
+    spriteID: b45aeb020d22c6249952b69932c63e35
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -2647,7 +2626,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 239, y: 217}
-  - name: UperTorso_Frame_12
+  - name: UperTorso_Frame_11
     originalName: 
     pivot: {x: 0.5, y: 1.5714287}
     alignment: 9
@@ -2659,7 +2638,7 @@ ScriptedImporter:
       y: 232
       width: 10
       height: 7
-    spriteID: b94ed98bfd5a7b6408e434ebff22caf1
+    spriteID: f5410725226b89d469fa005810cb2291
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -2668,6 +2647,27 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 239, y: 232}
+  - name: UperTorso_Frame_12
+    originalName: 
+    pivot: {x: 0.5, y: 1.5714287}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 239
+      y: 247
+      width: 10
+      height: 7
+    spriteID: b94ed98bfd5a7b6408e434ebff22caf1
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 239, y: 247}
   - name: UperTorso_Frame_13
     originalName: 
     pivot: {x: 0.5, y: 1.7142859}
@@ -2677,7 +2677,7 @@ ScriptedImporter:
     rect:
       serializedVersion: 2
       x: 239
-      y: 247
+      y: 262
       width: 10
       height: 7
     spriteID: 169f85a608a7e824d905fa5200f960a0
@@ -2688,29 +2688,8 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 239, y: 247}
-  - name: UperTorso_Frame_22
-    originalName: 
-    pivot: {x: 0.5, y: 1.8571429}
-    alignment: 9
-    border: {x: 0, y: 0, z: 0, w: 0}
-    customData: 
-    rect:
-      serializedVersion: 2
-      x: 239
-      y: 262
-      width: 10
-      height: 7
-    spriteID: 98e6ad750cd92804e8ab2f42fa92dd95
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
     uvTransform: {x: 239, y: 262}
-  - name: UperTorso_Frame_23
+  - name: UperTorso_Frame_22
     originalName: 
     pivot: {x: 0.5, y: 1.8571429}
     alignment: 9
@@ -2722,7 +2701,7 @@ ScriptedImporter:
       y: 277
       width: 10
       height: 7
-    spriteID: bfc5a2a32580eff498822437d3f7ce4e
+    spriteID: 98e6ad750cd92804e8ab2f42fa92dd95
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -2731,9 +2710,9 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 239, y: 277}
-  - name: UperTorso_Frame_24
+  - name: UperTorso_Frame_23
     originalName: 
-    pivot: {x: 0.5, y: 1.7142859}
+    pivot: {x: 0.5, y: 1.8571429}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -2743,7 +2722,7 @@ ScriptedImporter:
       y: 292
       width: 10
       height: 7
-    spriteID: d3721d382e8cad74090a361f7347c1cc
+    spriteID: bfc5a2a32580eff498822437d3f7ce4e
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -2752,7 +2731,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 239, y: 292}
-  - name: UperTorso_Frame_25
+  - name: UperTorso_Frame_24
     originalName: 
     pivot: {x: 0.5, y: 1.7142859}
     alignment: 9
@@ -2764,7 +2743,7 @@ ScriptedImporter:
       y: 307
       width: 10
       height: 7
-    spriteID: 743f420994c97b848ab78a0f053da5b3
+    spriteID: d3721d382e8cad74090a361f7347c1cc
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -2773,7 +2752,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 239, y: 307}
-  - name: UperTorso_Frame_26
+  - name: UperTorso_Frame_25
     originalName: 
     pivot: {x: 0.5, y: 1.7142859}
     alignment: 9
@@ -2785,7 +2764,7 @@ ScriptedImporter:
       y: 322
       width: 10
       height: 7
-    spriteID: 82a6ab5d5120a0047842ce04da82baa4
+    spriteID: 743f420994c97b848ab78a0f053da5b3
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -2794,7 +2773,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 239, y: 322}
-  - name: UperTorso_Frame_27
+  - name: UperTorso_Frame_26
     originalName: 
     pivot: {x: 0.5, y: 1.7142859}
     alignment: 9
@@ -2806,7 +2785,7 @@ ScriptedImporter:
       y: 337
       width: 10
       height: 7
-    spriteID: cea3b1f0722f11c43b5728549002ae9e
+    spriteID: 82a6ab5d5120a0047842ce04da82baa4
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -2815,7 +2794,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 239, y: 337}
-  - name: UperTorso_Frame_28
+  - name: UperTorso_Frame_27
     originalName: 
     pivot: {x: 0.5, y: 1.7142859}
     alignment: 9
@@ -2827,7 +2806,7 @@ ScriptedImporter:
       y: 352
       width: 10
       height: 7
-    spriteID: cbf6ef6d5908a6d4897641bcf3efa857
+    spriteID: cea3b1f0722f11c43b5728549002ae9e
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -2836,7 +2815,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 239, y: 352}
-  - name: UperTorso_Frame_29
+  - name: UperTorso_Frame_28
     originalName: 
     pivot: {x: 0.5, y: 1.7142859}
     alignment: 9
@@ -2848,7 +2827,7 @@ ScriptedImporter:
       y: 367
       width: 10
       height: 7
-    spriteID: 7af0db5fcb6cba640be353566f884b1b
+    spriteID: cbf6ef6d5908a6d4897641bcf3efa857
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -2857,7 +2836,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 239, y: 367}
-  - name: UperTorso_Frame_30
+  - name: UperTorso_Frame_29
     originalName: 
     pivot: {x: 0.5, y: 1.7142859}
     alignment: 9
@@ -2869,7 +2848,7 @@ ScriptedImporter:
       y: 382
       width: 10
       height: 7
-    spriteID: 6da959ac59d039a42a24dfc090e5b2d2
+    spriteID: 7af0db5fcb6cba640be353566f884b1b
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -2878,6 +2857,27 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 239, y: 382}
+  - name: UperTorso_Frame_30
+    originalName: 
+    pivot: {x: 0.5, y: 1.7142859}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 239
+      y: 397
+      width: 10
+      height: 7
+    spriteID: 6da959ac59d039a42a24dfc090e5b2d2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 239, y: 397}
   - name: UperTorso_Frame_31
     originalName: 
     pivot: {x: 0.5, y: 1.8571429}
@@ -2887,7 +2887,7 @@ ScriptedImporter:
     rect:
       serializedVersion: 2
       x: 239
-      y: 397
+      y: 412
       width: 10
       height: 7
     spriteID: 465bbb80c4ed5ff47abc9accaee48939
@@ -2898,7 +2898,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 239, y: 397}
+    uvTransform: {x: 239, y: 412}
   - name: UperTorso_Frame_32
     originalName: 
     pivot: {x: 0.5, y: 2}
@@ -2908,7 +2908,7 @@ ScriptedImporter:
     rect:
       serializedVersion: 2
       x: 239
-      y: 412
+      y: 427
       width: 10
       height: 7
     spriteID: a47c1804d528ff443a65955b33e999ef
@@ -2919,29 +2919,8 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 239, y: 412}
-  - name: UperTorso_Frame_33
-    originalName: 
-    pivot: {x: 0.5, y: 1.7142859}
-    alignment: 9
-    border: {x: 0, y: 0, z: 0, w: 0}
-    customData: 
-    rect:
-      serializedVersion: 2
-      x: 239
-      y: 427
-      width: 10
-      height: 7
-    spriteID: c32946590d4b1a64097dc0512765e000
-    spriteBone: []
-    spriteOutline: []
-    vertices: []
-    spritePhysicsOutline: []
-    indices: 
-    edges: []
-    tessellationDetail: 0
     uvTransform: {x: 239, y: 427}
-  - name: UperTorso_Frame_34
+  - name: UperTorso_Frame_33
     originalName: 
     pivot: {x: 0.5, y: 1.7142859}
     alignment: 9
@@ -2953,7 +2932,7 @@ ScriptedImporter:
       y: 442
       width: 10
       height: 7
-    spriteID: b8508c5a993d2e64b8de3b320c36a98e
+    spriteID: c32946590d4b1a64097dc0512765e000
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -2962,7 +2941,7 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 239, y: 442}
-  - name: UperTorso_Frame_35
+  - name: UperTorso_Frame_34
     originalName: 
     pivot: {x: 0.5, y: 1.7142859}
     alignment: 9
@@ -2974,7 +2953,7 @@ ScriptedImporter:
       y: 457
       width: 10
       height: 7
-    spriteID: 9d912ed5c479ef64ba3e185600816760
+    spriteID: b8508c5a993d2e64b8de3b320c36a98e
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -2983,6 +2962,27 @@ ScriptedImporter:
     edges: []
     tessellationDetail: 0
     uvTransform: {x: 239, y: 457}
+  - name: UperTorso_Frame_35
+    originalName: 
+    pivot: {x: 0.5, y: 1.7142859}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 239
+      y: 472
+      width: 10
+      height: 7
+    spriteID: 9d912ed5c479ef64ba3e185600816760
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 239, y: 472}
   - name: Head_Frame_0
     originalName: 
     pivot: {x: 0.5294118, y: 0.3529412}
@@ -3741,16 +3741,16 @@ ScriptedImporter:
     uvTransform: {x: 143, y: 52}
   - name: Hood_Frame_0
     originalName: 
-    pivot: {x: 0.5263158, y: 0.27272728}
+    pivot: {x: 0.5263158, y: 0.30434784}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
     rect:
       serializedVersion: 2
       x: 4
-      y: 291
+      y: 260
       width: 19
-      height: 22
+      height: 23
     spriteID: 6adb6f8d1f9172b4d950895d83eaea37
     spriteBone: []
     spriteOutline: []
@@ -3759,7 +3759,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 4, y: 291}
+    uvTransform: {x: 4, y: 260}
   - name: Hood_Frame_1
     originalName: 
     pivot: {x: 0.5263158, y: 0.27272728}
@@ -3769,7 +3769,7 @@ ScriptedImporter:
     rect:
       serializedVersion: 2
       x: 4
-      y: 321
+      y: 322
       width: 19
       height: 22
     spriteID: 1082353e4a199c04fa85ef954990d831
@@ -3780,7 +3780,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 4, y: 321}
+    uvTransform: {x: 4, y: 322}
   - name: Hood_Frame_2
     originalName: 
     pivot: {x: 0.5263158, y: 0.3181818}
@@ -3790,7 +3790,7 @@ ScriptedImporter:
     rect:
       serializedVersion: 2
       x: 4
-      y: 351
+      y: 352
       width: 19
       height: 22
     spriteID: cf34ad728d0667249aea4ec486e9ccb4
@@ -3801,7 +3801,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 4, y: 351}
+    uvTransform: {x: 4, y: 352}
   - name: Hood_Frame_3
     originalName: 
     pivot: {x: 0.5263158, y: 0.3181818}
@@ -3811,7 +3811,7 @@ ScriptedImporter:
     rect:
       serializedVersion: 2
       x: 4
-      y: 381
+      y: 382
       width: 19
       height: 22
     spriteID: 0497c05cc67426a45b01701c04f5fbb5
@@ -3822,7 +3822,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 4, y: 381}
+    uvTransform: {x: 4, y: 382}
   - name: Hood_Frame_4
     originalName: 
     pivot: {x: 0.5263158, y: 0.3181818}
@@ -3832,7 +3832,7 @@ ScriptedImporter:
     rect:
       serializedVersion: 2
       x: 4
-      y: 411
+      y: 412
       width: 19
       height: 22
     spriteID: e9eec5f8d219cde43b838272f924dc6c
@@ -3843,7 +3843,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 4, y: 411}
+    uvTransform: {x: 4, y: 412}
   - name: Hood_Frame_5
     originalName: 
     pivot: {x: 0.5263158, y: 0.27272728}
@@ -3853,7 +3853,7 @@ ScriptedImporter:
     rect:
       serializedVersion: 2
       x: 4
-      y: 441
+      y: 442
       width: 19
       height: 22
     spriteID: 4f9fa85064737204589f25c542e6279a
@@ -3864,7 +3864,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 4, y: 441}
+    uvTransform: {x: 4, y: 442}
   - name: Hood_Frame_6
     originalName: 
     pivot: {x: 0.5263158, y: 0.27272728}
@@ -3874,7 +3874,7 @@ ScriptedImporter:
     rect:
       serializedVersion: 2
       x: 4
-      y: 471
+      y: 472
       width: 19
       height: 22
     spriteID: ad47e15f5d30225479eaad438fe0ebcc
@@ -3885,7 +3885,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 4, y: 471}
+    uvTransform: {x: 4, y: 472}
   - name: Hood_Frame_7
     originalName: 
     pivot: {x: 0.5263158, y: 0.27272728}
@@ -3958,7 +3958,7 @@ ScriptedImporter:
     rect:
       serializedVersion: 2
       x: 4
-      y: 260
+      y: 291
       width: 19
       height: 23
     spriteID: fa7249a99baac7e4a945e69bf5f66dfe
@@ -3969,7 +3969,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 4, y: 260}
+    uvTransform: {x: 4, y: 291}
   - name: Hood_Frame_11
     originalName: 
     pivot: {x: 0.5263158, y: 0.27272728}
@@ -4539,7 +4539,7 @@ ScriptedImporter:
     uvTransform: {x: 168, y: 119}
   - name: RighArm_Frame_0
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.4166667}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -4560,7 +4560,7 @@ ScriptedImporter:
     uvTransform: {x: 188, y: 433}
   - name: RighArm_Frame_1
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.4166667}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -4581,7 +4581,7 @@ ScriptedImporter:
     uvTransform: {x: 188, y: 453}
   - name: RighArm_Frame_2
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.5}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -4602,7 +4602,7 @@ ScriptedImporter:
     uvTransform: {x: 188, y: 473}
   - name: RighArm_Frame_3
     originalName: 
-    pivot: {x: 0.8333334, y: 0.9166667}
+    pivot: {x: 1.5, y: 1.5}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -4623,7 +4623,7 @@ ScriptedImporter:
     uvTransform: {x: 224, y: 152}
   - name: RighArm_Frame_4
     originalName: 
-    pivot: {x: 0.8333334, y: 0.9166667}
+    pivot: {x: 1.5, y: 1.5}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -4644,7 +4644,7 @@ ScriptedImporter:
     uvTransform: {x: 224, y: 172}
   - name: RighArm_Frame_5
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.4166667}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -4665,7 +4665,7 @@ ScriptedImporter:
     uvTransform: {x: 188, y: 493}
   - name: RighArm_Frame_6
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.4166667}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -4686,7 +4686,7 @@ ScriptedImporter:
     uvTransform: {x: 209, y: 52}
   - name: RighArm_Frame_7
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.4166667}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -4707,7 +4707,7 @@ ScriptedImporter:
     uvTransform: {x: 209, y: 72}
   - name: RighArm_Frame_8
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.4166667}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -4728,7 +4728,7 @@ ScriptedImporter:
     uvTransform: {x: 209, y: 92}
   - name: RighArm_Frame_9
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.4166667}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -4749,7 +4749,7 @@ ScriptedImporter:
     uvTransform: {x: 209, y: 112}
   - name: RighArm_Frame_10
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.3333334}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -4770,7 +4770,7 @@ ScriptedImporter:
     uvTransform: {x: 209, y: 132}
   - name: RighArm_Frame_11
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.3333334}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -4791,7 +4791,7 @@ ScriptedImporter:
     uvTransform: {x: 209, y: 152}
   - name: RighArm_Frame_12
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.3333334}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -4896,7 +4896,7 @@ ScriptedImporter:
     uvTransform: {x: 209, y: 252}
   - name: RighArm_Frame_17
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.4166667}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -4917,7 +4917,7 @@ ScriptedImporter:
     uvTransform: {x: 209, y: 272}
   - name: RighArm_Frame_18
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.4166667}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -4938,7 +4938,7 @@ ScriptedImporter:
     uvTransform: {x: 209, y: 292}
   - name: RighArm_Frame_19
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.4166667}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -4959,7 +4959,7 @@ ScriptedImporter:
     uvTransform: {x: 209, y: 312}
   - name: RighArm_Frame_20
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.4166667}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -4980,7 +4980,7 @@ ScriptedImporter:
     uvTransform: {x: 209, y: 332}
   - name: RighArm_Frame_21
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.4166667}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -5001,7 +5001,7 @@ ScriptedImporter:
     uvTransform: {x: 209, y: 352}
   - name: RighArm_Frame_22
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.5}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -5022,7 +5022,7 @@ ScriptedImporter:
     uvTransform: {x: 209, y: 372}
   - name: RighArm_Frame_23
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.5}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -5043,7 +5043,7 @@ ScriptedImporter:
     uvTransform: {x: 209, y: 392}
   - name: RighArm_Frame_24
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.4166667}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -5064,7 +5064,7 @@ ScriptedImporter:
     uvTransform: {x: 209, y: 412}
   - name: RighArm_Frame_25
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.4166667}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -5085,7 +5085,7 @@ ScriptedImporter:
     uvTransform: {x: 209, y: 432}
   - name: RighArm_Frame_26
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.4166667}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -5106,7 +5106,7 @@ ScriptedImporter:
     uvTransform: {x: 209, y: 452}
   - name: RighArm_Frame_27
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.4166667}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -5127,7 +5127,7 @@ ScriptedImporter:
     uvTransform: {x: 209, y: 472}
   - name: RighArm_Frame_28
     originalName: 
-    pivot: {x: 0.8666992, y: 0.9045436}
+    pivot: {x: 1.4285715, y: 1.4166667}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -5148,7 +5148,7 @@ ScriptedImporter:
     uvTransform: {x: 209, y: 492}
   - name: RighArm_Frame_29
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.4166667}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -5169,7 +5169,7 @@ ScriptedImporter:
     uvTransform: {x: 224, y: 52}
   - name: RighArm_Frame_30
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.4166667}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -5190,7 +5190,7 @@ ScriptedImporter:
     uvTransform: {x: 224, y: 72}
   - name: RighArm_Frame_31
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.5}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -5211,7 +5211,7 @@ ScriptedImporter:
     uvTransform: {x: 224, y: 92}
   - name: RighArm_Frame_32
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.5833334}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -5232,7 +5232,7 @@ ScriptedImporter:
     uvTransform: {x: 224, y: 112}
   - name: RighArm_Frame_33
     originalName: 
-    pivot: {x: 0.8571429, y: 0.9166667}
+    pivot: {x: 1.4285715, y: 1.4166667}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -5253,7 +5253,7 @@ ScriptedImporter:
     uvTransform: {x: 224, y: 132}
   - name: RighArm_Frame_34
     originalName: 
-    pivot: {x: 0.27272728, y: 0.9166667}
+    pivot: {x: 0.6363636, y: 1.4166667}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -5280,8 +5280,8 @@ ScriptedImporter:
     customData: 
     rect:
       serializedVersion: 2
-      x: 4
-      y: 501
+      x: 239
+      y: 52
       width: 12
       height: 7
     spriteID: db8237a3f1a767943a890e4bd0a78a23
@@ -5292,7 +5292,7 @@ ScriptedImporter:
     indices: 
     edges: []
     tessellationDetail: 0
-    uvTransform: {x: 4, y: 501}
+    uvTransform: {x: 239, y: 52}
   spriteSheetImportData: []
   tileSetImportData: []
   asepriteLayers:
@@ -6941,9 +6941,9 @@ ScriptedImporter:
       additiveSortOrder: 0
       cellRect:
         x: 22
-        y: 26
+        y: 25
         width: 19
-        height: 22
+        height: 23
       spriteId: 6adb6f8d1f9172b4d950895d83eaea37
     - name: Hood_Frame_1
       frameIndex: 1

@@ -28,8 +28,9 @@ namespace Runtime.Player
         [SerializeField] private float groundAngleThreshold = 45f;
         [SerializeField] private float groundCheckDistance = 0.1f;
         [SerializeField] private ContactFilter2D groundCastFilter;
+        [SerializeField] private Runtime.PlayerAnimation playerAnimation;
         #endregion
-
+        
         #region Private Variables
         private Vector2 _velocity;
 
@@ -42,11 +43,11 @@ namespace Runtime.Player
         private SpriteRenderer _sprite;
 
         private RaycastHit2D[] _results = new RaycastHit2D[10];
-
+        
         private bool _onGround = true;
         private bool _onLadder;
         private PlatformEffector2D _platform;
-
+        
         private Vector2Bool _isInput;
 
         private float _coyoteTimer;
@@ -58,7 +59,6 @@ namespace Runtime.Player
         {
             _rb = GetComponent<Rigidbody2D>();
             _col = GetComponent<Collider2D>();
-            _sprite = GetComponentInChildren<SpriteRenderer>();
 
             _moveAction = inputActions.FindAction("Player/Move");
             _jumpAction = inputActions.FindAction("Player/Jump");
@@ -89,11 +89,6 @@ namespace Runtime.Player
                 _onLadder && _isInput.y ? _velocity.y * climbingSpeed : _rb.linearVelocity.y
             );
 
-            if (_velocity.x > 0)
-                _sprite.flipX = false;
-            else if (_velocity.x < 0)
-                _sprite.flipX = true;
-
             if (_onGround)
                 _coyoteTimer = coyoteTime;
             else
@@ -102,6 +97,18 @@ namespace Runtime.Player
             _inputTimer -= Time.fixedDeltaTime;
 
             OnJumpBuffer();
+
+
+
+            
+            playerAnimation.SetMovementState(
+                _onGround,
+                _velocity.x,
+                _rb.linearVelocity.y
+            );
+
+
+
         }
 
         private void OnTriggerEnter2D(Collider2D other)
