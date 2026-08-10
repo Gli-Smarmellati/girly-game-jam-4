@@ -48,6 +48,7 @@ MonoBehaviour:
   m_surviveSceneChanges: 1
   <Severity>k__BackingField: 7
   m_audioSettings: {fileID: 11400000, guid: e83ed00b855b13b4fab83542e87817e8, type: 2}
+  m_Use: 1
 --- !u!114 &9004646809970771721
 MonoBehaviour:
   m_ObjectHideFlags: 0

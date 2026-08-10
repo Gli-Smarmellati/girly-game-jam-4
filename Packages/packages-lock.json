@@ -29,7 +29,7 @@
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "4a25bc0573603a2ee5a8c78396f8900798ba9fb1"
+      "hash": "c6743fea793230c543fb58f52927bd92128b1ded"
     },
     "com.itstheconnection.totalgraph": {
       "version": "https://www.gitlab.com/untold/total-graph.git",

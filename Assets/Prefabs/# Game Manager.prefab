@@ -47,3 +47,5 @@ MonoBehaviour:
   m_surviveSceneChanges: 0
   <Severity>k__BackingField: 7
   m_Player: {fileID: 0}
+  m_playerDeathLoseReason: All your layers have been peeled off and you didn't make
+    it to the princess...

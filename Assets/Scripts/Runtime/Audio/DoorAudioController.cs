@@ -1,35 +1,22 @@
+using FMODUnity;
 using UnityEngine;
 using Runtime.Environment;
 
 namespace Runtime.Audio
 {
     [AddComponentMenu("Audio/Door Audio Controller")]
-    [RequireComponent(typeof(AudioSource))]
     public class DoorAudioController : MonoBehaviour
     {
         #region Public Variables
         [Header("References")]
         [SerializeField] private DoorContext m_DoorContext;
-        [SerializeField] private AudioSource m_AudioSource;
 
         [Header("Audio Clips")]
-        [SerializeField] private AudioClip m_DoorUnlockedClip;
-        [SerializeField] private AudioClip m_DoorOpenedClip;
-        #endregion
-
-        #region Private Variables
-        #endregion
-
-        #region Properties
+        [SerializeField] private EventReference m_KeyInsertedSound;
+        [SerializeField] private EventReference m_DoorOpenedSound;
         #endregion
 
         #region Behaviour Callbacks
-        private void Awake()
-        {
-            if (!m_AudioSource)
-                m_AudioSource = GetComponent<AudioSource>();
-        }
-
         private void OnEnable()
         {
             if (m_DoorContext)
@@ -49,12 +36,6 @@ namespace Runtime.Audio
         }
         #endregion
 
-        #region Public Methods
-        #endregion
-
-        #region Private Methods
-        #endregion
-
         #region Event Methods
         private void HandleDoorUnlocked()
         {
@@ -65,10 +46,8 @@ namespace Runtime.Audio
         }
         private void HandleDoorOpened()
         {
-            if (m_DoorOpenedClip)
-            {
-                m_AudioSource.PlayOneShot(m_DoorOpenedClip);
-            }
+            if (!m_DoorOpenedSound.IsNull)
+                RuntimeManager.PlayOneShot(m_DoorOpenedSound);
         }
         #endregion
     }

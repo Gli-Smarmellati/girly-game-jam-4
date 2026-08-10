@@ -30,9 +30,9 @@ namespace Runtime.UI.Pages {
             if (!AudioManager.Singleton)
                 return;
 
-            m_MainVolumeSlider.SetValueSilently(AudioManager.Singleton.GetBusVolume(Bus.Main));
-            m_MusicVolumeSlider.SetValueSilently(AudioManager.Singleton.GetBusVolume(Bus.Music));
-            m_SfxVolumeSlider.SetValueSilently(AudioManager.Singleton.GetBusVolume(Bus.SFX));
+            m_MainVolumeSlider.SetDefaultValue(AudioManager.Singleton.GetBusVolume(Bus.Main), DefaultValueApplyMode.Silently);
+            m_MusicVolumeSlider.SetDefaultValue(AudioManager.Singleton.GetBusVolume(Bus.Music), DefaultValueApplyMode.Silently);
+            m_SfxVolumeSlider.SetDefaultValue(AudioManager.Singleton.GetBusVolume(Bus.SFX), DefaultValueApplyMode.Silently);
         }
         #endregion
 

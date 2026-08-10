@@ -53,5 +53,5 @@ namespace Runtime.VisualEffects
         {
         }
         #endregion
-        }
+    }
 }
