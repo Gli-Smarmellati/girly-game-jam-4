@@ -52,6 +52,9 @@ TagManager:
   - name: Characters
     uniqueID: 997043453
     locked: 0
+  - name: Player
+    uniqueID: 580315125
+    locked: 0
   - name: Foreground
     uniqueID: 1865550611
     locked: 0

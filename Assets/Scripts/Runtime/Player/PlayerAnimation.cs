@@ -1,0 +1,331 @@
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+namespace Runtime
+{
+    public class PlayerAnimation : MonoBehaviour
+    {
+        [Header("Animation")]
+        [SerializeField] private Animator animator;
+
+        [Header("Facing")]
+        [SerializeField] private Transform directionPivot;
+
+        [Header("Aim Pivots")]
+        [SerializeField] private Transform headPivot;
+        [SerializeField] private Transform rightArmPivot;
+        [SerializeField] private Transform leftArmPivot;
+
+        [Header("Weapon")]
+        [SerializeField] private Transform leftHandTarget;
+        [SerializeField] private bool hasWeapon = true;
+
+        [Header("Aim")]
+        [SerializeField] private float armAimSmoothing = 20f;
+        [SerializeField] private float headAimSmoothing = 12f;
+        [SerializeField] private float headRotationLimit = 15f;
+
+        [Header("Mouse Idle")]
+        [SerializeField] private float mouseIdleTime = 1.5f;
+        [SerializeField] private float mouseMovementThreshold = 1f;
+
+        [Header("Angle Offsets")]
+        [SerializeField] private float rightArmAngleOffset;
+        [SerializeField] private float leftArmAngleOffset;
+        [SerializeField] private float headAngleOffset;
+
+        private Camera _camera;
+        private Vector2 _aimPosition;
+        private Vector2 _lastMousePosition;
+
+        private float _mouseIdleTimer;
+
+        private bool _aimActive = true;
+        private bool _facingRight = true;
+        private bool _wasGrounded = true;
+
+        private static readonly int Speed =
+            Animator.StringToHash("Speed");
+
+        private static readonly int Grounded =
+            Animator.StringToHash("Grounded");
+
+        private static readonly int VerticalSpeed =
+            Animator.StringToHash("VerticalSpeed");
+
+        private static readonly int Land =
+            Animator.StringToHash("Land");
+
+        private static readonly int ArmsRelaxed =
+            Animator.StringToHash("ArmsRelaxed");
+
+        private static readonly int RunDirection =
+            Animator.StringToHash("RunDirection");
+
+
+        private void Awake()
+        {
+            _camera = Camera.main;
+            _lastMousePosition = Mouse.current.position.ReadValue();
+        }
+
+
+        private void Update()
+        {
+            UpdateMouse();
+            UpdateAimPosition();
+
+            animator.SetBool(
+                ArmsRelaxed,
+                !_aimActive || !hasWeapon
+            );
+        }
+
+
+        private void LateUpdate()
+        {
+            UpdateFacing();
+
+            if (_aimActive && hasWeapon)
+            {
+                AimPivot(
+                    rightArmPivot,
+                    _aimPosition,
+                    rightArmAngleOffset,
+                    armAimSmoothing
+                );
+
+                AimPivot(
+                    leftArmPivot,
+                    leftHandTarget.position,
+                    leftArmAngleOffset,
+                    armAimSmoothing
+                );
+
+                float headAngle =
+                    GetAngleToTarget(
+                        headPivot,
+                        _aimPosition
+                    ) + headAngleOffset;
+
+                headAngle = Mathf.Clamp(
+                    headAngle,
+                    -headRotationLimit,
+                    headRotationLimit
+                );
+
+                RotateTowards(
+                    headPivot,
+                    headAngle,
+                    headAimSmoothing
+                );
+            }
+            else
+            {
+                RotateTowards(
+                    rightArmPivot,
+                    0f,
+                    armAimSmoothing
+                );
+
+                RotateTowards(
+                    leftArmPivot,
+                    0f,
+                    armAimSmoothing
+                );
+
+                RotateTowards(
+                    headPivot,
+                    0f,
+                    headAimSmoothing
+                );
+            }
+        }
+
+
+        public void SetMovementState(
+            bool grounded,
+            float horizontalInput,
+            float verticalVelocity)
+        {
+            bool moving =
+                !Mathf.Approximately(
+                    horizontalInput,
+                    0f
+                );
+
+            animator.SetFloat(
+                Speed,
+                moving ? 1f : 0f
+            );
+
+            animator.SetBool(
+                Grounded,
+                grounded
+            );
+
+            animator.SetFloat(
+                VerticalSpeed,
+                verticalVelocity
+            );
+
+            if (moving)
+            {
+                bool movingForward =
+                    (_facingRight && horizontalInput > 0f) ||
+                    (!_facingRight && horizontalInput < 0f);
+
+                animator.SetFloat(
+                    RunDirection,
+                    movingForward ? 1f : -1f
+                );
+            }
+
+            if (grounded && !_wasGrounded)
+                animator.SetTrigger(Land);
+
+            _wasGrounded = grounded;
+        }
+
+
+        public void SetHasWeapon(bool value)
+        {
+            hasWeapon = value;
+        }
+
+
+        private void UpdateMouse()
+        {
+            Vector2 mousePosition =
+                Mouse.current.position.ReadValue();
+
+            if (
+                Vector2.Distance(
+                    mousePosition,
+                    _lastMousePosition
+                ) > mouseMovementThreshold
+            )
+            {
+                _mouseIdleTimer = 0f;
+                _aimActive = true;
+            }
+            else
+            {
+                _mouseIdleTimer += Time.deltaTime;
+
+                if (_mouseIdleTimer >= mouseIdleTime)
+                    _aimActive = false;
+            }
+
+            _lastMousePosition = mousePosition;
+        }
+
+
+        private void UpdateAimPosition()
+        {
+            Vector2 mouse =
+                Mouse.current.position.ReadValue();
+
+            Vector3 worldPosition =
+                _camera.ScreenToWorldPoint(
+                    new Vector3(
+                        mouse.x,
+                        mouse.y,
+                        Mathf.Abs(
+                            _camera.transform.position.z -
+                            transform.position.z
+                        )
+                    )
+                );
+
+            _aimPosition = worldPosition;
+        }
+
+
+        private void UpdateFacing()
+        {
+            if (!_aimActive)
+                return;
+
+            bool faceRight =
+                _aimPosition.x >=
+                directionPivot.position.x;
+
+            if (faceRight == _facingRight)
+                return;
+
+            _facingRight = faceRight;
+
+            Vector3 scale =
+                directionPivot.localScale;
+
+            scale.x =
+                Mathf.Abs(scale.x) *
+                (_facingRight ? 1f : -1f);
+
+            directionPivot.localScale = scale;
+        }
+
+
+        private void AimPivot(
+            Transform pivot,
+            Vector3 target,
+            float offset,
+            float smoothing)
+        {
+            RotateTowards(
+                pivot,
+                GetAngleToTarget(
+                    pivot,
+                    target
+                ) + offset,
+                smoothing
+            );
+        }
+
+
+        private float GetAngleToTarget(
+            Transform pivot,
+            Vector3 target)
+        {
+            Vector3 localTarget =
+                pivot.parent.InverseTransformPoint(
+                    target
+                );
+
+            Vector2 direction =
+                localTarget -
+                pivot.localPosition;
+
+            return Mathf.Atan2(
+                direction.y,
+                direction.x
+            ) * Mathf.Rad2Deg;
+        }
+
+
+        private void RotateTowards(
+            Transform target,
+            float targetAngle,
+            float smoothing)
+        {
+            float angle =
+                Mathf.LerpAngle(
+                    target.localEulerAngles.z,
+                    targetAngle,
+                    1f -
+                    Mathf.Exp(
+                        -smoothing *
+                        Time.deltaTime
+                    )
+                );
+
+            target.localRotation =
+                Quaternion.Euler(
+                    0f,
+                    0f,
+                    angle
+                );
+        }
+    }
+}
