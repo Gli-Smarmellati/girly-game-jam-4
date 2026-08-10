@@ -24,10 +24,6 @@ namespace Runtime.Environment
 
         public void Interact(DoorContext doorContext, PlayerContext player)
         {
-        }
-
-        public void OnPlayerEnterTrigger(DoorContext doorContext, PlayerContext player)
-        {
             if (doorContext.sceneToLoad != null)
             {
                 Debug.Log("Loading next level via UiLoadingScreen.");
@@ -37,6 +33,11 @@ namespace Runtime.Environment
             {
                 Debug.LogWarning("Scene to load is not assigned on this door!");
             }
+        }
+
+        public void OnPlayerEnterTrigger(DoorContext doorContext, PlayerContext player)
+        {
+
         }
 
         public void UpdateState(DoorContext doorContext)

@@ -1,0 +1,93 @@
+using System.Collections.Generic;
+using Runtime.Core;
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+namespace Runtime.Player
+{
+    using PlayerInt = IInteractWithContext<PlayerContext>;
+
+    [AddComponentMenu("Player/Interaction Controller (Player)")]
+    [RequireComponent(typeof(PlayerContext))]
+    public class PlayerInteractionController : MonoBehaviour
+    {
+        #region Public Variables
+        [Header("References")]
+        [SerializeField] private PlayerContext m_PlayerContext;
+
+        [Space]
+        [SerializeField] private InputActionAsset m_InputActions;
+        #endregion
+
+        #region Private Variables
+        private InputAction _interactAction;
+
+        private readonly List<PlayerInt> _interactables = new();
+        #endregion
+
+        #region Properties
+        #endregion
+
+        #region Behaviour Callbacks
+        private void OnValidate()
+        {
+            m_PlayerContext = GetComponent<PlayerContext>();
+        }
+
+        private void Awake()
+        {
+            _interactAction = m_InputActions.FindAction("Interact");
+            _interactAction.performed += OnInteract;
+        }
+
+        private void OnEnable()
+        {
+            _interactAction.Enable();
+        }
+
+        private void OnTriggerEnter2D(Collider2D other)
+        {
+            if (other.TryGetComponent(out PlayerInt interactable))
+            {
+                interactable.OnVanish += OnInteractableVanish;
+                _interactables.Add(interactable);
+            }
+        }
+
+        private void OnTriggerExit2D(Collider2D other)
+        {
+            if (!other.TryGetComponent(out PlayerInt interactable))
+                return;
+
+            if (_interactables.Remove(interactable))
+                interactable.OnVanish -= OnInteractableVanish;
+        }
+
+        private void OnDisable()
+        {
+            _interactAction.Disable();
+        }
+        #endregion
+
+        #region Public Methods
+        #endregion
+
+        #region Private Methods
+        #endregion
+
+        #region Event Methods
+        private void OnInteract(InputAction.CallbackContext context)
+        {
+            if (_interactables.Count <= 0)
+                return;
+
+            _interactables[0].Interact(m_PlayerContext);
+        }
+
+        private void OnInteractableVanish(PlayerInt interactable)
+        {
+            _interactables.Remove(interactable);
+        }
+        #endregion
+    }
+}

@@ -1,17 +1,22 @@
 using Izinspector.Runtime.Types;
 using System;
+using Runtime.Core;
 using Runtime.Player;
 using UnityEngine;
 
 namespace Runtime.Environment
 {
+    using PlayerInt = IInteractWithContext<PlayerContext>;
+
     [AddComponentMenu("Environment/Door Context")]
-    public class DoorContext : MonoBehaviour
+    public class DoorContext : MonoBehaviour, PlayerInt
     {
         #region Public Variables
         // Events
         public event Action OnDoorOpened;
         public event Action OnDoorUnlocked;
+
+        public event Action<PlayerInt> OnVanish;
 
         // States
         [Header("Configuration")]
@@ -58,6 +63,11 @@ namespace Runtime.Environment
         private void Update()
         {
             currentState?.UpdateState(this);
+        }
+
+        private void OnDisable()
+        {
+            OnVanish?.Invoke(this);
         }
         #endregion
 

@@ -1,11 +1,12 @@
 using CombatSystem.Runtime.Core;
+using Runtime.AI;
 using Runtime.Core;
 using UnityEngine;
 
 namespace Runtime.Player
 {
-    [AddComponentMenu("Core/Player Context")]
-    public class PlayerContext : MonoBehaviour
+    [AddComponentMenu("Player/Player Context")]
+    public class PlayerContext : MonoBehaviour, IContextProvider
     {
         #region Public Variables
         [field: Header("References")]
