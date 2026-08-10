@@ -8,18 +8,18 @@ using UnityEngine;
 namespace Runtime.Audio
 {
     [PublicAPI]
-    public enum MusicState
+    public enum SoundTrack
     {
-        Loading,
-        Menu,
-        Gameplay
+        [InspectorName("No Music")] None = -1,
+        [InspectorName("Main Menu")] Menu = 1,
+        [InspectorName("Soundtrack 01")] OST_01 = 2
     }
     
     [System.Serializable]
     public class MusicTrack
     {
         [field: SerializeField] public EventReference EventReference { get; private set; }
-        [field: SerializeField] public MusicState MusicStatement { get; private set; }
+        [field: SerializeField] public SoundTrack MusicStatement { get; private set; }
 
         [System.NonSerialized] public EventInstance MusicInstance;
     }
@@ -32,21 +32,21 @@ namespace Runtime.Audio
         #endregion
 
         #region Public Methods
-        public void ManageAudio(MusicState musicState) => CheckAudio(musicState);
+        public void RequestSoundtrack(SoundTrack soundTrack) => ChangeSoundtrack(soundTrack);
         #endregion
 
         #region Private Methods
-        private void CheckAudio(MusicState musicState)
+        private void ChangeSoundtrack(SoundTrack soundTrack)
         {
             foreach (var music in m_MusicTracks)
             {
-                if (music.MusicStatement == musicState)
+                if (music.MusicStatement == soundTrack)
                 {
-                    PlayAudio(ref music.MusicInstance, music.EventReference);
+                    StartPlayback(ref music.MusicInstance, music.EventReference);
                     continue;
                 }
 
-                StopAudio(ref music.MusicInstance);
+                StopPlayback(ref music.MusicInstance);
             }
         }
 
@@ -56,7 +56,7 @@ namespace Runtime.Audio
             return state != PLAYBACK_STATE.STOPPED;
         }
         
-        private static void PlayAudio(ref EventInstance audioToPlay, EventReference path)
+        private static void StartPlayback(ref EventInstance audioToPlay, EventReference path)
         {
             if (audioToPlay.isValid() && IsPlaying(ref audioToPlay))
                 return;
@@ -66,7 +66,7 @@ namespace Runtime.Audio
             audioToPlay.release();
         }
 
-        private static void StopAudio(ref EventInstance instance)
+        private static void StopPlayback(ref EventInstance instance)
         {
             if (!instance.isValid() && !IsPlaying(ref instance))
                 return;
