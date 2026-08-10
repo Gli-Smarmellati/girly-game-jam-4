@@ -13,7 +13,6 @@ GameObject:
   - component: {fileID: 897999982262916821}
   - component: {fileID: 1113558089635787259}
   - component: {fileID: 6766114248896494689}
-  - component: {fileID: 5219775637686125830}
   - component: {fileID: 3928465019550034675}
   - component: {fileID: 8509587615473564625}
   m_Layer: 0
@@ -110,6 +109,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.Environment.DoorContext
   keysRequired: 3
+  sceneToLoad:
+    d_sceneAsset: {fileID: 0}
+    m_scenePath: 
+    m_sceneName: 
   physicalCollider: {fileID: 3928465019550034675}
   spriteRenderer: {fileID: 8651977051589332294}
   lockedSprite: {fileID: 5213229242370633579, guid: e15710210b9558645867e0e8b6169b56, type: 3}
@@ -141,106 +144,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.Audio.DoorAudioController
   m_DoorContext: {fileID: 897999982262916821}
-  m_AudioSource: {fileID: 5219775637686125830}
-  m_DoorUnlockedClip: {fileID: 0}
-  m_DoorOpenedClip: {fileID: 0}
---- !u!82 &5219775637686125830
-AudioSource:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5545337687976960197}
-  m_Enabled: 1
-  serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
-  m_Volume: 1
-  m_Pitch: 1
-  Loop: 0
-  Mute: 0
-  Spatialize: 0
-  SpatializePostEffects: 0
-  Priority: 128
-  DopplerLevel: 1
-  MinDistance: 1
-  MaxDistance: 500
-  Pan2D: 0
-  rolloffMode: 0
-  BypassEffects: 0
-  BypassListenerEffects: 0
-  BypassReverbZones: 0
-  rolloffCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    - serializedVersion: 3
-      time: 1
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  panLevelCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  spreadCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  reverbZoneMixCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
+  m_DoorUnlockedClip:
+    Guid:
+      Data1: -360068606
+      Data2: 1244695277
+      Data3: 230288800
+      Data4: -188572015
+    Path: event:/SFX/Props/Door Unlock
+  m_DoorOpenedSound:
+    Guid:
+      Data1: 1166197151
+      Data2: 1225035248
+      Data3: -2408576
+      Data4: -80219332
+    Path: event:/SFX/Props/Door Open
 --- !u!61 &3928465019550034675
 BoxCollider2D:
   m_ObjectHideFlags: 0
