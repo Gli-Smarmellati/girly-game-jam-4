@@ -66,8 +66,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
+  m_Sprite: {fileID: -1152990506, guid: 691e5bd68c932684a9081eb945c3c0a1, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -75,7 +75,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
+  m_PixelsPerUnitMultiplier: 0.6
 --- !u!114 &847096202383761414
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -131,10 +131,10 @@ RectTransform:
   m_Father: {fileID: 1804087458197983546}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 4}
-  m_Pivot: {x: 0.5, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &5071054139716122244
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -163,8 +163,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
+  m_Sprite: {fileID: -912784721, guid: 691e5bd68c932684a9081eb945c3c0a1, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -172,7 +172,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
+  m_PixelsPerUnitMultiplier: 0.6
 --- !u!114 &6763796808286302709
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -207,8 +207,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: SmartUI.Runtime::SmartUI.Runtime.UI.Feedbacks.UiTabColorLerpFeedback
   m_eventHandler: {fileID: 7140251911985736931}
   m_image: {fileID: 5120288469766981636}
-  m_onColor: {r: 1, g: 1, b: 1, a: 1}
-  m_offColor: {r: 1, g: 1, b: 1, a: 0}
+  m_onColor: {r: 1, g: 1, b: 1, a: 0}
+  m_offColor: {r: 1, g: 1, b: 1, a: 1}
 --- !u!1 &3718067411893216250
 GameObject:
   m_ObjectHideFlags: 0
@@ -240,8 +240,8 @@ RectTransform:
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 7429877834860980813}
-  - {fileID: 1446495572917011483}
   - {fileID: 7178667579350314205}
+  - {fileID: 1446495572917011483}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -268,7 +268,7 @@ MonoBehaviour:
     m_SelectOnDown: {fileID: 0}
     m_SelectOnLeft: {fileID: 0}
     m_SelectOnRight: {fileID: 0}
-  m_Transition: 1
+  m_Transition: 0
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 0.011764706}
     m_HighlightedColor: {r: 1, g: 1, b: 1, a: 0.29803923}
@@ -310,10 +310,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.HorizontalLayoutGroup
   m_Padding:
-    m_Left: 20
-    m_Right: 20
-    m_Top: 0
-    m_Bottom: 0
+    m_Left: 32
+    m_Right: 32
+    m_Top: 24
+    m_Bottom: 24
   m_ChildAlignment: 0
   m_Spacing: 0
   m_ChildForceExpandWidth: 0
@@ -391,15 +391,15 @@ MonoBehaviour:
       m_Calls: []
   m_text: Label
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 505e9a88feb333b4c82b94f893c293bb, type: 2}
-  m_sharedMaterial: {fileID: -5595267118606549961, guid: 505e9a88feb333b4c82b94f893c293bb, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: aa05fd42bcf29c24589c9779b30c94db, type: 2}
+  m_sharedMaterial: {fileID: 6918552772452463591, guid: aa05fd42bcf29c24589c9779b30c94db, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4282386734
+  m_fontColor: {r: 0.18039216, g: 0.03529412, b: 0.2509804, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -424,7 +424,7 @@ MonoBehaviour:
   m_fontSizeMax: 72
   m_fontStyle: 0
   m_HorizontalAlignment: 1
-  m_VerticalAlignment: 512
+  m_VerticalAlignment: 8192
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -475,5 +475,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: SmartUI.Runtime::SmartUI.Runtime.UI.Feedbacks.UiTabColorLerpFeedback
   m_eventHandler: {fileID: 7140251911985736931}
   m_image: {fileID: 7517153262390775325}
-  m_onColor: {r: 1, g: 1, b: 1, a: 1}
-  m_offColor: {r: 1, g: 1, b: 1, a: 0.4}
+  m_onColor: {r: 1, g: 0.95294124, b: 0.7725491, a: 1}
+  m_offColor: {r: 0.18039216, g: 0.03529412, b: 0.2509804, a: 1}
