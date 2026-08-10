@@ -205,10 +205,10 @@ GameObject:
   - component: {fileID: 2367430553057357125}
   - component: {fileID: 6675914546008539086}
   - component: {fileID: 5761102168993844888}
+  - component: {fileID: 1168708142057176501}
   - component: {fileID: 2775671703761703808}
   - component: {fileID: 6426308601430101179}
   - component: {fileID: 6462871950161284743}
-  - component: {fileID: 1168708142057176501}
   m_Layer: 6
   m_Name: Player
   m_TagString: Player
@@ -398,6 +398,33 @@ MonoBehaviour:
   <Health>k__BackingField: {fileID: 6525713231563752441}
   <PlayerMovement>k__BackingField: {fileID: 9141156631948577809}
   <Keys>k__BackingField: {fileID: 2775671703761703808}
+--- !u!114 &1168708142057176501
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2382247144118151968}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d02adda4fdc37846a50450550537726, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  animator: {fileID: 6346518008069858213}
+  directionPivot: {fileID: 6936005165749911041}
+  headPivot: {fileID: 7420483558647750234}
+  rightArmPivot: {fileID: 5402390028641753748}
+  leftArmPivot: {fileID: 3929284765129003628}
+  leftHandTarget: {fileID: 4940786795684192790}
+  hasWeapon: 1
+  armAimSmoothing: 20
+  headAimSmoothing: 12
+  headRotationLimit: 15
+  mouseIdleTime: 1.5
+  mouseMovementThreshold: 1
+  rightArmAngleOffset: 0
+  leftArmAngleOffset: 0
+  headAngleOffset: 0
 --- !u!114 &2775671703761703808
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -438,33 +465,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.Environment.CameraBoundaryHelper
   m_Confiner: {fileID: 5452063523459817735}
---- !u!114 &1168708142057176501
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2382247144118151968}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5d02adda4fdc37846a50450550537726, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  animator: {fileID: 6346518008069858213}
-  directionPivot: {fileID: 6936005165749911041}
-  headPivot: {fileID: 7420483558647750234}
-  rightArmPivot: {fileID: 5402390028641753748}
-  leftArmPivot: {fileID: 3929284765129003628}
-  leftHandTarget: {fileID: 4940786795684192790}
-  hasWeapon: 1
-  armAimSmoothing: 20
-  headAimSmoothing: 12
-  headRotationLimit: 15
-  mouseIdleTime: 1.5
-  mouseMovementThreshold: 1
-  rightArmAngleOffset: 0
-  leftArmAngleOffset: 0
-  headAngleOffset: 0
 --- !u!1 &3057859021063328588
 GameObject:
   m_ObjectHideFlags: 0
