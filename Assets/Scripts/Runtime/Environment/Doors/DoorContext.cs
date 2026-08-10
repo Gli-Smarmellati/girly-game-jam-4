@@ -1,3 +1,4 @@
+using Izinspector.Runtime.Types;
 using Runtime.Core;
 using System;
 using UnityEngine;
@@ -16,6 +17,9 @@ namespace Runtime.Environment
         [Header("Configuration")]
         public int keysRequired = 3;
 
+        [Header("Level Transition")]
+        public SceneReference sceneToLoad;
+
         [Header("References")]
         public Collider2D physicalCollider;
         public SpriteRenderer spriteRenderer;
@@ -23,7 +27,7 @@ namespace Runtime.Environment
         [Header("Sprites")]
         public Sprite lockedSprite;
         public Sprite unlockedSprite;
-        public Sprite openSprite;
+        public Sprite openSprite; 
 
         public DoorStateLocked LockedState { get; private set; }
         public DoorStateUnlocked UnlockedState { get; private set; }
