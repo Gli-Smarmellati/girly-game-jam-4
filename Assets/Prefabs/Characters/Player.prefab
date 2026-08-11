@@ -231,11 +231,11 @@ GameObject:
   - component: {fileID: 6338846341260983270}
   - component: {fileID: 8284901051096499208}
   - component: {fileID: 4785211807945135465}
-  - component: {fileID: 9141156631948577809}
   - component: {fileID: 6525713231563752441}
   - component: {fileID: 2367430553057357125}
   - component: {fileID: 6675914546008539086}
   - component: {fileID: 5761102168993844888}
+  - component: {fileID: 9141156631948577809}
   - component: {fileID: 649444062848886907}
   - component: {fileID: 1168708142057176501}
   - component: {fileID: 2775671703761703808}
@@ -262,10 +262,10 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 5347624947534736359}
+  - {fileID: 6936005165749911041}
   - {fileID: 988059406870620410}
   - {fileID: 5927423698541325178}
   - {fileID: 1994642644067676897}
-  - {fileID: 6936005165749911041}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!50 &8284901051096499208
@@ -341,42 +341,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.4, y: 1.2}
   m_EdgeRadius: 0
---- !u!114 &9141156631948577809
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2382247144118151968}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2113b0952dcdd354aaadaa77e4d0dc45, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  inputActions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-  speed: 6
-  jumpHeight: 12
-  coyoteTime: 0.2
-  inputBuffer: 0.2
-  jumpCanceler: 0.5
-  climbingSpeed: 6
-  groundAngleThreshold: 45
-  groundCheckDistance: 0.1
-  groundCastFilter:
-    useTriggers: 0
-    useLayerMask: 1
-    useDepth: 0
-    useOutsideDepth: 0
-    useNormalAngle: 0
-    useOutsideNormalAngle: 0
-    layerMask:
-      serializedVersion: 2
-      m_Bits: 4097
-    minDepth: 0
-    maxDepth: 0
-    minNormalAngle: 0
-    maxNormalAngle: 0
-  playerAnimation: {fileID: 1168708142057176501}
 --- !u!114 &6525713231563752441
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -430,6 +394,42 @@ MonoBehaviour:
   <Health>k__BackingField: {fileID: 6525713231563752441}
   <PlayerMovement>k__BackingField: {fileID: 9141156631948577809}
   <Keys>k__BackingField: {fileID: 2775671703761703808}
+--- !u!114 &9141156631948577809
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2382247144118151968}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2113b0952dcdd354aaadaa77e4d0dc45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  inputActions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  speed: 6
+  jumpHeight: 12
+  coyoteTime: 0.2
+  inputBuffer: 0.2
+  jumpCanceler: 0.5
+  climbingSpeed: 6
+  groundAngleThreshold: 45
+  groundCheckDistance: 0.1
+  groundCastFilter:
+    useTriggers: 0
+    useLayerMask: 1
+    useDepth: 0
+    useOutsideDepth: 0
+    useNormalAngle: 0
+    useOutsideNormalAngle: 0
+    layerMask:
+      serializedVersion: 2
+      m_Bits: 4097
+    minDepth: 0
+    maxDepth: 0
+    minNormalAngle: 0
+    maxNormalAngle: 0
+  playerAnimation: {fileID: 1168708142057176501}
 --- !u!114 &649444062848886907
 MonoBehaviour:
   m_ObjectHideFlags: 0
