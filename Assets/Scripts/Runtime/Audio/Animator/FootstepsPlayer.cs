@@ -14,7 +14,7 @@ namespace Runtime.Audio
 
         #region Public Variables
         [SerializeField] private EventReference m_FootstepsSound;
-        [SerializeField, EnumOptions(new[]{ "Ground", "Grass" })] private string m_DefaultGroundType = "Ground";
+        [SerializeField, EnumOptions(new[]{ "Ground", "Grass", "Chain", "Ladder", "Concrete" })] private string m_DefaultGroundType = "Ground";
         #endregion
 
         #region Private Variables

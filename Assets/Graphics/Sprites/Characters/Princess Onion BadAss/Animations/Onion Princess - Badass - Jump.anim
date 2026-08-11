@@ -6,7 +6,7 @@ AnimationClip:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Jump
+  m_Name: Onion Princess - Badass - Jump
   serializedVersion: 7
   m_Legacy: 0
   m_Compressed: 0
@@ -28,7 +28,7 @@ AnimationClip:
         inWeight: {x: 0, y: 0, z: 0.33333334}
         outWeight: {x: 0, y: 0, z: 0.33333334}
       - serializedVersion: 3
-        time: 0.33333334
+        time: 0.16666667
         value: {x: 0, y: 0, z: 0}
         inSlope: {x: Infinity, y: Infinity, z: 0}
         outSlope: {x: 0, y: Infinity, z: 0}
@@ -53,7 +53,7 @@ AnimationClip:
         inWeight: {x: 0, y: 0, z: 0.33333334}
         outWeight: {x: 0, y: 0, z: 0.33333334}
       - serializedVersion: 3
-        time: 0.33333334
+        time: 0.16666667
         value: {x: 0.125, y: -0.21875, z: 0}
         inSlope: {x: Infinity, y: Infinity, z: 0}
         outSlope: {x: 0, y: Infinity, z: 0}
@@ -78,7 +78,7 @@ AnimationClip:
         inWeight: {x: 0, y: 0, z: 0.33333334}
         outWeight: {x: 0, y: 0, z: 0.33333334}
       - serializedVersion: 3
-        time: 0.33333334
+        time: 0.16666667
         value: {x: -0.125, y: -0.21875, z: 0}
         inSlope: {x: Infinity, y: Infinity, z: 0}
         outSlope: {x: 0, y: Infinity, z: 0}
@@ -103,7 +103,7 @@ AnimationClip:
         inWeight: {x: 0, y: 0, z: 0.33333334}
         outWeight: {x: 0, y: 0, z: 0.33333334}
       - serializedVersion: 3
-        time: 0.16666667
+        time: 0.083333336
         value: {x: 0, y: 0.1875, z: 0}
         inSlope: {x: Infinity, y: Infinity, z: 0}
         outSlope: {x: 0, y: Infinity, z: 0}
@@ -122,11 +122,11 @@ AnimationClip:
     curve:
     - time: 0
       value: {fileID: -4640539435959936443, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
-    - time: 0.16666667
+    - time: 0.083333336
       value: {fileID: -625309198649596588, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
-    - time: 0.33333334
+    - time: 0.16666667
       value: {fileID: -8601644146559352436, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
-    - time: 0.5
+    - time: 0.41666666
       value: {fileID: -2481516103824073647, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
     attribute: m_Sprite
     path: Dress
@@ -137,11 +137,11 @@ AnimationClip:
     curve:
     - time: 0
       value: {fileID: -1800839759947749825, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
-    - time: 0.16666667
+    - time: 0.083333336
       value: {fileID: -6485021137610901116, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
-    - time: 0.33333334
+    - time: 0.16666667
       value: {fileID: -6483885307290882271, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
-    - time: 0.5
+    - time: 0.41666666
       value: {fileID: 4602526339794565991, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
     attribute: m_Sprite
     path: Legs
@@ -152,18 +152,18 @@ AnimationClip:
     curve:
     - time: 0
       value: {fileID: -5544191540867913339, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
-    - time: 0.16666667
+    - time: 0.083333336
       value: {fileID: -9067562818682016256, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
-    - time: 0.33333334
+    - time: 0.16666667
       value: {fileID: 6326705663343059539, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
-    - time: 0.5
+    - time: 0.41666666
       value: {fileID: -1526634961163913657, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
     attribute: m_Sprite
     path: HeadPivot/Hood
     classID: 212
     script: {fileID: 0}
     flags: 2
-  m_SampleRate: 60
+  m_SampleRate: 12
   m_WrapMode: 0
   m_Bounds:
     m_Center: {x: 0, y: 0, z: 0}
@@ -251,7 +251,7 @@ AnimationClip:
     m_AdditiveReferencePoseClip: {fileID: 0}
     m_AdditiveReferencePoseTime: 0
     m_StartTime: 0
-    m_StopTime: 0.51666665
+    m_StopTime: 0.5
     m_OrientationOffsetY: 0
     m_Level: 0
     m_CycleOffset: 0
@@ -302,7 +302,7 @@ AnimationClip:
         inWeight: 0
         outWeight: 0
       - serializedVersion: 3
-        time: 0.33333334
+        time: 0.16666667
         value: 0
         inSlope: Infinity
         outSlope: Infinity
@@ -374,7 +374,7 @@ AnimationClip:
         inWeight: 0
         outWeight: 0
       - serializedVersion: 3
-        time: 0.33333334
+        time: 0.16666667
         value: -0.21875
         inSlope: Infinity
         outSlope: Infinity
@@ -446,7 +446,7 @@ AnimationClip:
         inWeight: 0
         outWeight: 0
       - serializedVersion: 3
-        time: 0.33333334
+        time: 0.16666667
         value: -0.21875
         inSlope: Infinity
         outSlope: Infinity
@@ -518,7 +518,7 @@ AnimationClip:
         inWeight: 0
         outWeight: 0
       - serializedVersion: 3
-        time: 0.16666667
+        time: 0.083333336
         value: 0.1875
         inSlope: Infinity
         outSlope: Infinity
@@ -558,4 +558,11 @@ AnimationClip:
   m_EulerEditorCurves: []
   m_HasGenericRootTransform: 0
   m_HasMotionFloatCurves: 0
-  m_Events: []
+  m_Events:
+  - time: 0
+    functionName: PlaySound
+    data: event:/SFX/Actions/Jump
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 1
+    messageOptions: 0
