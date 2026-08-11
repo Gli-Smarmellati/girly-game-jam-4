@@ -17,6 +17,8 @@ namespace Runtime
         [SerializeField] private Transform leftArmPivot;
 
         [Header("Weapon")]
+        [SerializeField] private Transform leftHandPoint;
+        [SerializeField] private Transform leftHandTarget;
         [SerializeField] private bool hasWeapon = true;
 
         [Header("Aim")]
@@ -62,7 +64,6 @@ namespace Runtime
         private static readonly int RunDirection =
             Animator.StringToHash("RunDirection");
 
-
         private static readonly int SwordSwing =
             Animator.StringToHash("SwordSwing");
 
@@ -95,7 +96,7 @@ namespace Runtime
             if (_aimActive && hasWeapon)
             {
                 AimRightArm();
-                FollowRightArmWithLeftArm();
+                AimLeftHandToTarget();
                 AimHead();
             }
             else
@@ -160,7 +161,9 @@ namespace Runtime
             }
 
             if (grounded && !_wasGrounded)
+            {
                 animator.SetTrigger(Land);
+            }
 
             _wasGrounded = grounded;
         }
@@ -176,6 +179,7 @@ namespace Runtime
         {
             animator.SetTrigger(SwordSwing);
         }
+
 
         private void UpdateMouse()
         {
@@ -197,7 +201,9 @@ namespace Runtime
                 _mouseIdleTimer += Time.deltaTime;
 
                 if (_mouseIdleTimer >= mouseIdleTime)
+                {
                     _aimActive = false;
+                }
             }
 
             _lastMousePosition = mousePosition;
@@ -228,14 +234,18 @@ namespace Runtime
         private void UpdateFacing()
         {
             if (!_aimActive)
+            {
                 return;
+            }
 
             bool faceRight =
                 _aimPosition.x >=
                 directionPivot.position.x;
 
             if (faceRight == _facingRight)
+            {
                 return;
+            }
 
             _facingRight = faceRight;
 
@@ -267,13 +277,36 @@ namespace Runtime
             );
         }
 
-        private void FollowRightArmWithLeftArm()
+
+        private void AimLeftHandToTarget()
         {
-            float rightArmAngle =
-                rightArmPivot.localEulerAngles.z;
+            Vector3 localHandPosition =
+                leftArmPivot.parent.InverseTransformPoint(
+                    leftHandPoint.position
+                );
+
+            Vector3 localTargetPosition =
+                leftArmPivot.parent.InverseTransformPoint(
+                    leftHandTarget.position
+                );
+
+            Vector2 handDirection =
+                localHandPosition -
+                leftArmPivot.localPosition;
+
+            Vector2 targetDirection =
+                localTargetPosition -
+                leftArmPivot.localPosition;
+
+            float correctionAngle =
+                Vector2.SignedAngle(
+                    handDirection,
+                    targetDirection
+                );
 
             float targetAngle =
-                rightArmAngle +
+                leftArmPivot.localEulerAngles.z +
+                correctionAngle +
                 leftArmAngleOffset;
 
             RotateTowards(
