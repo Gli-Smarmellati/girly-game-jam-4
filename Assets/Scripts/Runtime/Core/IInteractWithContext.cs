@@ -1,13 +1,27 @@
 using System;
 using Runtime.AI;
-using Runtime.Player;
 
 namespace Runtime.Core
 {
-    public interface IInteractWithContext<in T> where T : IContextProvider
+    public interface IInteractWithContext<T> : IComparable<IInteractWithContext<T>> where T : IContextProvider
     {
-        public event Action<IInteractWithContext<T>> OnVanish;
+        #region Properties
+        public int Priority => 0;
+        #endregion
 
+        #region Events
+        public event Action<IInteractWithContext<T>> OnVanish;
+        #endregion
+
+        #region Public Methods
         public void Interact(T context);
+
+        public void Focus() { }
+        public void Unfocus() { }
+        #endregion
+
+        #region Overrides
+        int IComparable<IInteractWithContext<T>>.CompareTo(IInteractWithContext<T> other) => Priority.CompareTo(other.Priority);
+        #endregion
     }
 }

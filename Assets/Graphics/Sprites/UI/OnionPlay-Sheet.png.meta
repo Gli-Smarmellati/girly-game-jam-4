@@ -669,7 +669,7 @@ TextureImporter:
         width: 83
         height: 57
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -678,6 +678,72 @@ TextureImporter:
       bones: []
       spriteID: f2bdf9eb816ce164f8cd5fa2e1494b17
       internalID: -73125138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onion_Small
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 525
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f772994476246cd44b1796caa6693892
+      internalID: 1058528026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onion_SmallCut
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 493
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48a0672d3af23df4a98a32b45c307658
+      internalID: -793501640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onion_SmallCut_Outline
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 493
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d80ada037bb804448dda94f8eb680a5
+      internalID: -1024266645
       vertices: []
       indices: 
       edges: []
@@ -700,6 +766,9 @@ TextureImporter:
       OnionPlay-Sheet_12: -4087242038833058592
       OnionPlay-Sheet_14: 1297004833881617456
       OnionPlay-Sheet_5: 4803786371502479955
+      Onion_Small: 1058528026
+      Onion_SmallCut: -793501640
+      Onion_SmallCut_Outline: -1024266645
       UI_Icon_Play_Hover: -8165254778187708464
       UI_Icon_Play_Normal: 7326792970672505953
       UI_Icon_Play_Pressed: 4439129681807923586

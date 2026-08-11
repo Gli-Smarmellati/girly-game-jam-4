@@ -43,11 +43,11 @@ namespace Runtime.Player
         private SpriteRenderer _sprite;
 
         private RaycastHit2D[] _results = new RaycastHit2D[10];
-        
+
         private bool _onGround = true;
         private bool _onLadder;
         private PlatformEffector2D _platform;
-        
+
         private Vector2Bool _isInput;
 
         private float _coyoteTimer;
@@ -84,10 +84,15 @@ namespace Runtime.Player
         {
             _onGround = RaycastGround();
 
+            var verticalVelocity = _rb.linearVelocity.y;
+            if (_onLadder && (!_jumpAction.IsPressed() || _isInput.y))
+                verticalVelocity = _isInput.y ? _velocity.y * climbingSpeed : 0f;
+
             _rb.linearVelocity = new Vector2(
                 _velocity.x * speed,
-                _onLadder && _isInput.y ? _velocity.y * climbingSpeed : _rb.linearVelocity.y
+                verticalVelocity
             );
+
 
             if (_onGround)
                 _coyoteTimer = coyoteTime;
@@ -98,19 +103,14 @@ namespace Runtime.Player
 
             OnJumpBuffer();
 
+            if (!playerAnimation)
+                return;
 
-
-            if (playerAnimation != null)
-            {
-                playerAnimation.SetMovementState(
-                    _onGround,
-                    _velocity.x,
-                    _rb.linearVelocity.y
-                );
-            }
-
-
-
+            playerAnimation.SetMovementState(
+                _onGround,
+                _velocity.x,
+                _rb.linearVelocity.y
+            );
         }
 
         private void OnTriggerEnter2D(Collider2D other)
@@ -123,19 +123,6 @@ namespace Runtime.Player
         {
             if (other.CompareTag("Ladder"))
                 _onLadder = false;
-        }
-
-        private void OnCollisionEnter2D(Collision2D other) => other.collider.TryGetComponent(out _platform);
-
-        private void OnCollisionStay2D(Collision2D other)
-        {
-            if (!other.collider.TryGetComponent(out PlatformEffector2D platform))
-                return;
-
-            if (_platform != platform)
-                return;
-
-            _platform = null;
         }
 
         private void OnDisable()
@@ -168,25 +155,27 @@ namespace Runtime.Player
                 var angle = Vector2.Angle(hit.normal, Vector2.up);
                 if (angle <= groundAngleThreshold)
                 {
+                    _platform = hit.collider.GetComponent<PlatformEffector2D>();
                     return true;
                 }
             }
 
+            _platform = null;
             return false;
         }
 
         private void OnJumpBuffer()
         {
-            if (_inputTimer > 0 && _coyoteTimer > 0)
-            {
-                _rb.linearVelocity = new Vector2(
-                    _rb.linearVelocity.x,
-                    jumpHeight
-                );
+            if (_inputTimer <= 0 || _coyoteTimer <= 0)
+                return;
 
-                _inputTimer = 0;
-                _coyoteTimer = 0;
-            }
+            _rb.linearVelocity = new Vector2(
+                _rb.linearVelocity.x,
+                jumpHeight
+            );
+
+            _inputTimer = 0;
+            _coyoteTimer = 0;
         }
 
         private IEnumerator DropThroughPlatformCO(PlatformEffector2D platform)
@@ -197,7 +186,7 @@ namespace Runtime.Player
             Physics2D.IgnoreCollision(_col, platCollider);
             _rb.AddForce(Vector2.down * 2f, ForceMode2D.Impulse);
 
-            yield return new WaitForSeconds(0.1f);
+            yield return new WaitForSeconds(0.2f);
 
             Physics2D.IgnoreCollision(_col, platCollider, false);
         }

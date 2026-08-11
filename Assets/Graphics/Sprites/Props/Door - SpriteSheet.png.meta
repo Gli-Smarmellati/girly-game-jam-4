@@ -192,7 +192,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Door - Opening
+      name: Door - Highlight
       rect:
         serializedVersion: 2
         x: 96
@@ -228,9 +228,9 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       Door - Closed: -677426880
+      Door - Highlight: -1453887589
       Door - Locked: -2364998538108853322
       Door - Opened: 1410538634
-      Door - Opening: -1453887589
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

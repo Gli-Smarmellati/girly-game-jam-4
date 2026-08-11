@@ -38,6 +38,7 @@ namespace Runtime.Player
         {
             _interactAction = m_InputActions.FindAction("Interact");
             _interactAction.performed += OnInteract;
+            _interactAction.canceled += OnInteract;
         }
 
         private void OnEnable()
@@ -47,11 +48,13 @@ namespace Runtime.Player
 
         private void OnTriggerEnter2D(Collider2D other)
         {
-            if (other.TryGetComponent(out PlayerInt interactable))
-            {
-                interactable.OnVanish += OnInteractableVanish;
-                _interactables.Add(interactable);
-            }
+            if (!other.TryGetComponent(out PlayerInt interactable))
+                return;
+
+            interactable.OnVanish += OnInteractableVanish;
+            _interactables.Add(interactable);
+
+            RefreshInteractableList();
         }
 
         private void OnTriggerExit2D(Collider2D other)
@@ -59,8 +62,13 @@ namespace Runtime.Player
             if (!other.TryGetComponent(out PlayerInt interactable))
                 return;
 
-            if (_interactables.Remove(interactable))
-                interactable.OnVanish -= OnInteractableVanish;
+            if (!_interactables.Remove(interactable))
+                return;
+
+            interactable.OnVanish -= OnInteractableVanish;
+            interactable.Unfocus();
+
+            RefreshInteractableList();
         }
 
         private void OnDisable()
@@ -73,6 +81,14 @@ namespace Runtime.Player
         #endregion
 
         #region Private Methods
+        private void RefreshInteractableList()
+        {
+            _interactables.Sort();
+            _interactables.ForEach(i => i.Unfocus());
+
+            if (_interactables.Count > 0)
+                _interactables[0].Focus();
+        }
         #endregion
 
         #region Event Methods
@@ -84,10 +100,7 @@ namespace Runtime.Player
             _interactables[0].Interact(m_PlayerContext);
         }
 
-        private void OnInteractableVanish(PlayerInt interactable)
-        {
-            _interactables.Remove(interactable);
-        }
+        private void OnInteractableVanish(PlayerInt interactable) => _interactables.Remove(interactable);
         #endregion
     }
 }

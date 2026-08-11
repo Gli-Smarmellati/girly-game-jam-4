@@ -3,6 +3,7 @@ using System;
 using Runtime.Core;
 using Runtime.Player;
 using UnityEngine;
+using UnityEngine.Events;
 
 namespace Runtime.Environment
 {
@@ -22,22 +23,23 @@ namespace Runtime.Environment
         [Header("Configuration")]
         public int keysRequired = 3;
 
+        [field: Space]
+        [field: SerializeField] public int Priority { get; private set; } = -1;
+
         [Header("Level Transition")]
         public SceneReference sceneToLoad;
 
         [Header("References")]
         public Collider2D physicalCollider;
         public SpriteRenderer spriteRenderer;
+        [SerializeField] private GameObject highlight;
 
         [Header("Sprites")]
         public Sprite lockedSprite;
         public Sprite unlockedSprite;
-        public Sprite openSprite; 
+        public Sprite openSprite;
 
-        public DoorStateLocked LockedState { get; private set; }
-        public DoorStateUnlocked UnlockedState { get; private set; }
-        public DoorStateOpened OpenedState { get; private set; }
-
+        public UnityEvent<bool> OnDoorStateChange;
         #endregion
 
         #region Private Variables
@@ -45,6 +47,9 @@ namespace Runtime.Environment
         #endregion
 
         #region Properties
+        public DoorStateLocked LockedState { get; private set; }
+        public DoorStateUnlocked UnlockedState { get; private set; }
+        public DoorStateOpened OpenedState { get; private set; }
         #endregion
 
         #region Behaviour Callbacks
@@ -53,42 +58,29 @@ namespace Runtime.Environment
             LockedState = new DoorStateLocked();
             UnlockedState = new DoorStateUnlocked();
             OpenedState = new DoorStateOpened();
+
+            Unfocus();
         }
 
-        private void Start()
-        {
-            TransitionToState(LockedState);
-        }
+        private void Start() => TransitionToState(LockedState);
 
-        private void Update()
-        {
-            currentState?.UpdateState(this);
-        }
+        private void Update() => currentState?.UpdateState(this);
 
-        private void OnDisable()
-        {
-            OnVanish?.Invoke(this);
-        }
+        private void OnDisable() => OnVanish?.Invoke(this);
+        #endregion
+
+        #region Overrides
+        public void Interact(PlayerContext player) => currentState?.Interact(this, player);
+
+        public void Focus() => highlight?.SetActive(currentState is DoorStateOpened);
+
+        public void Unfocus() => highlight?.SetActive(false);
         #endregion
 
         #region Public Methods
-        
-        // Events
-        public void TriggerDoorOpened()
-        {
-            OnDoorOpened?.Invoke();
-        }
+        public void TriggerDoorOpened() => OnDoorOpened?.Invoke();
 
-        public void TriggerDoorUnlocked()
-        {
-            OnDoorUnlocked?.Invoke();
-        }
-
-        // States
-        public void Interact(PlayerContext player)
-        {
-            currentState?.Interact(this, player);
-        }
+        public void TriggerDoorUnlocked() => OnDoorUnlocked?.Invoke();
 
         public void TransitionToState(IDoorState newState)
         {

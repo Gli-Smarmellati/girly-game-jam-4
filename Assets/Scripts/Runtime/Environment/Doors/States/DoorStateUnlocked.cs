@@ -11,6 +11,7 @@ namespace Runtime.Environment
 
             doorContext.spriteRenderer.sprite = doorContext.unlockedSprite;
             doorContext.TriggerDoorUnlocked();
+            doorContext.OnDoorStateChange?.Invoke(true);
         }
 
         public void Interact(DoorContext doorContext, PlayerContext player)

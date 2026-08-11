@@ -13,6 +13,8 @@ namespace Runtime.Environment
             {
                 doorContext.physicalCollider.enabled = true;
             }
+
+            doorContext.OnDoorStateChange?.Invoke(false);
         }
 
         public void Interact(DoorContext doorContext, PlayerContext player)

@@ -126,6 +126,7 @@ GameObject:
   - component: {fileID: 4918748922727005755}
   - component: {fileID: 7179701231722816186}
   - component: {fileID: 6130701082674497304}
+  - component: {fileID: 8862548607152783924}
   m_Layer: 7
   m_Name: Sprite
   m_TagString: Untagged
@@ -229,3 +230,18 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &8862548607152783924
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3750990882993123684}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbedcc0731914fb1a073ad356982db5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.VisualEffects.VfxTrailGhost
+  m_ParticlePrefab: {fileID: 4137264364432164297, guid: b0f6163b3fd569e49aa7dc5e5d85ece6, type: 3}
+  m_SpriteRenderer: {fileID: 7179701231722816186}
+  m_MaxParticles: 5
