@@ -12,6 +12,7 @@ namespace Runtime.Player
         [field: Header("References")]
         [field: SerializeField] public Health Health { get; private set; }
         [field: SerializeField] public PlayerMovementController PlayerMovement { get; private set; }
+        [field: SerializeField] public PlayerAnimation PlayerAnimation { get; private set; }
         [field: SerializeField] public KeysHolder Keys { get; private set; }
         #endregion
 

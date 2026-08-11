@@ -28,7 +28,7 @@ namespace Runtime.Player
         [SerializeField] private float groundAngleThreshold = 45f;
         [SerializeField] private float groundCheckDistance = 0.1f;
         [SerializeField] private ContactFilter2D groundCastFilter;
-        [SerializeField] private Runtime.PlayerAnimation playerAnimation;
+        [SerializeField] private PlayerAnimation playerAnimation;
         #endregion
         
         #region Private Variables
