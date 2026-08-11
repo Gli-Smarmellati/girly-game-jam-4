@@ -13,6 +13,7 @@ namespace Runtime.Player
         [field: SerializeField] public Health Health { get; private set; }
         [field: SerializeField] public PlayerMovementController PlayerMovement { get; private set; }
         [field: SerializeField] public PlayerInteractionController PlayerInteraction { get; private set; }
+        [field: SerializeField] public PlayerAnimation PlayerAnimation { get; private set; }
         [field: SerializeField] public KeysHolder Keys { get; private set; }
         #endregion
 
@@ -29,6 +30,7 @@ namespace Runtime.Player
             PlayerMovement ??= GetComponent<PlayerMovementController>();
             PlayerInteraction ??= GetComponent<PlayerInteractionController>();
             Keys ??= GetComponent<KeysHolder>();
+            PlayerAnimation ??= GetComponent<PlayerAnimation>();
         }
 
         private void Awake() => GameManager.OnGameStateChanged += OnGameStateChanged;
