@@ -6,7 +6,7 @@ AnimationClip:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Fall
+  m_Name: Onion Princess - Badass - Fall
   serializedVersion: 7
   m_Legacy: 0
   m_Compressed: 0
@@ -86,11 +86,11 @@ AnimationClip:
     curve:
     - time: 0
       value: {fileID: -4796813246404517344, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
-    - time: 0.16666667
+    - time: 0.083333336
       value: {fileID: -2023850087078557526, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
-    - time: 0.33333334
+    - time: 0.16666667
       value: {fileID: -8655101960566580208, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
-    - time: 0.5
+    - time: 0.25
       value: {fileID: -8655101960566580208, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
     attribute: m_Sprite
     path: Dress
@@ -101,11 +101,11 @@ AnimationClip:
     curve:
     - time: 0
       value: {fileID: -3661373086426611217, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
-    - time: 0.16666667
+    - time: 0.083333336
       value: {fileID: 2639008686786260543, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
-    - time: 0.33333334
+    - time: 0.16666667
       value: {fileID: -6863403720352813806, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
-    - time: 0.5
+    - time: 0.25
       value: {fileID: -2987441406047687700, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
     attribute: m_Sprite
     path: Legs
@@ -116,18 +116,18 @@ AnimationClip:
     curve:
     - time: 0
       value: {fileID: -1536703084520788821, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
-    - time: 0.16666667
+    - time: 0.083333336
       value: {fileID: -1662865948480013170, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
-    - time: 0.33333334
+    - time: 0.16666667
       value: {fileID: 7658789015065664420, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
-    - time: 0.5
+    - time: 0.25
       value: {fileID: -1185250801503098715, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
     attribute: m_Sprite
     path: HeadPivot/Hood
     classID: 212
     script: {fileID: 0}
     flags: 2
-  m_SampleRate: 60
+  m_SampleRate: 12
   m_WrapMode: 0
   m_Bounds:
     m_Center: {x: 0, y: 0, z: 0}
@@ -215,7 +215,7 @@ AnimationClip:
     m_AdditiveReferencePoseClip: {fileID: 0}
     m_AdditiveReferencePoseTime: 0
     m_StartTime: 0
-    m_StopTime: 0.51666665
+    m_StopTime: 0.33333334
     m_OrientationOffsetY: 0
     m_Level: 0
     m_CycleOffset: 0

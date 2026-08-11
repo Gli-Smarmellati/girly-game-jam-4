@@ -5,7 +5,7 @@
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "d9bc8c685a1d85fd10e3fdf03acf6d90c6b77211"
+      "hash": "644d54110ca4f043078aac0dbc38eba2e0c7eb42"
     },
     "com.itstheconnection.izinspector": {
       "version": "https://www.gitlab.com/untold/izinspector.git",
@@ -29,7 +29,7 @@
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "c6743fea793230c543fb58f52927bd92128b1ded"
+      "hash": "da65ac08d3726e0fb3a99613b69ec46aae80aaef"
     },
     "com.itstheconnection.totalgraph": {
       "version": "https://www.gitlab.com/untold/total-graph.git",
