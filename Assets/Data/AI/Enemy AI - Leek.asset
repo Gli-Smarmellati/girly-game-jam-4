@@ -107,7 +107,7 @@ MonoBehaviour:
       data:
         <Uid>k__BackingField: 3205a9bb-026d-48c8-a16f-37e6ed6c5826
         <Calculate>k__BackingField: 1
-        m_time: 1
+        m_time: 0.2
         m_random: 0
         m_maxTime: 1
     - rid: 1008
