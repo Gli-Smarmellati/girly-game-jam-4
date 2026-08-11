@@ -12,6 +12,7 @@ namespace Runtime.Player
         [field: Header("References")]
         [field: SerializeField] public Health Health { get; private set; }
         [field: SerializeField] public PlayerMovementController PlayerMovement { get; private set; }
+        [field: SerializeField] public PlayerInteractionController PlayerInteraction { get; private set; }
         [field: SerializeField] public KeysHolder Keys { get; private set; }
         #endregion
 
@@ -22,6 +23,17 @@ namespace Runtime.Player
         #endregion
 
         #region Behaviour Callbacks
+        private void OnValidate()
+        {
+            Health ??= GetComponent<Health>();
+            PlayerMovement ??= GetComponent<PlayerMovementController>();
+            PlayerInteraction ??= GetComponent<PlayerInteractionController>();
+            Keys ??= GetComponent<KeysHolder>();
+        }
+
+        private void Awake() => GameManager.OnGameStateChanged += OnGameStateChanged;
+
+        private void OnDestroy() => GameManager.OnGameStateChanged -= OnGameStateChanged;
         #endregion
 
         #region Public Methods
@@ -31,6 +43,22 @@ namespace Runtime.Player
         #endregion
 
         #region Event Methods
+        private void OnGameStateChanged(GameState gameState)
+        {
+            switch (gameState)
+            {
+                case GameState.Paused:
+                    Health.enabled = false;
+                    PlayerMovement.enabled = false;
+                    PlayerInteraction.enabled = false;
+                    break;
+                case GameState.Playing:
+                    Health.enabled = true;
+                    PlayerMovement.enabled = true;
+                    PlayerInteraction.enabled = true;
+                    break;
+            }
+        }
         #endregion
     }
 }
