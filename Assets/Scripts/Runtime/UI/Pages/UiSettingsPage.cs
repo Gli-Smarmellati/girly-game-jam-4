@@ -1,6 +1,5 @@
 using SmartUI.Runtime.UI.Components;
 using UnityEngine;
-using UnityEngine.EventSystems;
 
 namespace Runtime.UI.Pages
 {
