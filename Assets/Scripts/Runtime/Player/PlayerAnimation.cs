@@ -17,7 +17,6 @@ namespace Runtime
         [SerializeField] private Transform leftArmPivot;
 
         [Header("Weapon")]
-        [SerializeField] private Transform leftHandTarget;
         [SerializeField] private bool hasWeapon = true;
 
         [Header("Aim")]
@@ -35,6 +34,7 @@ namespace Runtime
         [SerializeField] private float headAngleOffset;
 
         private Camera _camera;
+
         private Vector2 _aimPosition;
         private Vector2 _lastMousePosition;
 
@@ -63,10 +63,16 @@ namespace Runtime
             Animator.StringToHash("RunDirection");
 
 
+        private static readonly int SwordSwing =
+            Animator.StringToHash("SwordSwing");
+
+
         private void Awake()
         {
             _camera = Camera.main;
-            _lastMousePosition = Mouse.current.position.ReadValue();
+
+            _lastMousePosition =
+                Mouse.current.position.ReadValue();
         }
 
 
@@ -88,37 +94,9 @@ namespace Runtime
 
             if (_aimActive && hasWeapon)
             {
-                AimPivot(
-                    rightArmPivot,
-                    _aimPosition,
-                    rightArmAngleOffset,
-                    armAimSmoothing
-                );
-
-                AimPivot(
-                    leftArmPivot,
-                    leftHandTarget.position,
-                    leftArmAngleOffset,
-                    armAimSmoothing
-                );
-
-                float headAngle =
-                    GetAngleToTarget(
-                        headPivot,
-                        _aimPosition
-                    ) + headAngleOffset;
-
-                headAngle = Mathf.Clamp(
-                    headAngle,
-                    -headRotationLimit,
-                    headRotationLimit
-                );
-
-                RotateTowards(
-                    headPivot,
-                    headAngle,
-                    headAimSmoothing
-                );
+                AimRightArm();
+                FollowRightArmWithLeftArm();
+                AimHead();
             }
             else
             {
@@ -194,6 +172,11 @@ namespace Runtime
         }
 
 
+        public void PlaySwordSwing()
+        {
+            animator.SetTrigger(SwordSwing);
+        }
+
         private void UpdateMouse()
         {
             Vector2 mousePosition =
@@ -267,19 +250,60 @@ namespace Runtime
         }
 
 
-        private void AimPivot(
-            Transform pivot,
-            Vector3 target,
-            float offset,
-            float smoothing)
+        private void AimRightArm()
         {
-            RotateTowards(
-                pivot,
+            float angle =
                 GetAngleToTarget(
-                    pivot,
-                    target
-                ) + offset,
-                smoothing
+                    rightArmPivot,
+                    _aimPosition
+                );
+
+            angle += rightArmAngleOffset;
+
+            RotateTowards(
+                rightArmPivot,
+                angle,
+                armAimSmoothing
+            );
+        }
+
+        private void FollowRightArmWithLeftArm()
+        {
+            float rightArmAngle =
+                rightArmPivot.localEulerAngles.z;
+
+            float targetAngle =
+                rightArmAngle +
+                leftArmAngleOffset;
+
+            RotateTowards(
+                leftArmPivot,
+                targetAngle,
+                armAimSmoothing
+            );
+        }
+
+
+        private void AimHead()
+        {
+            float angle =
+                GetAngleToTarget(
+                    headPivot,
+                    _aimPosition
+                );
+
+            angle += headAngleOffset;
+
+            angle = Mathf.Clamp(
+                angle,
+                -headRotationLimit,
+                headRotationLimit
+            );
+
+            RotateTowards(
+                headPivot,
+                angle,
+                headAimSmoothing
             );
         }
 
