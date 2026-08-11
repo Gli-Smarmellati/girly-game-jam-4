@@ -11,7 +11,8 @@ namespace Runtime.AI {
         #endregion
 
         #region Behaviour Callbacks
-        protected override void Awake() {
+        protected override void Awake()
+        {
             base.Awake();
 
             ShowGhost(false);
@@ -29,15 +30,13 @@ namespace Runtime.AI {
         #endregion
 
         #region Public Methods
-        public void ShowGhost(bool show) => m_ProjectileGhost.enabled = show;
+        public void ShowGhost(bool show)
+        {
+            if (m_ProjectileGhost)
+                m_ProjectileGhost.enabled = show;
+        }
 
         public void Aim(Vector2 direction) => m_Muzzle.right = direction;
-        #endregion
-
-        #region Private Methods
-        #endregion
-
-        #region Event Methods
         #endregion
     }
 }
