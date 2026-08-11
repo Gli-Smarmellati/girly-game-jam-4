@@ -145,6 +145,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Melee.MeleeAnimatorEventReceiver2D
   <HitBox>k__BackingField: {fileID: 5944223880443094492}
   m_autoCreateHitBoxIfNone: 1
+  m_sprite: {fileID: 2782038997487209933}
   m_selfHitBox: {fileID: 0}
   m_broadcastUp: 0
   m_filter:
@@ -222,6 +223,7 @@ GameObject:
   - component: {fileID: 6122823964620177325}
   - component: {fileID: 3839413387282911452}
   - component: {fileID: 5155415137911658710}
+  - component: {fileID: -8596467887122877572}
   m_Layer: 7
   m_Name: Enemy - Beetroot
   m_TagString: Untagged
@@ -364,6 +366,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Core.Health
   <MaxHealth>k__BackingField: 3
   m_modifiers: []
+--- !u!114 &-8596467887122877572
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3908075499643660409}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4cc12250c01b40da8238260057ee7476, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Utility.Pause.PauseAI
+  m_MachineExecutor: {fileID: 6122823964620177325}
 --- !u!1 &4023575138924787852
 GameObject:
   m_ObjectHideFlags: 0

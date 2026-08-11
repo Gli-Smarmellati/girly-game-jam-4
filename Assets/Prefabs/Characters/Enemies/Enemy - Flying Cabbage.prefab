@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 2989262397451843601}
   - component: {fileID: 8365035592192518631}
   - component: {fileID: 7520339634110921767}
+  - component: {fileID: -5883267234479682155}
   m_Layer: 7
   m_Name: Enemy - Flying Cabbage
   m_TagString: Untagged
@@ -175,6 +176,19 @@ MonoBehaviour:
   m_defaultProjectilePrefab: {fileID: 6338388778528101602, guid: f148f3b029a41394b873bde8566ec5b4, type: 3}
   <SpawnPoint>k__BackingField: {fileID: 8051185732757515962}
   m_shootForce: 10
+--- !u!114 &-5883267234479682155
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 93484406171929316}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4cc12250c01b40da8238260057ee7476, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Utility.Pause.PauseAI
+  m_MachineExecutor: {fileID: 6909894865267243586}
 --- !u!1 &419609934895280301
 GameObject:
   m_ObjectHideFlags: 0

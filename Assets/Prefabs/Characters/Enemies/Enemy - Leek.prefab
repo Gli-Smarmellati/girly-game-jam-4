@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 3652028934254191450}
   - component: {fileID: 2200414251724091927}
   - component: {fileID: 5636200866235729404}
+  - component: {fileID: -7848134328880906420}
   m_Layer: 7
   m_Name: Enemy - Leek
   m_TagString: Untagged
@@ -173,6 +174,19 @@ MonoBehaviour:
   m_defaultProjectilePrefab: {fileID: 4101888762301705936, guid: 456bd0a5b1b3cca46bb5ef0f9bff99e6, type: 3}
   <SpawnPoint>k__BackingField: {fileID: 2409234387523823937}
   m_shootForce: 4
+--- !u!114 &-7848134328880906420
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 528636730015659708}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4cc12250c01b40da8238260057ee7476, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Utility.Pause.PauseAI
+  m_MachineExecutor: {fileID: 8930714412228980523}
 --- !u!1 &2841326135307623904
 GameObject:
   m_ObjectHideFlags: 0
