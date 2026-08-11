@@ -1,0 +1,799 @@
+fileFormatVersion: 2
+guid: 691e5bd68c932684a9081eb945c3c0a1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4060634216271273562
+    second: OnionPlay-Sheet_0
+  - first:
+      213: -742096986031195552
+    second: OnionPlay-Sheet_1
+  - first:
+      213: 2516942137645910468
+    second: OnionPlay-Sheet_2
+  - first:
+      213: -5274892111743932200
+    second: OnionPlay-Sheet_3
+  - first:
+      213: 8097127464626971225
+    second: OnionPlay-Sheet_4
+  - first:
+      213: 4803786371502479955
+    second: OnionPlay-Sheet_5
+  - first:
+      213: -8165254778187708464
+    second: OnionPlay-Sheet_6
+  - first:
+      213: 7326792970672505953
+    second: OnionPlay-Sheet_7
+  - first:
+      213: 4439129681807923586
+    second: OnionPlay-Sheet_8
+  - first:
+      213: 639866819581621186
+    second: OnionPlay-Sheet_9
+  - first:
+      213: 5015628575548883961
+    second: OnionPlay-Sheet_10
+  - first:
+      213: -5496786657966131238
+    second: OnionPlay-Sheet_11
+  - first:
+      213: -4087242038833058592
+    second: OnionPlay-Sheet_12
+  - first:
+      213: 2801279808039672477
+    second: OnionPlay-Sheet_13
+  - first:
+      213: 1297004833881617456
+    second: OnionPlay-Sheet_14
+  - first:
+      213: 290957902382458461
+    second: OnionPlay-Sheet_15
+  - first:
+      213: 7502225637929209986
+    second: OnionPlay-Sheet_16
+  - first:
+      213: 5214978266132571307
+    second: OnionPlay-Sheet_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UI_OnionBig_Hover
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 597
+        width: 118
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1aa58c1bab5a7c0800000000000000
+      internalID: -4060634216271273562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Onion_Normal
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 612
+        width: 83
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06af8b619ba83b5f0800000000000000
+      internalID: -742096986031195552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_OnionBig_Pressed
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 597
+        width: 116
+        height: 108
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9c892f989fde220800000000000000
+      internalID: 2516942137645910468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_OnionBig_SkinRipped
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 438
+        width: 64
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d82efa6291dbc6b0800000000000000
+      internalID: -5274892111743932200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_OnionBig_Skin
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 443
+        width: 118
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95266265786ce5070800000000000000
+      internalID: 8097127464626971225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Icon_Play_Hover
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 333
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d78f856a003fae80800000000000000
+      internalID: -8165254778187708464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Icon_Play_Normal
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 333
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16483c7436ffda560800000000000000
+      internalID: 7326792970672505953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Icon_Play_Pressed
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 333
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 289dd041de4fa9d30800000000000000
+      internalID: 4439129681807923586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Icon_Shutdown_Hover
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 176
+        width: 64
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c3b8b47b7341e800800000000000000
+      internalID: 639866819581621186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Icon_Shutdown_Normal
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 176
+        width: 64
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad772d568ad77b3b0800000000000000
+      internalID: -5496786657966131238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Icon_Shutdown_Pressed
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 176
+        width: 64
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9adda2c42520e620800000000000000
+      internalID: 2801279808039672477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Icon_Settings_Hover
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 29
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d566910bba0b90400800000000000000
+      internalID: 290957902382458461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Icon_Settings_Normal
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 29
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280599d18724d1860800000000000000
+      internalID: 7502225637929209986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Icon_Settings_Pressed
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 29
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4e6385a135f5840800000000000000
+      internalID: 5214978266132571307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Onion_Panel_Normal
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 519
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 5, y: 5, z: 5, w: 5}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37f7faa4df413ae4b99f743030c34638
+      internalID: 2106002790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Onion_Button_Normal
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 522
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 3, y: 3, z: 3, w: 3}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f987e01e1d112b54e97a9b49227b9ebe
+      internalID: -1152990506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Onion_Button_Peel
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 522
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 3, y: 3, z: 3, w: 3}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c93075c90c124d74794e3dda080f64fe
+      internalID: -912784721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Onion_Container
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 492
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 5, y: 5, z: 5, w: 5}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ba495dccafdf0544b6d79d446debdc7
+      internalID: -718203916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Onion_Panel_Hover
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 546
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 5, y: 5, z: 5, w: 5}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 156925658e669914cbe480fcd9108088
+      internalID: 596573300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Onion_Scrollbar
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 503
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 3, y: 3, z: 3, w: 3}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfc98e9f3649a8544aae0206c9ce3b62
+      internalID: 1831522498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Onion_Scrollbar_Handle
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 496
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 2, y: 2, z: 2, w: 2}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1842424b42bdec540bd47e44fba4e16b
+      internalID: -73879842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Onion_Button_Hover
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 522
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 3, y: 3, z: 3, w: 3}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fbed6f17d1929748b28fc54ee6ddb1e
+      internalID: 1887802032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Onion_Skin
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 546
+        width: 83
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2bdf9eb816ce164f8cd5fa2e1494b17
+      internalID: -73125138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onion_Small
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 525
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f772994476246cd44b1796caa6693892
+      internalID: 1058528026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onion_SmallCut
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 493
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48a0672d3af23df4a98a32b45c307658
+      internalID: -793501640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onion_SmallCut_Outline
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 493
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d80ada037bb804448dda94f8eb680a5
+      internalID: -1024266645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6ffeeefac3de7ca4e876a0f4b3ae010e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      OnionPlay-Sheet_10: 5015628575548883961
+      OnionPlay-Sheet_12: -4087242038833058592
+      OnionPlay-Sheet_14: 1297004833881617456
+      OnionPlay-Sheet_5: 4803786371502479955
+      Onion_Small: 1058528026
+      Onion_SmallCut: -793501640
+      Onion_SmallCut_Outline: -1024266645
+      UI_Icon_Play_Hover: -8165254778187708464
+      UI_Icon_Play_Normal: 7326792970672505953
+      UI_Icon_Play_Pressed: 4439129681807923586
+      UI_Icon_Settings_Hover: 290957902382458461
+      UI_Icon_Settings_Normal: 7502225637929209986
+      UI_Icon_Settings_Pressed: 5214978266132571307
+      UI_Icon_Shutdown_Hover: 639866819581621186
+      UI_Icon_Shutdown_Normal: -5496786657966131238
+      UI_Icon_Shutdown_Pressed: 2801279808039672477
+      UI_OnionBig_Hover: -4060634216271273562
+      UI_OnionBig_Pressed: 2516942137645910468
+      UI_OnionBig_Skin: 8097127464626971225
+      UI_OnionBig_SkinRipped: -5274892111743932200
+      UI_Onion_Button_Hover: 1887802032
+      UI_Onion_Button_Normal: -1152990506
+      UI_Onion_Button_Peel: -912784721
+      UI_Onion_Container: -718203916
+      UI_Onion_Normal: -742096986031195552
+      UI_Onion_Panel_Hover: 596573300
+      UI_Onion_Panel_Normal: 2106002790
+      UI_Onion_Scrollbar: 1831522498
+      UI_Onion_Scrollbar_Handle: -73879842
+      UI_Onion_Skin: -73125138
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -48,6 +48,7 @@ MonoBehaviour:
   m_surviveSceneChanges: 1
   <Severity>k__BackingField: 7
   m_audioSettings: {fileID: 11400000, guid: e83ed00b855b13b4fab83542e87817e8, type: 2}
+  m_Use: 1
 --- !u!114 &9004646809970771721
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -70,20 +71,12 @@ MonoBehaviour:
         Data3: 0
         Data4: 0
       Path: 
-    <MusicStatement>k__BackingField: 0
-  - <EventReference>k__BackingField:
-      Guid:
-        Data1: 0
-        Data2: 0
-        Data3: 0
-        Data4: 0
-      Path: 
     <MusicStatement>k__BackingField: 1
   - <EventReference>k__BackingField:
       Guid:
-        Data1: 0
-        Data2: 0
-        Data3: 0
-        Data4: 0
-      Path: 
+        Data1: 690233096
+        Data2: 1133633950
+        Data3: 26506370
+        Data4: -168290715
+      Path: event:/Soundtracks/OST 01
     <MusicStatement>k__BackingField: 2

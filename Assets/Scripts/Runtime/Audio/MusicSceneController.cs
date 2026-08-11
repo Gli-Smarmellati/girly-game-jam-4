@@ -6,8 +6,7 @@ namespace Runtime.Audio
     public class MusicSceneController : MonoBehaviour
     {
         #region Public Variables
-        [Tooltip("Choose the state for current scene")]
-        [SerializeField] private MusicState m_MusicState;
+        [SerializeField] private SoundTrack m_Track;
         #endregion
 
         #region Behaviour Callbacks
@@ -15,7 +14,12 @@ namespace Runtime.Audio
         #endregion
         
         #region Private Methods
-        private void ManageAudio() => MusicManager.Singleton?.ManageAudio(m_MusicState);
+        private void ManageAudio() {
+            if (MusicManager.Singleton)
+                MusicManager.Singleton.RequestSoundtrack(m_Track);
+            else
+                Debug.LogWarning($"Couldn't start soundtrack '{m_Track}'\n'{nameof(MusicManager)}' instance was not set\n", this);
+        }
         #endregion
     }
 }

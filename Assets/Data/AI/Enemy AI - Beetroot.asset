@@ -1,0 +1,346 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 694774c96fab4158b3563cf348f0bd98, type: 3}
+  m_Name: Enemy AI - Beetroot
+  m_EditorClassIdentifier: ItsTheConnection.ScriptedStateMachine.Runtime::ScriptedStateMachine.Runtime.Core.ScriptedStateMachineSO
+  m_didInit: 1
+  m_selectedLayerIndex: 0
+  m_logLevel: 3
+  m_nodes:
+  - rid: 8622305503934939404
+  - rid: 8622305503934939405
+  - rid: 8622305503934939406
+  - rid: 1000
+  - rid: 1004
+  - rid: 1009
+  - rid: 1011
+  m_links:
+  - rid: 1001
+  - rid: 1005
+  - rid: 1007
+  - rid: 1013
+  - rid: 1015
+  - rid: 1016
+  - rid: 1021
+  - rid: 1017
+  m_uid: 1cdf5464-b77f-4fab-9e1f-1f5a0bb94779
+  m_name: Base Layer
+  m_subGraphs: []
+  m_variables: []
+  m_exposedVariables:
+  - displayName: Move Speed
+    groupName: Patrol
+    propertyPath: m_nodes.Array.data[3].m_behaviours.Array.data[0].m_MoveSpeed
+  - displayName: Move Speed
+    groupName: Chase
+    propertyPath: m_nodes.Array.data[5].m_behaviours.Array.data[0].m_MoveSpeed
+  - displayName: Anim Speed Modifier
+    groupName: Chase
+    propertyPath: m_nodes.Array.data[5].m_behaviours.Array.data[0].m_AnimSpeedModifier
+  m_exposedGroupInfos:
+  - isExpanded: 1
+    groupName: Patrol
+  - isExpanded: 1
+    groupName: Chase
+  references:
+    version: 2
+    RefIds:
+    - rid: 1000
+      type: {class: SSMState, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        m_name: Patrol
+        m_uid: 87e25c43-5199-432c-8de7-61bf9a56d4ee
+        m_linkAllowance: -1
+        m_position: {x: 270, y: 240}
+        m_behaviours:
+        - rid: 1003
+        m_tags: []
+    - rid: 1001
+      type: {class: SSMLink, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 1
+        colorKey: Default
+        m_name: 
+        m_uid: b93b7780-a0a8-4257-ac97-0656e58d9847
+        m_virtualizeConnection: 0
+        m_virtualConnectionLocalPosition: {x: 0, y: 0}
+        m_sourceId: entry
+        m_targetId: d7c565ca-9605-475f-8d40-56877f4f1cc6
+        <colorDim>k__BackingField: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+        <color>k__BackingField: {r: 1, g: 1, b: 1, a: 1}
+        <colorHighlight>k__BackingField: {r: 0.27, g: 0.75, b: 1, a: 1}
+        <Mute>k__BackingField: 0
+        m_conditions:
+        - rid: 1002
+    - rid: 1002
+      type: {class: AutoExitCondition, ns: ScriptedStateMachine.Runtime.Conditions, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        <Uid>k__BackingField: 88a7aab4-2084-4987-a718-c8f7b188b57e
+        <Calculate>k__BackingField: 1
+    - rid: 1003
+      type: {class: EnemyPatrolState, ns: Runtime.AI.StateMachines, asm: Assembly-CSharp}
+      data:
+        <Uid>k__BackingField: 615a619c-b135-4936-b6f2-bbb00bfbba92
+        <Execute>k__BackingField: 1
+        m_MoveSpeed: 1
+        m_EscapeOnReachEnd: 1
+    - rid: 1004
+      type: {class: SSMState, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        m_name: Idle
+        m_uid: d7c565ca-9605-475f-8d40-56877f4f1cc6
+        m_linkAllowance: -1
+        m_position: {x: 270, y: 180}
+        m_behaviours:
+        - rid: 1023
+        m_tags: []
+    - rid: 1005
+      type: {class: SSMLink, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        m_name: 
+        m_uid: 694aa216-e22b-4e48-8ee9-3317658a40c6
+        m_virtualizeConnection: 0
+        m_virtualConnectionLocalPosition: {x: 0, y: 0}
+        m_sourceId: 87e25c43-5199-432c-8de7-61bf9a56d4ee
+        m_targetId: d7c565ca-9605-475f-8d40-56877f4f1cc6
+        <colorDim>k__BackingField: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+        <color>k__BackingField: {r: 1, g: 1, b: 1, a: 1}
+        <colorHighlight>k__BackingField: {r: 0.27, g: 0.75, b: 1, a: 1}
+        <Mute>k__BackingField: 0
+        m_conditions:
+        - rid: 1006
+    - rid: 1006
+      type: {class: EscapeCondition, ns: ScriptedStateMachine.Runtime.Conditions, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        <Uid>k__BackingField: 00af3f10-8109-443b-807f-257e0ba5cc79
+        <Calculate>k__BackingField: 1
+        m_hash: 0
+    - rid: 1007
+      type: {class: SSMLink, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        m_name: 
+        m_uid: 75600e99-d5aa-4bb9-ac3b-3042a8565878
+        m_virtualizeConnection: 0
+        m_virtualConnectionLocalPosition: {x: 0, y: 0}
+        m_sourceId: d7c565ca-9605-475f-8d40-56877f4f1cc6
+        m_targetId: 87e25c43-5199-432c-8de7-61bf9a56d4ee
+        <colorDim>k__BackingField: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+        <color>k__BackingField: {r: 1, g: 1, b: 1, a: 1}
+        <colorHighlight>k__BackingField: {r: 0.27, g: 0.75, b: 1, a: 1}
+        <Mute>k__BackingField: 0
+        m_conditions:
+        - rid: 1008
+    - rid: 1008
+      type: {class: TimerCondition, ns: ScriptedStateMachine.Examples.Runtime.Conditions, asm: ItsTheConnection.ScriptedStateMachine.Examples.Runtime}
+      data:
+        <Uid>k__BackingField: 969bbdd9-f425-4aee-acfd-5f196af6e8fb
+        <Calculate>k__BackingField: 1
+        m_time: 1
+        m_random: 0
+        m_maxTime: 1.5
+    - rid: 1009
+      type: {class: SSMState, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        m_name: Chase
+        m_uid: 5d86fa83-d22a-4f0c-b5d9-8b7f25730d8e
+        m_linkAllowance: -1
+        m_position: {x: 450, y: 240}
+        m_behaviours:
+        - rid: 1010
+        m_tags: []
+    - rid: 1010
+      type: {class: EnemyChaseState, ns: Runtime.AI.StateMachines, asm: Assembly-CSharp}
+      data:
+        <Uid>k__BackingField: ce0cc61b-1efe-40fb-a1f3-aa2594cb4cfd
+        <Execute>k__BackingField: 1
+        m_MoveSpeed: 2.5
+    - rid: 1011
+      type: {class: SSMState, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        m_name: Attack
+        m_uid: f72827cf-19da-45fd-a327-4a61971a53f3
+        m_linkAllowance: -1
+        m_position: {x: 450, y: 180}
+        m_behaviours:
+        - rid: 1012
+        m_tags: []
+    - rid: 1012
+      type: {class: EnemyAttackState, ns: Runtime.AI.StateMachines, asm: Assembly-CSharp}
+      data:
+        <Uid>k__BackingField: 8ec573b7-af4c-43ae-95d2-84aba0a11df3
+        <Execute>k__BackingField: 1
+    - rid: 1013
+      type: {class: SSMLink, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        m_name: 
+        m_uid: 3f653af5-632e-48fd-ad58-65667c0f8962
+        m_virtualizeConnection: 0
+        m_virtualConnectionLocalPosition: {x: 0, y: 0}
+        m_sourceId: f72827cf-19da-45fd-a327-4a61971a53f3
+        m_targetId: d7c565ca-9605-475f-8d40-56877f4f1cc6
+        <colorDim>k__BackingField: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+        <color>k__BackingField: {r: 1, g: 1, b: 1, a: 1}
+        <colorHighlight>k__BackingField: {r: 0.27, g: 0.75, b: 1, a: 1}
+        <Mute>k__BackingField: 0
+        m_conditions:
+        - rid: 1014
+    - rid: 1014
+      type: {class: EscapeCondition, ns: ScriptedStateMachine.Runtime.Conditions, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        <Uid>k__BackingField: 79b8f36a-791e-4e16-8b49-f1c10a837f85
+        <Calculate>k__BackingField: 1
+        m_hash: 0
+    - rid: 1015
+      type: {class: SSMLink, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        m_name: 
+        m_uid: 8fce623c-c1d0-4579-98f0-e782b0288d44
+        m_virtualizeConnection: 0
+        m_virtualConnectionLocalPosition: {x: 0, y: 0}
+        m_sourceId: 5d86fa83-d22a-4f0c-b5d9-8b7f25730d8e
+        m_targetId: f72827cf-19da-45fd-a327-4a61971a53f3
+        <colorDim>k__BackingField: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+        <color>k__BackingField: {r: 1, g: 1, b: 1, a: 1}
+        <colorHighlight>k__BackingField: {r: 0.27, g: 0.75, b: 1, a: 1}
+        <Mute>k__BackingField: 0
+        m_conditions:
+        - rid: 1020
+    - rid: 1016
+      type: {class: SSMLink, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        m_name: 
+        m_uid: 9964e03f-aaa3-4e13-8a3a-689ab32db3ce
+        m_virtualizeConnection: 0
+        m_virtualConnectionLocalPosition: {x: 0, y: 0}
+        m_sourceId: 87e25c43-5199-432c-8de7-61bf9a56d4ee
+        m_targetId: 5d86fa83-d22a-4f0c-b5d9-8b7f25730d8e
+        <colorDim>k__BackingField: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+        <color>k__BackingField: {r: 1, g: 1, b: 1, a: 1}
+        <colorHighlight>k__BackingField: {r: 0.27, g: 0.75, b: 1, a: 1}
+        <Mute>k__BackingField: 0
+        m_conditions:
+        - rid: 1019
+    - rid: 1017
+      type: {class: SSMLink, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        m_name: 
+        m_uid: 4468d92c-20f3-47d3-9bc3-09ccdd4dfe34
+        m_virtualizeConnection: 0
+        m_virtualConnectionLocalPosition: {x: 0, y: 0}
+        m_sourceId: 5d86fa83-d22a-4f0c-b5d9-8b7f25730d8e
+        m_targetId: d7c565ca-9605-475f-8d40-56877f4f1cc6
+        <colorDim>k__BackingField: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+        <color>k__BackingField: {r: 1, g: 1, b: 1, a: 1}
+        <colorHighlight>k__BackingField: {r: 0.27, g: 0.75, b: 1, a: 1}
+        <Mute>k__BackingField: 0
+        m_conditions:
+        - rid: 1018
+    - rid: 1018
+      type: {class: CharacterHasTargetLink, ns: Runtime.AI.StateMachines, asm: Assembly-CSharp}
+      data:
+        <Uid>k__BackingField: 49c94b18-3ca4-47a2-b1fc-a834d0153ffc
+        <Calculate>k__BackingField: 1
+        m_Invert: 1
+    - rid: 1019
+      type: {class: CharacterHasTargetLink, ns: Runtime.AI.StateMachines, asm: Assembly-CSharp}
+      data:
+        <Uid>k__BackingField: 8b0c5a89-dfe6-4c03-8388-5ed6500f693a
+        <Calculate>k__BackingField: 1
+        m_Invert: 0
+    - rid: 1020
+      type: {class: CharacterTargetInRangeLink, ns: Runtime.AI.StateMachines, asm: Assembly-CSharp}
+      data:
+        <Uid>k__BackingField: 6659449e-c8db-46ef-be9d-172b2e9a277b
+        <Calculate>k__BackingField: 1
+        m_Range: 1
+        m_Invert: 0
+    - rid: 1021
+      type: {class: SSMLink, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        m_name: 
+        m_uid: 9d55ed1e-74d6-4a5a-8311-11f455860774
+        m_virtualizeConnection: 0
+        m_virtualConnectionLocalPosition: {x: 0, y: 0}
+        m_sourceId: d7c565ca-9605-475f-8d40-56877f4f1cc6
+        m_targetId: 5d86fa83-d22a-4f0c-b5d9-8b7f25730d8e
+        <colorDim>k__BackingField: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+        <color>k__BackingField: {r: 1, g: 1, b: 1, a: 1}
+        <colorHighlight>k__BackingField: {r: 0.27, g: 0.75, b: 1, a: 1}
+        <Mute>k__BackingField: 0
+        m_conditions:
+        - rid: 1022
+    - rid: 1022
+      type: {class: CharacterHasTargetLink, ns: Runtime.AI.StateMachines, asm: Assembly-CSharp}
+      data:
+        <Uid>k__BackingField: 6e07ff65-c240-47a7-b8c4-14b6d2ff60a5
+        <Calculate>k__BackingField: 1
+        m_Invert: 0
+    - rid: 1023
+      type: {class: CharacterIdleState, ns: Runtime.AI.StateMachines, asm: Assembly-CSharp}
+      data:
+        <Uid>k__BackingField: 3216695b-5cf0-448f-a1b4-f5f6e3009edb
+        <Execute>k__BackingField: 1
+    - rid: 8622305503934939404
+      type: {class: SSMState, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 1
+        colorKey: entry
+        m_name: Entry
+        m_uid: entry
+        m_linkAllowance: 0
+        m_position: {x: 290, y: 110}
+        m_behaviours: []
+        m_tags: []
+    - rid: 8622305503934939405
+      type: {class: SSMState, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 1
+        colorKey: exit
+        m_name: Exit
+        m_uid: exit
+        m_linkAllowance: 1
+        m_position: {x: 290, y: 70}
+        m_behaviours: []
+        m_tags: []
+    - rid: 8622305503934939406
+      type: {class: SSMState, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 1
+        colorKey: any
+        m_name: Any
+        m_uid: any
+        m_linkAllowance: 2
+        m_position: {x: 430, y: 110}
+        m_behaviours: []
+        m_tags: []
