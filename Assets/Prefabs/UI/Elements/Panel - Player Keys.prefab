@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 376613185313020804}
   - component: {fileID: 4801089943226222880}
   - component: {fileID: 8231935718424478611}
+  - component: {fileID: 9123476133675505989}
   m_Layer: 5
   m_Name: Image - Key 1
   m_TagString: Untagged
@@ -59,14 +60,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.6, g: 0.6, b: 0.6, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.8}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1901105635715030259, guid: 2dddb20b33980b744a74218dba68048f, type: 3}
+  m_Sprite: {fileID: 7663525069188414197, guid: 7b94a7d24b7bf3943809e51ff5ce7b3b, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -76,6 +77,107 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &9123476133675505989
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 212514504452615588}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0652e163640e435aa7a28443d728a108, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.UI.Feedbacks.UiBouceFeedback
+  m_TargetScale: 1.2
+  m_Duration: 0.8
+  m_Curve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0.19695942
+      outSlope: 4.138757
+      tangentMode: 65
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.23896846
+      value: 0.98903245
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.5
+      value: 0
+      inSlope: -3.7889385
+      outSlope: 6.6268535
+      tangentMode: 69
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.6188778
+      value: 0.78778595
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.7453125
+      value: 0
+      inSlope: -6.230774
+      outSlope: 7.055862
+      tangentMode: 69
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.8266743
+      value: 0.5740774
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.9109619
+      value: 0.00047302246
+      inSlope: -6.8053203
+      outSlope: 9.045677
+      tangentMode: 69
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.95777404
+      value: 0.42392033
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: -10.0393305
+      outSlope: -0.12982981
+      tangentMode: 5
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1387419377587715027
 GameObject:
   m_ObjectHideFlags: 0
@@ -87,7 +189,6 @@ GameObject:
   - component: {fileID: 3176887829590575788}
   - component: {fileID: 3822448277776048229}
   - component: {fileID: 4737252745987702708}
-  - component: {fileID: 3066141602538534070}
   m_Layer: 5
   m_Name: Image - Fill 1
   m_TagString: Untagged
@@ -142,7 +243,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1901105635715030259, guid: 2dddb20b33980b744a74218dba68048f, type: 3}
+  m_Sprite: {fileID: 7663525069188414197, guid: 7b94a7d24b7bf3943809e51ff5ce7b3b, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -152,47 +253,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!114 &3066141602538534070
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1387419377587715027}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6b9b37148eb9fcc45926303edcce7097, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: SmartUI.Runtime::SmartUI.Runtime.UI.Advanced.UiGradient
-  m_colorA: {r: 1, g: 0.53119606, b: 0, a: 1}
-  m_colorB: {r: 1, g: 0.95709896, b: 0, a: 1}
-  m_gradientType: 1
-  m_blendMode: 2
-  m_offset: 0
-  m_gradientCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0
-      outWeight: 0
-    - serializedVersion: 3
-      time: 1
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0
-      outWeight: 0
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
 --- !u!1 &2516257984598894730
 GameObject:
   m_ObjectHideFlags: 0
@@ -204,14 +264,13 @@ GameObject:
   - component: {fileID: 7006289589896373415}
   - component: {fileID: 2955826983099469033}
   - component: {fileID: 4220518031144091232}
-  - component: {fileID: 4529257525703457614}
   m_Layer: 5
   m_Name: Image - Fill 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &7006289589896373415
 RectTransform:
   m_ObjectHideFlags: 0
@@ -259,7 +318,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1901105635715030259, guid: 2dddb20b33980b744a74218dba68048f, type: 3}
+  m_Sprite: {fileID: 7663525069188414197, guid: 7b94a7d24b7bf3943809e51ff5ce7b3b, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -269,47 +328,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!114 &4529257525703457614
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2516257984598894730}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6b9b37148eb9fcc45926303edcce7097, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: SmartUI.Runtime::SmartUI.Runtime.UI.Advanced.UiGradient
-  m_colorA: {r: 1, g: 0.53119606, b: 0, a: 1}
-  m_colorB: {r: 1, g: 0.95709896, b: 0, a: 1}
-  m_gradientType: 1
-  m_blendMode: 2
-  m_offset: 0
-  m_gradientCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0
-      outWeight: 0
-    - serializedVersion: 3
-      time: 1
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0
-      outWeight: 0
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
 --- !u!1 &5323652631149698933
 GameObject:
   m_ObjectHideFlags: 0
@@ -321,14 +339,13 @@ GameObject:
   - component: {fileID: 2321443476152505733}
   - component: {fileID: 25591780356433695}
   - component: {fileID: 3069447801726287272}
-  - component: {fileID: 121292258903510495}
   m_Layer: 5
   m_Name: Image - Fill 3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &2321443476152505733
 RectTransform:
   m_ObjectHideFlags: 0
@@ -376,7 +393,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1901105635715030259, guid: 2dddb20b33980b744a74218dba68048f, type: 3}
+  m_Sprite: {fileID: 7663525069188414197, guid: 7b94a7d24b7bf3943809e51ff5ce7b3b, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -386,47 +403,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!114 &121292258903510495
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5323652631149698933}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6b9b37148eb9fcc45926303edcce7097, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: SmartUI.Runtime::SmartUI.Runtime.UI.Advanced.UiGradient
-  m_colorA: {r: 1, g: 0.53119606, b: 0, a: 1}
-  m_colorB: {r: 1, g: 0.95709896, b: 0, a: 1}
-  m_gradientType: 1
-  m_blendMode: 2
-  m_offset: 0
-  m_gradientCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0
-      outWeight: 0
-    - serializedVersion: 3
-      time: 1
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0
-      outWeight: 0
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
 --- !u!1 &6034087923744414870
 GameObject:
   m_ObjectHideFlags: 0
@@ -438,6 +414,7 @@ GameObject:
   - component: {fileID: 4738799463433130428}
   - component: {fileID: 1129391057003936865}
   - component: {fileID: 6948615889891159894}
+  - component: {fileID: 445906020629036315}
   m_Layer: 5
   m_Name: Image - Key 3
   m_TagString: Untagged
@@ -486,14 +463,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.6, g: 0.6, b: 0.6, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.8}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1901105635715030259, guid: 2dddb20b33980b744a74218dba68048f, type: 3}
+  m_Sprite: {fileID: 7663525069188414197, guid: 7b94a7d24b7bf3943809e51ff5ce7b3b, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -503,6 +480,107 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &445906020629036315
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6034087923744414870}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0652e163640e435aa7a28443d728a108, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.UI.Feedbacks.UiBouceFeedback
+  m_TargetScale: 1.2
+  m_Duration: 0.8
+  m_Curve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0.19695942
+      outSlope: 4.138757
+      tangentMode: 65
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.23896846
+      value: 0.98903245
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.5
+      value: 0
+      inSlope: -3.7889385
+      outSlope: 6.6268535
+      tangentMode: 69
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.6188778
+      value: 0.78778595
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.7453125
+      value: 0
+      inSlope: -6.230774
+      outSlope: 7.055862
+      tangentMode: 69
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.8266743
+      value: 0.5740774
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.9109619
+      value: 0.00047302246
+      inSlope: -6.8053203
+      outSlope: 9.045677
+      tangentMode: 69
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.95777404
+      value: 0.42392033
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: -10.0393305
+      outSlope: -0.12982981
+      tangentMode: 5
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &6375783126561200808
 GameObject:
   m_ObjectHideFlags: 0
@@ -557,8 +635,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.HorizontalLayoutGroup
   m_Padding:
-    m_Left: 0
-    m_Right: 0
+    m_Left: 16
+    m_Right: 16
     m_Top: 10
     m_Bottom: -10
   m_ChildAlignment: 3
@@ -611,6 +689,7 @@ GameObject:
   - component: {fileID: 8023711022770853232}
   - component: {fileID: 3816276559936442561}
   - component: {fileID: 8017884149002156202}
+  - component: {fileID: 6277770379053417146}
   m_Layer: 5
   m_Name: Image - Key 2
   m_TagString: Untagged
@@ -659,14 +738,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.6, g: 0.6, b: 0.6, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.8}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1901105635715030259, guid: 2dddb20b33980b744a74218dba68048f, type: 3}
+  m_Sprite: {fileID: 7663525069188414197, guid: 7b94a7d24b7bf3943809e51ff5ce7b3b, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -676,3 +755,104 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &6277770379053417146
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7711976252347439553}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0652e163640e435aa7a28443d728a108, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.UI.Feedbacks.UiBouceFeedback
+  m_TargetScale: 1.2
+  m_Duration: 0.8
+  m_Curve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0.19695942
+      outSlope: 4.138757
+      tangentMode: 65
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.23896846
+      value: 0.98903245
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.5
+      value: 0
+      inSlope: -3.7889385
+      outSlope: 6.6268535
+      tangentMode: 69
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.6188778
+      value: 0.78778595
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.7453125
+      value: 0
+      inSlope: -6.230774
+      outSlope: 7.055862
+      tangentMode: 69
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.8266743
+      value: 0.5740774
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.9109619
+      value: 0.00047302246
+      inSlope: -6.8053203
+      outSlope: 9.045677
+      tangentMode: 69
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.95777404
+      value: 0.42392033
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: -10.0393305
+      outSlope: -0.12982981
+      tangentMode: 5
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4

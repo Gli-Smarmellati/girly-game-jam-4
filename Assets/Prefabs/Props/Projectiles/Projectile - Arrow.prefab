@@ -58,12 +58,20 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3627384892199878066, guid: f148f3b029a41394b873bde8566ec5b4, type: 3}
       propertyPath: m_Name
-      value: Projectile - Arrow Variant
+      value: Projectile - Arrow
       objectReference: {fileID: 0}
+    - target: {fileID: 6130701082674497304, guid: f148f3b029a41394b873bde8566ec5b4, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 22100000, guid: bdab1295b70d53a45bf6b2cdb3523bf4, type: 2}
     - target: {fileID: 6338388778528101602, guid: f148f3b029a41394b873bde8566ec5b4, type: 3}
       propertyPath: <Damage>k__BackingField
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 7179701231722816186, guid: f148f3b029a41394b873bde8566ec5b4, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 4103258357634116054, guid: 663012fc1ab08194cad2a3e900b60125, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

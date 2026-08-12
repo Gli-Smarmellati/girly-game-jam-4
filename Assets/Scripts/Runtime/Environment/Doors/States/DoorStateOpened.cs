@@ -1,6 +1,4 @@
-using Izinspector.Runtime.Types;
 using Runtime.Player;
-using Runtime.Environment;
 using SmartUI.Runtime.UI;
 using UnityEngine;
 
@@ -35,13 +33,8 @@ namespace Runtime.Environment
             }
         }
 
-        public void OnPlayerEnterTrigger(DoorContext doorContext, PlayerContext player)
-        {
+        public void OnPlayerEnterTrigger(DoorContext doorContext, PlayerContext player) { }
 
-        }
-
-        public void UpdateState(DoorContext doorContext)
-        {
-        }
+        public void UpdateState(DoorContext doorContext) { }
     }
 }

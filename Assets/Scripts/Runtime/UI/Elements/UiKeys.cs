@@ -4,6 +4,8 @@ using UnityEngine.EventSystems;
 using UnityEngine.UI;
 using Runtime.Core;
 using Runtime.Environment;
+using Runtime.UI.Feedbacks;
+using Tweens;
 using UnityEngine.SceneManagement;
 
 namespace Runtime.UI.Elements {
@@ -17,9 +19,13 @@ namespace Runtime.UI.Elements {
         #region Private Variables
         private KeysHolder _keysHolder;
         private int _keysRequired;
+
+        private readonly List<IUiFeedback> _feedbacks = new();
         #endregion
 
         #region Behaviour Callbacks
+        protected override void Awake() => _feedbacks.AddRange(GetComponentsInChildren<IUiFeedback>());
+
         protected override void OnEnable()
         {
             base.OnEnable();
@@ -37,10 +43,18 @@ namespace Runtime.UI.Elements {
         public void Bind(KeysHolder holder)
         {
             if (_keysHolder)
+            {
                 _keysHolder.OnKeysChanged -= OnKeysChanged;
+                _keysHolder.OnRequestFeedback -= Shake;
+            }
 
             _keysHolder = holder;
-            _keysHolder.OnKeysChanged += OnKeysChanged;
+
+            if (_keysHolder)
+            {
+                _keysHolder.OnKeysChanged += OnKeysChanged;
+                _keysHolder.OnRequestFeedback += Shake;
+            }
 
             RefreshDoorRequirements();
         }
@@ -87,8 +101,10 @@ namespace Runtime.UI.Elements {
                     var step = m_Keys[i];
                     step.enabled = i < count;
                 }
-            }                   
+            }
         }
+
+        private void Shake() => _feedbacks.ForEach(f => f.PlayFeedback());
         #endregion
     }
 }

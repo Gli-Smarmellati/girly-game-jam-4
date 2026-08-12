@@ -17,13 +17,11 @@ namespace Runtime.Environment
             doorContext.OnDoorStateChange?.Invoke(false);
         }
 
-        public void Interact(DoorContext doorContext, PlayerContext player)
-        {
-        }
+        public void Interact(DoorContext doorContext, PlayerContext player) { }
 
         public void OnPlayerEnterTrigger(DoorContext doorContext, PlayerContext player)
         {
-            if (player.Keys != null && player.Keys.KeyCount >= doorContext.keysRequired)
+            if (player.Keys && player.Keys.KeyCount >= doorContext.keysRequired)
             {
                 player.Keys.UseKey(doorContext.keysRequired);
                 Debug.Log("Door unlocked");
@@ -32,13 +30,12 @@ namespace Runtime.Environment
             }
             else
             {
-                int missingKeys = doorContext.keysRequired - player.Keys.KeyCount;
+                var missingKeys = doorContext.keysRequired - player.Keys.KeyCount;
+                player.Keys.Shake();
                 Debug.Log($"Not enough keys! You need {missingKeys} more.");
             }
         }
 
-        public void UpdateState(DoorContext doorContext)
-        {
-        }
+        public void UpdateState(DoorContext doorContext) { }
     }
 }

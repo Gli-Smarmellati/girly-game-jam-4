@@ -72,7 +72,7 @@ namespace Runtime.Environment
         #region Overrides
         public void Interact(PlayerContext player) => currentState?.Interact(this, player);
 
-        public void Focus() => highlight?.SetActive(currentState is DoorStateOpened);
+        public void Focus() => highlight?.SetActive(currentState is not DoorStateLocked);
 
         public void Unfocus() => highlight?.SetActive(false);
         #endregion

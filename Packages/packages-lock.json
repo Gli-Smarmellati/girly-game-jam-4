@@ -364,6 +364,13 @@
         "com.unity.modules.imgui": "1.0.0"
       }
     },
+    "nl.jeffreylanters.tweens": {
+      "version": "https://github.com/jeffreylanters/unity-tweens.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "37a1e0e350d434318dc82c96989b5e3d961f421c"
+    },
     "com.unity.modules.accessibility": {
       "version": "1.0.0",
       "depth": 0,
