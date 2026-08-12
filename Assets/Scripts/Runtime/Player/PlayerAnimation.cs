@@ -1,3 +1,4 @@
+using CombatSystem.Runtime.Melee;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -19,6 +20,7 @@ namespace Runtime
         [Header("Weapon")]
         [SerializeField] private Transform leftHandPoint;
         [SerializeField] private Transform leftHandTarget;
+        [SerializeField] private ParryBox2D parryBox;
 
         [Header("Aim")]
         [SerializeField] private float armAimSmoothing = 20f;
@@ -81,6 +83,8 @@ namespace Runtime
 
             _lastMousePosition =
                 Mouse.current.position.ReadValue();
+
+            SetWeaponIndex(0);
         }
 
 
@@ -178,7 +182,11 @@ namespace Runtime
 
         public bool HasWeapon() => animator.GetInteger(WeaponIndex) > 0;
 
-        public void SetWeaponIndex(int weaponIndex) => animator.SetInteger(WeaponIndex, weaponIndex);
+        public void SetWeaponIndex(int weaponIndex)
+        {
+            animator.SetInteger(WeaponIndex, weaponIndex);
+            parryBox.gameObject.SetActive(weaponIndex == 3);
+        }
 
         public bool IsAttacking()
         {

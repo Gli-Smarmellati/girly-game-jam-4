@@ -355,7 +355,6 @@ Transform:
   m_Children:
   - {fileID: 5347624947534736359}
   - {fileID: 6936005165749911041}
-  - {fileID: 988059406870620410}
   - {fileID: 4991649957735013039}
   - {fileID: 5927423698541325178}
   - {fileID: 1994642644067676897}
@@ -605,9 +604,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0fa3c5673ab8458c9a9e180b659c3a35, type: 3}
   m_Name: 
   m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Ranged.Shooter2D
-  m_defaultProjectilePrefab: {fileID: 0}
+  m_defaultProjectilePrefab: {fileID: 4101888762301705936, guid: c5a15b1549fe9e144b37e73d527fd1c0, type: 3}
   <SpawnPoint>k__BackingField: {fileID: 198721567162116136}
-  m_shootForce: 4
+  m_shootForce: 12
 --- !u!114 &6462871950161284743
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -652,6 +651,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4940786795684192790}
+  - {fileID: 198721567162116136}
   m_Father: {fileID: 998768897507641851}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &653206598758986198
@@ -1247,6 +1247,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 198721567162116136}
+  - component: {fileID: 5052753935389152033}
   m_Layer: 6
   m_Name: Muzzle
   m_TagString: Untagged
@@ -1262,13 +1263,26 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5498235021064736917}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.4000001, y: 0.70000005, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: 0.0000014603138, w: 1}
+  m_LocalPosition: {x: 0.229, y: -0.316, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
-  m_Father: {fileID: 988059406870620410}
+  m_Father: {fileID: 7484235663355011041}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5052753935389152033
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5498235021064736917}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 708b0ce17a4a4d86b4d4f3813b688769, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Utility.FlipTransformByScale
+  m_Target: {fileID: 6936005165749911041}
 --- !u!1 &7275133752573563203
 GameObject:
   m_ObjectHideFlags: 0
@@ -1300,53 +1314,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 7484235663355011041}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &7360226085187378773
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 988059406870620410}
-  - component: {fileID: 7732798126118030117}
-  m_Layer: 6
-  m_Name: Flippable
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &988059406870620410
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7360226085187378773}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 1
-  m_Children:
-  - {fileID: 198721567162116136}
-  m_Father: {fileID: 6338846341260983270}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &7732798126118030117
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7360226085187378773}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1fdbf200f330422192d59ad303ad35ab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Utility.FlippableTransform
-  m_sprite: {fileID: 7000023355117985859}
-  m_defaultFacesLeft: 0
 --- !u!1 &7603597927083010545
 GameObject:
   m_ObjectHideFlags: 0
