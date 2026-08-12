@@ -1,5 +1,5 @@
 using CombatSystem.Runtime.Core;
-using Runtime.Core;
+using Izinspector.Runtime.PropertyAttributes.Filters;
 using System.Collections;
 using UnityEngine;
 
@@ -9,6 +9,10 @@ namespace Runtime.VisualEffects
     public class VfxSpriteHitFlash : MonoBehaviour
     {
         #region Public Variables
+        [Header("References")]
+        [SerializeField] private Health m_Health;
+        [SerializeField] private Transform m_SpriteRoot;
+
         [Header("Settings")]
         [SerializeField, ColorUsage(true, true)] private Color m_FlashColor = new(4f, 4f, 4f, 1f);
         [SerializeField] private float m_Duration = 0.25f;
@@ -16,48 +20,56 @@ namespace Runtime.VisualEffects
         #endregion
 
         #region Private Variables
-        private Health _health;
         private SpriteRenderer[] _renderers;
         private Color[] _originalColors;
         private Coroutine _flashCoroutine;
         #endregion
 
         #region Behaviour Callbacks
-        private void Start()
+        private void OnValidate()
         {
-            var player = GameManager.Singleton.GetPlayer();
+            if (!m_Health)
+                m_Health = GetComponentInParent<Health>();
 
-            if (!player)
-                return;
+            if (!m_SpriteRoot)
+                m_SpriteRoot = transform;
+        }
 
-            _renderers = player.GetComponentsInChildren<SpriteRenderer>(true);
+        private void Awake()
+        {
+            if (!m_SpriteRoot)
+                m_SpriteRoot = transform;
+
+            _renderers = m_SpriteRoot.GetComponentsInChildren<SpriteRenderer>(true);
             _originalColors = new Color[_renderers.Length];
 
             for (var i = 0; i < _renderers.Length; i++)
                 _originalColors[i] = _renderers[i].color;
+        }
 
-            _health = player.Health;
-            _health.OnHealthChanged += OnHealthChanged;
+        private void OnEnable()
+        {
+            if (!m_Health)
+                return;
+
+            m_Health.OnHealthChanged += OnHealthChanged;
         }
 
         private void OnDisable()
         {
+            if (m_Health)
+                m_Health.OnHealthChanged -= OnHealthChanged;
+
             if (_flashCoroutine == null)
                 return;
 
             _flashCoroutine = null;
             RestoreColors();
         }
-
-        private void OnDestroy()
-        {
-            if (_health)
-                _health.OnHealthChanged -= OnHealthChanged;
-        }
         #endregion
 
         #region Public Methods
-        [ContextMenu("Test Flash")]
+        [Button("Test Flash")]
         public void Flash()
         {
             if (_renderers == null || _renderers.Length == 0)

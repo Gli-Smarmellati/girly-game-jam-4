@@ -1,4 +1,5 @@
 using CombatSystem.Runtime.Core;
+using Izinspector.Runtime.PropertyAttributes.Filters;
 using Runtime.Core;
 using Unity.Cinemachine;
 using UnityEngine;
@@ -10,6 +11,7 @@ namespace Runtime.VisualEffects
     public class VfxCameraShake : MonoBehaviour
     {
         #region Public Variables
+        [Header("Settings")]
         [SerializeField] private float m_Duration = 0.2f;
         [SerializeField] private float m_Amplitude = 0.15f;
         [SerializeField] private AnimationCurve m_Curve = AnimationCurve.EaseInOut(0f, 1f, 1f, 0f);
@@ -72,7 +74,7 @@ namespace Runtime.VisualEffects
         #endregion
 
         #region Public Methods
-        [ContextMenu("Test Shake")]
+        [Button("Test Shake")]
         public void Shake() => _elapsed = 0f;
         #endregion
 

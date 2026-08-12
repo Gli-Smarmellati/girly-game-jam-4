@@ -1,4 +1,5 @@
 using CombatSystem.Runtime.Core;
+using Izinspector.Runtime.PropertyAttributes.Filters;
 using Runtime.Core;
 using System.Collections;
 using UnityEngine;
@@ -9,46 +10,48 @@ namespace Runtime.VisualEffects
     public class VfxFreezeFrame : MonoBehaviour
     {
         #region Public Variables
+        [Header("References")]
+        [SerializeField] private Health m_Health;
+
         [Header("Settings")]
         [SerializeField] private float m_Duration = 0.08f;
         [SerializeField, Range(0f, 1f)] private float m_FrozenTimeScale = 0f;
         #endregion
 
         #region Private Variables
-        private Health _health;
         private Coroutine _freezeCoroutine;
         #endregion
 
         #region Behaviour Callbacks
-        private void Start()
+        private void OnValidate()
         {
-            var player = GameManager.Singleton.GetPlayer();
+            if (!m_Health)
+                m_Health = GetComponentInParent<Health>();
+        }
 
-            if (!player)
+        private void OnEnable()
+        {
+            if (!m_Health)
                 return;
 
-            _health = player.Health;
-            _health.OnHealthChanged += OnHealthChanged;
+            m_Health.OnHealthChanged += OnHealthChanged;
         }
 
         private void OnDisable()
         {
+            if (m_Health)
+                m_Health.OnHealthChanged -= OnHealthChanged;
+
             if (_freezeCoroutine == null)
                 return;
 
             _freezeCoroutine = null;
             RestoreTimeScale();
         }
-
-        private void OnDestroy()
-        {
-            if (_health)
-                _health.OnHealthChanged -= OnHealthChanged;
-        }
         #endregion
 
         #region Public Methods
-        [ContextMenu("Test Freeze")]
+        [Button("Test Freeze")]
         public void Freeze()
         {
             if (GameManager.Singleton.State != GameState.Playing)
