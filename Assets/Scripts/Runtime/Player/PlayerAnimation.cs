@@ -221,12 +221,12 @@ namespace Runtime
             Vector2 mousePosition =
                 Mouse.current.position.ReadValue();
 
-            if (
-                Vector2.Distance(
-                    mousePosition,
-                    _lastMousePosition
-                ) > mouseMovementThreshold
-            )
+            var mouseDelta = Vector2.Distance(
+                mousePosition,
+                _lastMousePosition
+            );
+
+            if (mouseDelta > mouseMovementThreshold)
             {
                 _mouseIdleTimer = 0f;
                 _aimActive = true;
@@ -235,7 +235,7 @@ namespace Runtime
             {
                 _mouseIdleTimer += Time.deltaTime;
 
-                if (_mouseIdleTimer >= mouseIdleTime)
+                if (mouseIdleTime > 0 && _mouseIdleTimer >= mouseIdleTime)
                 {
                     _aimActive = false;
                 }

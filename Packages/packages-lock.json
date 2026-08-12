@@ -15,7 +15,7 @@
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "3974fa55651e6fb4b453e871bd82d80e54d7bd0e"
+      "hash": "de7895f5128cc2e3fef98a90951d9a3d074f8eff"
     },
     "com.itstheconnection.izinspector": {
       "version": "https://www.gitlab.com/untold/izinspector.git",

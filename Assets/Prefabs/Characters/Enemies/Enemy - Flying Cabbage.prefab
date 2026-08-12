@@ -100,7 +100,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -145,6 +145,7 @@ MonoBehaviour:
   <Body>k__BackingField: {fileID: 8533459903144065298}
   <Animator>k__BackingField: {fileID: 6144098621612621891}
   <Sprite>k__BackingField: {fileID: 6570753741873798886}
+  <Health>k__BackingField: {fileID: 8365035592192518631}
   m_Muzzle: {fileID: 8051185732757515962}
   m_ProjectileGhost: {fileID: 6092749624640803975}
 --- !u!114 &8365035592192518631

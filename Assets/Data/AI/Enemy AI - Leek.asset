@@ -21,10 +21,12 @@ MonoBehaviour:
   - rid: 8622305516768985166
   - rid: 1000
   - rid: 1004
+  - rid: 1006
   m_links:
   - rid: 1001
   - rid: 1005
   - rid: 1008
+  - rid: 1012
   m_uid: 7777dd29-3b8e-4f3a-9070-bf5f7052d8ee
   m_name: Base Layer
   m_subGraphs: []
@@ -102,6 +104,18 @@ MonoBehaviour:
         <Mute>k__BackingField: 0
         m_conditions:
         - rid: 1007
+    - rid: 1006
+      type: {class: SSMState, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        m_name: Death
+        m_uid: dbebf301-5dbd-4e9e-85fe-c0b62ba3ef89
+        m_linkAllowance: -1
+        m_position: {x: 420, y: 170}
+        m_behaviours:
+        - rid: 1011
+        m_tags: []
     - rid: 1007
       type: {class: TimerCondition, ns: ScriptedStateMachine.Examples.Runtime.Conditions, asm: ItsTheConnection.ScriptedStateMachine.Examples.Runtime}
       data:
@@ -138,6 +152,36 @@ MonoBehaviour:
       data:
         <Uid>k__BackingField: 8f5187c5-10d0-4b47-9672-6136bf752b80
         <Execute>k__BackingField: 1
+    - rid: 1011
+      type: {class: CharacterDeadState, ns: Runtime.AI.StateMachines, asm: Assembly-CSharp}
+      data:
+        <Uid>k__BackingField: a09db52c-8d5b-4a32-b8a6-c8279ba074a5
+        <Execute>k__BackingField: 1
+        m_RigidbodyAction: 1
+        m_GravityScale: 0
+    - rid: 1012
+      type: {class: SSMLink, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        m_name: 
+        m_uid: aed82373-acdc-45fc-be61-2747743dc36c
+        m_virtualizeConnection: 0
+        m_virtualConnectionLocalPosition: {x: 0, y: 0}
+        m_sourceId: any
+        m_targetId: dbebf301-5dbd-4e9e-85fe-c0b62ba3ef89
+        <colorDim>k__BackingField: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+        <color>k__BackingField: {r: 1, g: 1, b: 1, a: 1}
+        <colorHighlight>k__BackingField: {r: 0.27, g: 0.75, b: 1, a: 1}
+        <Mute>k__BackingField: 0
+        m_conditions:
+        - rid: 1013
+    - rid: 1013
+      type: {class: CharacterHealthStateLink, ns: Runtime.AI.StateMachines, asm: Assembly-CSharp}
+      data:
+        <Uid>k__BackingField: c18b6edc-49b2-4198-bda7-57a50788d05b
+        <Calculate>k__BackingField: 1
+        m_CheckType: 1
     - rid: 8622305516768985164
       type: {class: SSMState, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
       data:
@@ -168,6 +212,6 @@ MonoBehaviour:
         m_name: Any
         m_uid: any
         m_linkAllowance: 2
-        m_position: {x: 410, y: 100}
+        m_position: {x: 440, y: 100}
         m_behaviours: []
         m_tags: []

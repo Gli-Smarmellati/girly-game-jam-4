@@ -27,12 +27,15 @@ namespace Runtime.Props
         #endregion
 
         #region Private Variables
+        private Rigidbody2D _body;
         #endregion
 
         #region Properties
         #endregion
 
         #region Behaviour Callbacks
+        private void Awake() => _body = GetComponent<Rigidbody2D>();
+
         private void OnEnable() => m_WeaponAnimatedIcon.runtimeAnimatorController = m_WeaponData.GetIcon();
 
         private void OnDisable() => OnVanish?.Invoke(this);
@@ -67,6 +70,9 @@ namespace Runtime.Props
             gameObject.SetActive(true);
             if (!m_DropEvent.IsNull)
                 RuntimeManager.PlayOneShot(m_DropEvent, transform.position);
+
+            if (_body)
+                _body.AddForce(Vector2.up * 2f, ForceMode2D.Impulse);
         }
         #endregion
 
