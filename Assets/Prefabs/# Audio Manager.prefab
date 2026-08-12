@@ -66,11 +66,11 @@ MonoBehaviour:
   m_MusicTracks:
   - <EventReference>k__BackingField:
       Guid:
-        Data1: 0
-        Data2: 0
-        Data3: 0
-        Data4: 0
-      Path: 
+        Data1: 2007694583
+        Data2: 1288609382
+        Data3: -250799977
+        Data4: -69226516
+      Path: event:/Soundtracks/OST Menu
     <MusicStatement>k__BackingField: 1
   - <EventReference>k__BackingField:
       Guid:

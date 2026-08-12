@@ -3275,6 +3275,18 @@ PrefabInstance:
     m_TransformParent: {fileID: 167594191}
     m_Modifications:
     - target: {fileID: 897999982262916821, guid: 9bf9fbb88f373e448837dbb39b301f73, type: 3}
+      propertyPath: sceneToLoad.m_sceneName
+      value: 10 Game Level - 1 Weapons and Sorcery
+      objectReference: {fileID: 0}
+    - target: {fileID: 897999982262916821, guid: 9bf9fbb88f373e448837dbb39b301f73, type: 3}
+      propertyPath: sceneToLoad.m_scenePath
+      value: Assets/Scenes/10 Game Level - 1 Weapons and Sorcery.unity
+      objectReference: {fileID: 0}
+    - target: {fileID: 897999982262916821, guid: 9bf9fbb88f373e448837dbb39b301f73, type: 3}
+      propertyPath: sceneToLoad.d_sceneAsset
+      value: 
+      objectReference: {fileID: 102900000, guid: 48dd45ad5ab2f194ebe93002844cd0e7, type: 3}
+    - target: {fileID: 897999982262916821, guid: 9bf9fbb88f373e448837dbb39b301f73, type: 3}
       propertyPath: OnDoorOpenedEvent.m_PersistentCalls.m_Calls.Array.size
       value: 1
       objectReference: {fileID: 0}

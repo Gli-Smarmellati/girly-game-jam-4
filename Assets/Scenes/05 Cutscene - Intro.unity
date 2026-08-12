@@ -1356,7 +1356,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 74c41b3ff2924c6490db4ee8227db1d5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.Audio.MusicSceneController
-  m_Track: 0
+  m_Track: -1
 --- !u!4 &1852616043
 Transform:
   m_ObjectHideFlags: 0
