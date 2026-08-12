@@ -6,6 +6,7 @@ using UnityEngine;
 namespace Runtime
 {
     [AddComponentMenu("Utility/Camera Shake (Vfx)")]
+    [RequireComponent(typeof(CinemachineBrain))]
     public class VfxCameraShake : MonoBehaviour
     {
         #region Public Variables
