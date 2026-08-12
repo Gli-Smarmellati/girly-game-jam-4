@@ -50,7 +50,8 @@ namespace Runtime.Core
 
         protected override void OnAwaken()
         {
-            m_Player.Health.OnDeath += OnPlayerDeath;
+            if (m_Player)
+                m_Player.Health.OnDeath += OnPlayerDeath;
 
             _pauseAction = m_Inputs.FindAction("Pause");
             _pauseAction.performed += OnPauseInput;

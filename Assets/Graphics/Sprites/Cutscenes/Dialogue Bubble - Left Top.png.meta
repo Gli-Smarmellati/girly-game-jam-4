@@ -126,7 +126,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Untitled186_20260811181803_0
+      name: Dialogue Bubble - Left Top
       rect:
         serializedVersion: 2
         x: 0
@@ -161,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Untitled186_20260811181803_0: 374786991729714126
+      Dialogue Bubble - Left Top: 374786991729714126
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
