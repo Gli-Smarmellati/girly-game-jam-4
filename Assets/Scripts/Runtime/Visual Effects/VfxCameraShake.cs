@@ -3,7 +3,7 @@ using Runtime.Core;
 using Unity.Cinemachine;
 using UnityEngine;
 
-namespace Runtime
+namespace Runtime.VisualEffects
 {
     [AddComponentMenu("Utility/Camera Shake (Vfx)")]
     [RequireComponent(typeof(CinemachineBrain))]
