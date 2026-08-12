@@ -12,7 +12,7 @@ namespace Runtime.AI.StateMachines
         #endregion
 
         #region Overrides
-        protected override bool OnEvaluate() => Context.Target ^ m_Invert;
+        protected override bool OnEvaluate() => Context.GetTarget().IsValid() ^ m_Invert;
         #endregion
     }
 }

@@ -245,3 +245,4 @@ MonoBehaviour:
   m_ParticlePrefab: {fileID: 4137264364432164297, guid: b0f6163b3fd569e49aa7dc5e5d85ece6, type: 3}
   m_SpriteRenderer: {fileID: 7179701231722816186}
   m_MaxParticles: 5
+  m_StartOnAwake: 1

@@ -1,0 +1,79 @@
+using System;
+using FMODUnity;
+using Runtime.Core;
+using Runtime.Player;
+using UnityEngine;
+
+namespace Runtime.Props
+{
+    using PlayerInt = IInteractWithContext<PlayerContext>;
+
+    [AddComponentMenu("Props/Weapon Pickup")]
+    public class WeaponPickup : MonoBehaviour, PlayerInt
+    {
+        #region Public Variables
+        [Header("References")]
+        [SerializeField] private Animator m_WeaponAnimatedIcon;
+
+        [Space]
+        [SerializeField] private GameObject m_InteractionIndicator;
+
+        [Header("Settings")]
+        [SerializeField] private WeaponSO m_WeaponData;
+        [SerializeField] private EventReference m_PickupEvent;
+        [SerializeField] private EventReference m_DropEvent;
+
+        public event Action<PlayerInt> OnVanish;
+        #endregion
+
+        #region Private Variables
+        #endregion
+
+        #region Properties
+        #endregion
+
+        #region Behaviour Callbacks
+        private void OnEnable() => m_WeaponAnimatedIcon.runtimeAnimatorController = m_WeaponData.GetIcon();
+
+        private void OnDisable() => OnVanish?.Invoke(this);
+        #endregion
+
+        #region Overrides
+        public void Interact(PlayerContext context)
+        {
+            if (!context.Weapons)
+            {
+                Debug.LogWarning("Couldn't pick up weapon\nPlayer Context is missing a WeaponController\n", this);
+                return;
+            }
+
+            context.Weapons.PickupWeapon(this);
+            if (!m_PickupEvent.IsNull)
+                RuntimeManager.PlayOneShot(m_PickupEvent, transform.position);
+            gameObject.SetActive(false);
+        }
+
+        public void Focus() => m_InteractionIndicator.SetActive(true);
+
+        public void Unfocus() => m_InteractionIndicator.SetActive(false);
+        #endregion
+
+        #region Public Methods
+        public WeaponSO GetData() => m_WeaponData;
+
+        public void DropAt(Vector3 position)
+        {
+            transform.position = position;
+            gameObject.SetActive(true);
+            if (!m_DropEvent.IsNull)
+                RuntimeManager.PlayOneShot(m_DropEvent, transform.position);
+        }
+        #endregion
+
+        #region Private Methods
+        #endregion
+
+        #region Event Methods
+        #endregion
+    }
+}

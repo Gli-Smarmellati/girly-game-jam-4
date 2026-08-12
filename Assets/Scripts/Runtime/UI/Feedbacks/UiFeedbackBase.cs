@@ -13,16 +13,16 @@ namespace Runtime.UI.Feedbacks
         #endregion
 
         #region Overrides
-        public void PlayFeedback()
+        public void PlayFeedback(float delay = 0f)
         {
             if (_feedbackCoroutine != null)
                 StopCoroutine(_feedbackCoroutine);
-            _feedbackCoroutine = StartCoroutine(PlayFeedbackCoroutine());
+            _feedbackCoroutine = StartCoroutine(PlayFeedbackCoroutine(delay));
         }
         #endregion
 
         #region Private Methods
-        protected abstract IEnumerator PlayFeedbackCoroutine();
+        protected abstract IEnumerator PlayFeedbackCoroutine(float delay);
         #endregion
     }
 }

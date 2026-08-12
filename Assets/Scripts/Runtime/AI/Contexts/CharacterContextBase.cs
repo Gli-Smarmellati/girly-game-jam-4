@@ -1,3 +1,4 @@
+using JetBrains.Annotations;
 using UnityEngine;
 
 namespace Runtime.AI
@@ -11,8 +12,8 @@ namespace Runtime.AI
         [field: SerializeField] public SpriteRenderer Sprite { get; private set; }
         #endregion
 
-        #region Properties
-        public Transform Target { get; private set; }
+        #region Private Variables
+        private ITarget _target;
         #endregion
 
         #region Behaviour Callbacks
@@ -35,8 +36,9 @@ namespace Runtime.AI
         #endregion
 
         #region Public Methods
-        public void SetTarget(Transform target) => Target = target;
-        public void ClearTarget() => Target = null;
+        [CanBeNull] public ITarget GetTarget() => _target;
+        public void SetTarget(ITarget target) => _target = target;
+        public void ClearTarget() => _target = null;
         #endregion
     }
 }

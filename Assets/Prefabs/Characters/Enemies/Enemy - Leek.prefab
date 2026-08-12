@@ -16,6 +16,8 @@ GameObject:
   - component: {fileID: 2200414251724091927}
   - component: {fileID: 5636200866235729404}
   - component: {fileID: -7848134328880906420}
+  - component: {fileID: 7450739997832219223}
+  - component: {fileID: 3980063966111387132}
   m_Layer: 7
   m_Name: Enemy - Leek
   m_TagString: Untagged
@@ -187,6 +189,30 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.Utility.Pause.PauseAI
   m_MachineExecutor: {fileID: 8930714412228980523}
+--- !u!114 &7450739997832219223
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 528636730015659708}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87000286fd6a40ca936f63300c291f9c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Melee.MeleeHitReceiver
+--- !u!114 &3980063966111387132
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 528636730015659708}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5eb7171bd446473882b13c791e0012d8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Ranged.RangedHitReceiver
 --- !u!1 &2841326135307623904
 GameObject:
   m_ObjectHideFlags: 0
@@ -515,6 +541,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.AI.AreaTargetProvider
   m_Collider: {fileID: 7226534052597117050}
   m_Context: {fileID: 3652028934254191450}
+  m_TagFilter: Player
 --- !u!114 &4414612255309528774
 MonoBehaviour:
   m_ObjectHideFlags: 0

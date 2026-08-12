@@ -1,6 +1,7 @@
 using System.Linq;
 using CombatSystem.Runtime.Core;
 using Izinspector.Runtime.Types;
+using Runtime.Environment;
 using Runtime.Player;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -22,6 +23,7 @@ namespace Runtime.Core
         #region Public Variables
         [Header("References")]
         [SerializeField] private PlayerContext m_Player;
+        [SerializeField] private DoorContext m_Door;
 
         [Header("Settings")]
         [SerializeField, TextArea(2, 4)] private string m_playerDeathLoseReason;
@@ -44,8 +46,15 @@ namespace Runtime.Core
         #region Behaviour Callbacks
         private void OnValidate()
         {
+#if UNITY_EDITOR
+            if (!transform.root.parent)
+                return;
+#endif
+
             if (!m_Player)
                 m_Player = FindAnyObjectByType<PlayerContext>();
+            if (!m_Door)
+                m_Door = FindAnyObjectByType<DoorContext>();
         }
 
         protected override void OnAwaken()
@@ -70,6 +79,8 @@ namespace Runtime.Core
 
         #region Public Methods
         public PlayerContext GetPlayer() => m_Player;
+
+        public DoorContext GetDoor() => m_Door;
 
         public void PauseGame()
         {

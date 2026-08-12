@@ -13,30 +13,21 @@ namespace Runtime.UI.Elements {
     public class UiKeys : UIBehaviour
     {
         #region Public Variables
-        [SerializeField] private List<Image> m_Keys = new();
+        [Header("Prefabs")]
+        [SerializeField] private UiKeyRepresentation m_KeyRepresentationPrefab;
+
+        [Header("References")]
+        [SerializeField] private RectTransform m_Container;
         #endregion
 
         #region Private Variables
         private KeysHolder _keysHolder;
-        private int _keysRequired;
 
+        private readonly List<UiKeyRepresentation> _keys = new();
         private readonly List<IUiFeedback> _feedbacks = new();
         #endregion
 
         #region Behaviour Callbacks
-        protected override void Awake() => _feedbacks.AddRange(GetComponentsInChildren<IUiFeedback>());
-
-        protected override void OnEnable()
-        {
-            base.OnEnable();
-            SceneManager.sceneLoaded += OnSceneLoaded;
-        }
-
-        protected override void OnDisable()
-        {
-            base.OnDisable();
-            SceneManager.sceneLoaded -= OnSceneLoaded;
-        }
         #endregion
 
         #region Public Methods
@@ -56,55 +47,55 @@ namespace Runtime.UI.Elements {
                 _keysHolder.OnRequestFeedback += Shake;
             }
 
-            RefreshDoorRequirements();
+            Refresh();
         }
         #endregion
 
         #region Private Methods
-        private void RefreshDoorRequirements()
+        private void Refresh()
         {
-            var doorInScene = FindFirstObjectByType<DoorContext>();
-            _keysRequired = doorInScene != null ? doorInScene.keysRequired : m_Keys.Count;
+            var door = GameManager.Singleton.GetDoor();
+            if (!door)
+                return;
 
-            for (int i = 0; i < m_Keys.Count; i++)
-            {
-                if (m_Keys[i].transform.parent != null)
-                {
-                    m_Keys[i].transform.parent.gameObject.SetActive(i < _keysRequired);
-                }
-                else
-                {
-                    m_Keys[i].gameObject.SetActive(i < _keysRequired);
-                }
+            var delta = _keys.Count - door.keysRequired;
+            switch (delta) {
+                case > 0:
+                    for (var i = 0; i < delta; i++)
+                        _keys.RemoveAt(0);
+                    break;
+                case < 0:
+                    for (var i = 0; i < -delta; i++)
+                    {
+                        var k = Instantiate(m_KeyRepresentationPrefab, m_Container);
+                        _keys.Add(k);
+                    }
+                    break;
             }
 
-            if (_keysHolder != null)
-            {
-                OnKeysChanged(_keysHolder.KeyCount);
-            }
+            _feedbacks.Clear();
+            _feedbacks.AddRange(GetComponentsInChildren<IUiFeedback>());
+
+            OnKeysChanged(_keysHolder?.KeyCount ?? 0);
         }
         #endregion
 
         #region Event Methods
-        private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
-        {
-            RefreshDoorRequirements();
-        }
-
         private void OnKeysChanged(int count)
         {
             Debug.Log($"Keys: {count}\n", this);
-            for (var i = 0; i < _keysRequired; i++)
-            {
-                if (i < m_Keys.Count)
-                {
-                    var step = m_Keys[i];
-                    step.enabled = i < count;
-                }
-            }
+            for (var i = 0; i < _keys.Count; i++)
+                _keys[i].SetIsOwned(i < count);
         }
 
-        private void Shake() => _feedbacks.ForEach(f => f.PlayFeedback());
+        private void Shake()
+        {
+            for (var i = 0; i < _feedbacks.Count; i++)
+            {
+                var f = _feedbacks[i];
+                f.PlayFeedback(i * 0.1f);
+            }
+        }
         #endregion
     }
 }

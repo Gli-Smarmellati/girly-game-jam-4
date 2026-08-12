@@ -25,7 +25,7 @@ namespace Runtime.Environment
             if (doorContext.sceneToLoad != null)
             {
                 Debug.Log("Loading next level via UiLoadingScreen.");
-                UiLoadingScreen.Singleton.TryLoadScenes(doorContext.sceneToLoad);
+                UiLoadingScreen.Singleton?.TryLoadScenes(doorContext.sceneToLoad);
             }
             else
             {

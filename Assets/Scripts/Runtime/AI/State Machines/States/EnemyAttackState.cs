@@ -24,15 +24,15 @@ namespace Runtime.AI.StateMachines
 
         protected override void OnEnable()
         {
-            var target = Context.Target;
-            if (!target)
+            var target = Context.GetTarget();
+            if (!target.IsValid())
             {
                 Debug.LogWarning("[SSM] 'Enemy Attack State' failed to start\nTarget was null\n", Executor);
                 Escape();
                 return;
             }
 
-            var dir = target.position - transform.position;
+            var dir = target!.Position - transform.position;
             dir.y = 0f;
             dir.Normalize();
 

@@ -22,6 +22,8 @@ namespace Runtime.Player
         #region Private Variables
         private InputAction _interactAction;
 
+        private bool _canInteract;
+
         private readonly List<PlayerInt> _interactables = new();
         #endregion
 
@@ -39,6 +41,10 @@ namespace Runtime.Player
             _interactAction = m_InputActions.FindAction("Interact");
             _interactAction.performed += OnInteract;
             _interactAction.canceled += OnInteract;
+
+            _canInteract = true;
+
+            m_PlayerContext.PlayerAnimation.OnAttackStateChanged += OnAttacking;
         }
 
         private void OnEnable()
@@ -54,7 +60,8 @@ namespace Runtime.Player
             interactable.OnVanish += OnInteractableVanish;
             _interactables.Add(interactable);
 
-            RefreshInteractableList();
+            if (_canInteract)
+                RefreshInteractableListFocus();
         }
 
         private void OnTriggerExit2D(Collider2D other)
@@ -68,7 +75,8 @@ namespace Runtime.Player
             interactable.OnVanish -= OnInteractableVanish;
             interactable.Unfocus();
 
-            RefreshInteractableList();
+            if (_canInteract)
+                RefreshInteractableListFocus();
         }
 
         private void OnDisable()
@@ -81,7 +89,7 @@ namespace Runtime.Player
         #endregion
 
         #region Private Methods
-        private void RefreshInteractableList()
+        private void RefreshInteractableListFocus()
         {
             _interactables.Sort();
             _interactables.ForEach(i => i.Unfocus());
@@ -89,11 +97,20 @@ namespace Runtime.Player
             if (_interactables.Count > 0)
                 _interactables[0].Focus();
         }
+
+        private void ClearInteractableListFocus()
+        {
+            _interactables.Sort();
+            _interactables.ForEach(i => i.Unfocus());
+        }
         #endregion
 
         #region Event Methods
         private void OnInteract(InputAction.CallbackContext context)
         {
+            if (!_canInteract)
+                return;
+
             if (_interactables.Count <= 0)
                 return;
 
@@ -101,6 +118,14 @@ namespace Runtime.Player
         }
 
         private void OnInteractableVanish(PlayerInt interactable) => _interactables.Remove(interactable);
+
+        private void OnAttacking(bool attacking)
+        {
+            if (attacking)
+                ClearInteractableListFocus();
+            else
+                RefreshInteractableListFocus();
+        }
         #endregion
     }
 }

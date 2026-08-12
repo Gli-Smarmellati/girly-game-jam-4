@@ -42,7 +42,7 @@ namespace Runtime.UI.Elements
         private void OnHealthChanged(Health health, Health.ChangeType changeType, float healthRate)
         {
             var healthStep = Mathf.CeilToInt(health.Current);
-            healthStep = Mathf.Clamp(healthStep, 0, m_HealthSteps.Count - 1);
+            healthStep = Mathf.Clamp(healthStep, 1, m_HealthSteps.Count);
             m_HealthIndicator.overrideSprite = m_HealthSteps[^healthStep];
 
             _feedback.PlayFeedback();

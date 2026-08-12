@@ -14,8 +14,10 @@ namespace Runtime.UI.Feedbacks
         #endregion
 
         #region Private Methods
-        protected override IEnumerator PlayFeedbackCoroutine()
+        protected override IEnumerator PlayFeedbackCoroutine(float delay)
         {
+            yield return new WaitForSecondsRealtime(delay);
+
             var t = 0f;
             while (t < m_Duration) {
                 t += Time.unscaledDeltaTime;

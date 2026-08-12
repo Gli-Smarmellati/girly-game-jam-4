@@ -16,6 +16,8 @@ GameObject:
   - component: {fileID: 8365035592192518631}
   - component: {fileID: 7520339634110921767}
   - component: {fileID: -5883267234479682155}
+  - component: {fileID: 437802661271616209}
+  - component: {fileID: 3099347743144498027}
   m_Layer: 7
   m_Name: Enemy - Flying Cabbage
   m_TagString: Untagged
@@ -189,6 +191,30 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.Utility.Pause.PauseAI
   m_MachineExecutor: {fileID: 6909894865267243586}
+--- !u!114 &437802661271616209
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 93484406171929316}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87000286fd6a40ca936f63300c291f9c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Melee.MeleeHitReceiver
+--- !u!114 &3099347743144498027
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 93484406171929316}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5eb7171bd446473882b13c791e0012d8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Ranged.RangedHitReceiver
 --- !u!1 &419609934895280301
 GameObject:
   m_ObjectHideFlags: 0
@@ -551,3 +577,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.AI.AreaTargetProvider
   m_Collider: {fileID: 7723050647913627507}
   m_Context: {fileID: 2989262397451843601}
+  m_TagFilter: Player

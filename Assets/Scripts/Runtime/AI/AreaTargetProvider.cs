@@ -13,6 +13,9 @@ namespace Runtime.AI
 
         [Space]
         [SerializeField] private CharacterContextBase m_Context;
+
+        [Header("Settings")]
+        [SerializeField, Tag] private string m_TagFilter = "Player";
         #endregion
 
         #region Private Variables
@@ -34,23 +37,32 @@ namespace Runtime.AI
 
         private void OnTriggerEnter2D(Collider2D other)
         {
-            if (!other.CompareTag("Player"))
+            if (!other.TryGetComponent(out ITarget target))
                 return;
 
-            m_Context.SetTarget(other.transform);
+            if (!string.IsNullOrWhiteSpace(m_TagFilter) && !other.CompareTag(m_TagFilter))
+                return;
+
+            m_Context.SetTarget(target);
         }
 
         private void OnTriggerStay2D(Collider2D other)
         {
-            if (!other.CompareTag("Player"))
+            if (!other.TryGetComponent(out ITarget target))
                 return;
 
-            m_Context.SetTarget(other.transform);
+            if (!string.IsNullOrWhiteSpace(m_TagFilter) && !other.CompareTag(m_TagFilter))
+                return;
+
+            m_Context.SetTarget(target);
         }
 
         private void OnTriggerExit2D(Collider2D other)
         {
-            if (!other.CompareTag("Player"))
+            if (!other.TryGetComponent(out ITarget _))
+                return;
+
+            if (!string.IsNullOrWhiteSpace(m_TagFilter) && !other.CompareTag(m_TagFilter))
                 return;
 
             m_Context.ClearTarget();
