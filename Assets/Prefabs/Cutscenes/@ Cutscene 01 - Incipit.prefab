@@ -93,6 +93,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5929472450860555151}
+  - component: {fileID: 1130132743831262399}
   m_Layer: 0
   m_Name: Frame - Garden (Outside)
   m_TagString: Untagged
@@ -123,6 +124,37 @@ Transform:
   - {fileID: 4070412309072549275}
   m_Father: {fileID: 8961650721437224240}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1130132743831262399
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1985057734340501433}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 128321164
+      Data2: 1259424895
+      Data3: 2104260017
+      Data4: -61098123
+    Path: event:/SFX/Ambience/Birds
+  Event: 
+  EventPlayTrigger: 11
+  EventStopTrigger: 2
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1 &2242113949115485111
 GameObject:
   m_ObjectHideFlags: 0
@@ -1799,7 +1831,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3014244123958051146, guid: 508736552a17af04186f8e4b79dde534, type: 3}
       propertyPath: _words.Array.size
-      value: 17
+      value: 18
       objectReference: {fileID: 0}
     - target: {fileID: 3014244123958051146, guid: 508736552a17af04186f8e4b79dde534, type: 3}
       propertyPath: '_words.Array.data[0]'
@@ -1831,45 +1863,43 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3014244123958051146, guid: 508736552a17af04186f8e4b79dde534, type: 3}
       propertyPath: '_words.Array.data[7]'
-      value: '
-
-        If'
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 3014244123958051146, guid: 508736552a17af04186f8e4b79dde534, type: 3}
       propertyPath: '_words.Array.data[8]'
-      value: you
+      value: If
       objectReference: {fileID: 0}
     - target: {fileID: 3014244123958051146, guid: 508736552a17af04186f8e4b79dde534, type: 3}
       propertyPath: '_words.Array.data[9]'
-      value: do,
+      value: you
       objectReference: {fileID: 0}
     - target: {fileID: 3014244123958051146, guid: 508736552a17af04186f8e4b79dde534, type: 3}
       propertyPath: '_words.Array.data[10]'
-      value: I
+      value: do,
       objectReference: {fileID: 0}
     - target: {fileID: 3014244123958051146, guid: 508736552a17af04186f8e4b79dde534, type: 3}
       propertyPath: '_words.Array.data[11]'
-      value: will
+      value: I
       objectReference: {fileID: 0}
     - target: {fileID: 3014244123958051146, guid: 508736552a17af04186f8e4b79dde534, type: 3}
       propertyPath: '_words.Array.data[12]'
-      value: be
+      value: will
       objectReference: {fileID: 0}
     - target: {fileID: 3014244123958051146, guid: 508736552a17af04186f8e4b79dde534, type: 3}
       propertyPath: '_words.Array.data[13]'
-      value: forever
+      value: be
       objectReference: {fileID: 0}
     - target: {fileID: 3014244123958051146, guid: 508736552a17af04186f8e4b79dde534, type: 3}
       propertyPath: '_words.Array.data[14]'
-      value: indebted
+      value: forever
       objectReference: {fileID: 0}
     - target: {fileID: 3014244123958051146, guid: 508736552a17af04186f8e4b79dde534, type: 3}
       propertyPath: '_words.Array.data[15]'
-      value: to
+      value: indebted
       objectReference: {fileID: 0}
     - target: {fileID: 3014244123958051146, guid: 508736552a17af04186f8e4b79dde534, type: 3}
       propertyPath: '_words.Array.data[16]'
-      value: <color=#ff9e3a>you</color>!
+      value: to
       objectReference: {fileID: 0}
     - target: {fileID: 3014244123958051146, guid: 508736552a17af04186f8e4b79dde534, type: 3}
       propertyPath: '_words.Array.data[17]'
