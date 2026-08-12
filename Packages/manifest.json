@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "com.annulusgames.tween-playables": "https://github.com/AnnulusGames/TweenPlayables.git?path=/Assets/TweenPlayables",
     "com.itstheconnection.combatsystem": "https://www.gitlab.com/untold/combat-system.git",
     "com.itstheconnection.izinspector": "https://www.gitlab.com/untold/izinspector.git",
     "com.itstheconnection.scriptedstatemachine": "https://www.gitlab.com/untold/scripted-state-machine.git",

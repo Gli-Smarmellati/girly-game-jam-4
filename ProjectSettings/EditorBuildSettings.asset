@@ -12,6 +12,9 @@ EditorBuildSettings:
     path: Assets/Scenes/01 Main Menu.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
+    path: Assets/Scenes/05 Cutscene - Intro.unity
+    guid: ceca4b3faf42e704b9700f29e66e6ac9
+  - enabled: 1
     path: Assets/Scenes/10 Game Level - 0 Tutorial.unity
     guid: c64e2f3b72ac9954ea48523560f97487
   - enabled: 1
