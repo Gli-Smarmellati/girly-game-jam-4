@@ -281,6 +281,15 @@ MonoBehaviour:
   m_canvasGroup: {fileID: 502273181376063351}
   m_text: {fileID: 2617734374515925887}
   m_contents: 
+  m_popSound:
+    Guid:
+      Data1: -985090874
+      Data2: 1291733316
+      Data3: 376911786
+      Data4: -1659193574
+    Path: event:/UI/Dialog Pop
+  _words:
+  - 
 --- !u!225 &502273181376063351
 CanvasGroup:
   m_ObjectHideFlags: 0

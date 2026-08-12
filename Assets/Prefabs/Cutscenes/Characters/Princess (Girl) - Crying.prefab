@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 5370016987789635598}
   - component: {fileID: 4399500597454773026}
   - component: {fileID: 2817934543493142436}
+  - component: {fileID: 589927983437170018}
   m_Layer: 0
   m_Name: Tears
   m_TagString: Untagged
@@ -114,6 +115,37 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &589927983437170018
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8430562144201793752}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -1943813552
+      Data2: 1297880625
+      Data3: -462913627
+      Data4: -1427483078
+    Path: event:/VA/Female/Sobbing
+  Event: 
+  EventPlayTrigger: 11
+  EventStopTrigger: 12
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &333866083147345213
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -196,10 +228,30 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1823389679407494025, guid: 3f7209c4ac1aa6f4c89d1411311d243e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 5370016987789635598}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7372394092689378484, guid: 3f7209c4ac1aa6f4c89d1411311d243e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5325307531827409353}
   m_SourcePrefab: {fileID: 100100000, guid: 3f7209c4ac1aa6f4c89d1411311d243e, type: 3}
 --- !u!4 &2157182645031542452 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1823389679407494025, guid: 3f7209c4ac1aa6f4c89d1411311d243e, type: 3}
   m_PrefabInstance: {fileID: 333866083147345213}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &7129796562799829385 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7372394092689378484, guid: 3f7209c4ac1aa6f4c89d1411311d243e, type: 3}
+  m_PrefabInstance: {fileID: 333866083147345213}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &5325307531827409353
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7129796562799829385}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 986d9a68fa924b33bc4ba16acec68ddc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Audio.AudioAnimationEvent

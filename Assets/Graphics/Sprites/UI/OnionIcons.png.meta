@@ -389,7 +389,7 @@ TextureImporter:
         width: 7
         height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -411,7 +411,7 @@ TextureImporter:
         width: 7
         height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -420,6 +420,50 @@ TextureImporter:
       bones: []
       spriteID: 027cf1fc3c1c8074aad6dd8e8ff690d9
       internalID: 1171834673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Key_Mouse0
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 2
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2771aa04a21a3434d81f4eb6e9260358
+      internalID: -76392169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Key_Mouse1
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 2
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0212abff6cd9b14abfc82dfac1bad7f
+      internalID: 1231868893
       vertices: []
       indices: 
       edges: []
@@ -446,6 +490,8 @@ TextureImporter:
       UI_Key_A: 1451466489
       UI_Key_D: 1611525849
       UI_Key_E: -794913447
+      UI_Key_Mouse0: -76392169
+      UI_Key_Mouse1: 1231868893
       UI_Key_S: -1663133575
       UI_Key_Space: 835818509
       UI_Key_W: -653666496
