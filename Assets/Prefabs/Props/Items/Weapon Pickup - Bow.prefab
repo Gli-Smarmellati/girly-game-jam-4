@@ -8,6 +8,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1614357479453240835, guid: dcf4ebbb95045e144b3557921015c8c7, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 22100000, guid: 168f11b02ec081546b09d6b96fab583f, type: 2}
     - target: {fileID: 5289051139849563613, guid: dcf4ebbb95045e144b3557921015c8c7, type: 3}
       propertyPath: m_WeaponData
       value: 

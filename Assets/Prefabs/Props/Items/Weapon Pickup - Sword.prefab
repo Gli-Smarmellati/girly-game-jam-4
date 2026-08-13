@@ -11,7 +11,7 @@ PrefabInstance:
     - target: {fileID: 1614357479453240835, guid: dcf4ebbb95045e144b3557921015c8c7, type: 3}
       propertyPath: m_Controller
       value: 
-      objectReference: {fileID: 9100000, guid: bc82b642050ec2742951a987c747d5af, type: 2}
+      objectReference: {fileID: 22100000, guid: 8d9b6b20a9b80fa4ba27e0a53b0e03ca, type: 2}
     - target: {fileID: 5289051139849563613, guid: dcf4ebbb95045e144b3557921015c8c7, type: 3}
       propertyPath: m_WeaponData
       value: 

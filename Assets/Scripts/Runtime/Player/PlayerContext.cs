@@ -1,6 +1,7 @@
 using CombatSystem.Runtime.Core;
 using Runtime.AI;
 using Runtime.Core;
+using Runtime.UI;
 using UnityEngine;
 
 namespace Runtime.Player
@@ -52,11 +53,11 @@ namespace Runtime.Player
         #endregion
 
         #region Event Methods
-        private void OnGameStateChanged(GameState gameState)
+        private void OnGameStateChanged(GameState gameState, TutorialInfoSO tutorial)
         {
             switch (gameState)
             {
-                case GameState.Paused:
+                case GameState.Paused or GameState.Tutorial:
                     Health.enabled = false;
                     PlayerMovement.enabled = false;
                     PlayerInteraction.enabled = false;

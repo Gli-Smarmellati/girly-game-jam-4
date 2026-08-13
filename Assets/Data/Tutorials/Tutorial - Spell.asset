@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c8f7844e3eb42d291b41356f113a7ae, type: 3}
+  m_Name: Tutorial - Spell
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.UI.TutorialInfoSO
+  m_TutorialElements:
+  - rid: 8622305627195834451
+  - rid: 8622305627195834452
+  - rid: 8622305627195834456
+  - rid: 8622305627195834467
+  - rid: 8622305627195834468
+  - rid: 8622305627195834469
+  references:
+    version: 2
+    RefIds:
+    - rid: 8622305627195834451
+      type: {class: TutorialInfoSO/TutorialTextElement, ns: Runtime.UI, asm: Assembly-CSharp}
+      data:
+        <IsTitle>k__BackingField: 1
+        <Text>k__BackingField: Spells
+    - rid: 8622305627195834452
+      type: {class: TutorialInfoSO/TutorialTextElement, ns: Runtime.UI, asm: Assembly-CSharp}
+      data:
+        <IsTitle>k__BackingField: 0
+        <Text>k__BackingField: 'A <color=#ff7fac>spell</color> is a magical powerup
+          that allows you to gain a special power.
+
+          You can only have one
+          spell active at a time, and if you get hurt, you''ll lose it.
+
+          But
+          don''t worry, it will reappear where you first gained it.'
+    - rid: 8622305627195834456
+      type: {class: TutorialInfoSO/TutorialTextElement, ns: Runtime.UI, asm: Assembly-CSharp}
+      data:
+        <IsTitle>k__BackingField: 1
+        <Text>k__BackingField: Types of Spell
+    - rid: 8622305627195834467
+      type: {class: TutorialInfoSO/TutorialMixedElement, ns: Runtime.UI, asm: Assembly-CSharp}
+      data:
+        <Image>k__BackingField: {fileID: 7663525069188414197, guid: 7b94a7d24b7bf3943809e51ff5ce7b3b, type: 3}
+        <Text>k__BackingField: <color=#ff7fac>Telekinesys</color> is a spell that
+          lets you jump higher by holding <sprite name="UI_Key_Space">.
+    - rid: 8622305627195834468
+      type: {class: TutorialInfoSO/TutorialMixedElement, ns: Runtime.UI, asm: Assembly-CSharp}
+      data:
+        <Image>k__BackingField: {fileID: 1384947666149542408, guid: 7b94a7d24b7bf3943809e51ff5ce7b3b, type: 3}
+        <Text>k__BackingField: <color=#ff7fac>Soulflame</color> infuses any <color=#ff7fac>weapon</color>
+          you use with the <color=#ff7fac>Burning</color> effect
+    - rid: 8622305627195834469
+      type: {class: TutorialInfoSO/TutorialMixedElement, ns: Runtime.UI, asm: Assembly-CSharp}
+      data:
+        <Image>k__BackingField: {fileID: 1058528026, guid: 691e5bd68c932684a9081eb945c3c0a1, type: 3}
+        <Text>k__BackingField: <color=#ff7fac>Tears of Onion</color> creates an area
+          around you that makes anyone who enters in contact with it <color=#ff7fac>cry</color>

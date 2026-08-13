@@ -53,11 +53,11 @@ namespace Runtime.Props
         #region Private Methods
         private void CleanUp()
         {
+            Destroy(this);
             Destroy(_rangedHitReceiver);
             Destroy(_health);
             if (TryGetComponent(out Collider2D col))
                 Destroy(col);
-            Destroy(this);
         }
         #endregion
 

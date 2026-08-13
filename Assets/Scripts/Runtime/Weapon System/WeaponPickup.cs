@@ -3,6 +3,7 @@ using Runtime.Core;
 using Runtime.Player;
 using Runtime.Utility;
 using UnityEngine;
+using UnityEngine.Events;
 
 namespace Runtime.Props
 {
@@ -22,6 +23,8 @@ namespace Runtime.Props
         [SerializeField] private WeaponSO m_WeaponData;
         [SerializeField] private EventReference m_PickupEvent;
         [SerializeField] private EventReference m_DropEvent;
+
+        public UnityEvent onPickup;
 
         public event System.Action<PlayerInt> OnVanish;
         #endregion
@@ -53,6 +56,7 @@ namespace Runtime.Props
             context.Weapons.PickupWeapon(this);
             if (!m_PickupEvent.IsNull)
                 RuntimeManager.PlayOneShot(m_PickupEvent, transform.position);
+            onPickup?.Invoke();
             gameObject.SetActive(false);
         }
 
