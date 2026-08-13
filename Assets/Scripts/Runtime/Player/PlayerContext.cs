@@ -1,6 +1,7 @@
 using CombatSystem.Runtime.Core;
 using Runtime.AI;
 using Runtime.Core;
+using Runtime.Player.Powerups;
 using UnityEngine;
 
 namespace Runtime.Player
@@ -13,6 +14,7 @@ namespace Runtime.Player
         [field: SerializeField] public Health Health { get; private set; }
         [field: SerializeField] public PlayerMovementController PlayerMovement { get; private set; }
         [field: SerializeField] public PlayerWeaponsController Weapons { get; private set; }
+        [field: SerializeField] public PlayerPowerupController Powerups { get; private set; }
         [field: SerializeField] public PlayerInteractionController PlayerInteraction { get; private set; }
         [field: SerializeField] public PlayerAnimation PlayerAnimation { get; private set; }
         [field: SerializeField] public KeysHolder Keys { get; private set; }
@@ -35,6 +37,7 @@ namespace Runtime.Player
             Health ??= GetComponent<Health>();
             PlayerMovement ??= GetComponent<PlayerMovementController>();
             Weapons ??= GetComponent<PlayerWeaponsController>();
+            Powerups ??= GetComponent<PlayerPowerupController>();
             PlayerInteraction ??= GetComponent<PlayerInteractionController>();
             Keys ??= GetComponent<KeysHolder>();
             PlayerAnimation ??= GetComponent<PlayerAnimation>();

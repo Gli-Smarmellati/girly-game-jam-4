@@ -249,8 +249,8 @@ GameObject:
   m_Component:
   - component: {fileID: 6861034552900660470}
   - component: {fileID: 711092106300358873}
-  - component: {fileID: 3141445780823348562}
   - component: {fileID: 6697404018271432439}
+  - component: {fileID: 8920772871922640633}
   m_Layer: 0
   m_Name: PowerUpTemplate
   m_TagString: Powerup
@@ -333,20 +333,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!114 &3141445780823348562
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8997094388333447226}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 04d65bb802fd0ec48baab6569f565c26, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  text: {fileID: 8707715069022265779}
-  PowerUpname: 
 --- !u!61 &6697404018271432439
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -393,3 +379,17 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &8920772871922640633
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8997094388333447226}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bef594369897d841b5ac1e1185cf519, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Props.PowerupPickup
+  m_InteractionIndicator: {fileID: 8707715069022265779}
+  m_Powerup: 0
