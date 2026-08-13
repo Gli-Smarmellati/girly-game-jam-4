@@ -33,7 +33,7 @@ namespace Runtime.Player
         [SerializeField] private ContactFilter2D groundCastFilter;
         [SerializeField] private PlayerAnimation playerAnimation;
         #endregion
-        
+
         #region Private Variables
         private Vector2 _velocity;
 
@@ -57,6 +57,7 @@ namespace Runtime.Player
         private float _inputTimer;
 
         private float _slowDownTimer;
+        private float _jumpMultiplier = 1f;
         #endregion
 
         #region Behaviour Callbacks
@@ -146,6 +147,8 @@ namespace Runtime.Player
         public void Knockback(Vector2 velocity) => _rb.linearVelocity = velocity;
 
         public void SlowDownInput() => _slowDownTimer = maxSlowDownTime;
+
+        public void SetJumpMultiplier(float multiplier) => _jumpMultiplier = multiplier;
         #endregion
 
         #region Private Methods
@@ -186,7 +189,7 @@ namespace Runtime.Player
 
             _rb.linearVelocity = new Vector2(
                 _rb.linearVelocity.x,
-                jumpHeight
+                jumpHeight * _jumpMultiplier
             );
 
             _inputTimer = 0;
@@ -219,7 +222,7 @@ namespace Runtime.Player
 
         private void OnJumpCanceled(InputAction.CallbackContext context)
         {
-            if(_rb.linearVelocity.y > 0)
+            if (_rb.linearVelocity.y > 0)
                 _rb.linearVelocity = new Vector2(_rb.linearVelocity.x, _rb.linearVelocity.y * jumpCanceler);
         }
 

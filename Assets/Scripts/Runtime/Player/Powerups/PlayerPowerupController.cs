@@ -25,8 +25,7 @@ namespace Runtime.Player.Powerups
             if (!m_Health)
                 m_Health = GetComponentInParent<Health>();
 
-            if (m_Powerups == null || m_Powerups.Length == 0)
-                m_Powerups = GetComponentsInChildren<PowerupBase>(true);
+            m_Powerups = GetComponentsInChildren<PowerupBase>(true);
         }
 
         private void Awake() => Clear();
@@ -56,16 +55,18 @@ namespace Runtime.Player.Powerups
                 if (powerup.Type != type)
                     continue;
 
-                powerup.enabled = true;
+                powerup.gameObject.SetActive(true);
                 Current = type;
                 return;
             }
+
+            Debug.LogWarning($"No powerup component found for type {type}\n");
         }
 
         public void Clear()
         {
             foreach (PowerupBase powerup in m_Powerups)
-                powerup.enabled = false;
+                powerup.gameObject.SetActive(false);
 
             Current = PowerupType.None;
         }
