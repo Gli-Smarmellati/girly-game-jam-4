@@ -430,6 +430,7 @@ GameObject:
   - component: {fileID: 2775671703761703808}
   - component: {fileID: 6426308601430101179}
   - component: {fileID: 6462871950161284743}
+  - component: {fileID: 3758303192832670194}
   m_Layer: 6
   m_Name: Player
   m_TagString: Player
@@ -606,6 +607,7 @@ MonoBehaviour:
   inputBuffer: 0.2
   jumpCanceler: 0.5
   climbingSpeed: 6
+  maxSlowDownTime: 0.25
   groundAngleThreshold: 45
   groundCheckDistance: 0.1
   groundCastFilter:
@@ -718,6 +720,24 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.Environment.CameraBoundaryHelper
   m_Confiner: {fileID: 5452063523459817735}
+--- !u!114 &3758303192832670194
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2382247144118151968}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 985ff0a46cce860489f7809fd31b3be6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Player.PlayerHitReaction
+  health: {fileID: 6525713231563752441}
+  movement: {fileID: 9141156631948577809}
+  useKnockback: 1
+  useSlowDown: 1
+  knockbackForce: 6
+  upwardBias: 0.4
 --- !u!1 &3057859021063328588
 GameObject:
   m_ObjectHideFlags: 0
