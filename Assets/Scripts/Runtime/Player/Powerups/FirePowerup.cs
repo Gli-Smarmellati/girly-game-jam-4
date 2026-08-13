@@ -1,0 +1,59 @@
+using CombatSystem.Runtime.Core;
+using CombatSystem.Runtime.Melee;
+using UnityEngine;
+
+namespace Runtime.Player.Powerups
+{
+    [AddComponentMenu("Player/Powerups/Fire (Powerup)")]
+    public class FirePowerup : PowerupBase
+    {
+        #region Public Variables
+        [Header("References")]
+        [SerializeField] private HitBox2D m_HitBox;
+
+        [Header("Settings")]
+        [SerializeField] private DamageTypeSO m_DamageType;
+        [SerializeField] private float m_BonusDamage = 2f;
+        #endregion
+
+        #region Behaviour Callbacks
+        private void OnValidate()
+        {
+            if (m_HitBox)
+                return;
+
+            var player = GetComponentInParent<PlayerContext>();
+
+            if (!player)
+                return;
+
+            var receiver = player.GetComponentInChildren<MeleeAnimatorEventReceiver2D>(true);
+
+            if (receiver)
+                m_HitBox = receiver.HitBox;
+        }
+
+        private void OnEnable()
+        {
+            if (m_HitBox)
+                m_HitBox.OnDidHit += OnDidHit;
+        }
+
+        private void OnDisable()
+        {
+            if (m_HitBox)
+                m_HitBox.OnDidHit -= OnDidHit;
+        }
+        #endregion
+
+        #region Event Methods
+        private void OnDidHit(Health targetHealth, AttackData2DSO attackData)
+        {
+            if (!targetHealth.IsAlive())
+                return;
+
+            targetHealth.Damage(m_DamageType, m_BonusDamage);
+        }
+        #endregion
+    }
+}
