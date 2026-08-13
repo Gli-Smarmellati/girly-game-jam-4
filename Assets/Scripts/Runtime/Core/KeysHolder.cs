@@ -8,6 +8,7 @@ namespace Runtime.Core
     {
         #region Public Variables
         public event Action<int> OnKeysChanged;
+        public event Action OnRequestFeedback;
         public int KeyCount { get; private set; }
         #endregion
 
@@ -36,6 +37,8 @@ namespace Runtime.Core
 
             return true;
         }
+
+        public void Shake() => OnRequestFeedback?.Invoke();
         #endregion
 
         #region Private Methods

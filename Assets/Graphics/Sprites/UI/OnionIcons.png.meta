@@ -323,7 +323,7 @@ TextureImporter:
         width: 35
         height: 23
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -332,6 +332,138 @@ TextureImporter:
       bones: []
       spriteID: 5d1b05a634a92ac4094f8a4eb1c5bea6
       internalID: 415400233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_OnionIcon_Quit
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 54
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7db69feff3768e14a9421ba7781e5051
+      internalID: 458913985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_OnionIcon_Home
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 54
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1c773abeca922b498e3900e59beb5fc
+      internalID: 827648564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_OnionIcon_Audio
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 54
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce781ae9e1e565942a7055b1100d652e
+      internalID: 946036217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_OnionIcon_Pause
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 43
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 027cf1fc3c1c8074aad6dd8e8ff690d9
+      internalID: 1171834673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Key_Mouse0
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 2
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2771aa04a21a3434d81f4eb6e9260358
+      internalID: -76392169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Key_Mouse1
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 2
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0212abff6cd9b14abfc82dfac1bad7f
+      internalID: 1231868893
       vertices: []
       indices: 
       edges: []
@@ -358,12 +490,18 @@ TextureImporter:
       UI_Key_A: 1451466489
       UI_Key_D: 1611525849
       UI_Key_E: -794913447
+      UI_Key_Mouse0: -76392169
+      UI_Key_Mouse1: 1231868893
       UI_Key_S: -1663133575
       UI_Key_Space: 835818509
       UI_Key_W: -653666496
       UI_Key_WASD: 415400233
+      UI_OnionIcon_Audio: 946036217
       UI_OnionIcon_Close: -1641962808
+      UI_OnionIcon_Home: 827648564
+      UI_OnionIcon_Pause: 1171834673
       UI_OnionIcon_Play: 1971567037
+      UI_OnionIcon_Quit: 458913985
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

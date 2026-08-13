@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "com.annulusgames.tween-playables": "https://github.com/AnnulusGames/TweenPlayables.git?path=/Assets/TweenPlayables",
     "com.itstheconnection.combatsystem": "https://www.gitlab.com/untold/combat-system.git",
     "com.itstheconnection.izinspector": "https://www.gitlab.com/untold/izinspector.git",
     "com.itstheconnection.scriptedstatemachine": "https://www.gitlab.com/untold/scripted-state-machine.git",
@@ -23,6 +24,7 @@
     "com.unity.test-framework": "1.6.0",
     "com.unity.timeline": "1.8.12",
     "com.unity.ugui": "2.0.0",
+    "nl.jeffreylanters.tweens": "https://github.com/jeffreylanters/unity-tweens.git",
     "com.unity.modules.accessibility": "1.0.0",
     "com.unity.modules.adaptiveperformance": "1.0.0",
     "com.unity.modules.ai": "1.0.0",

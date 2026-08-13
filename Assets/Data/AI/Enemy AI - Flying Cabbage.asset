@@ -21,10 +21,12 @@ MonoBehaviour:
   - rid: 8622305516768985166
   - rid: 1000
   - rid: 1004
+  - rid: 1011
   m_links:
   - rid: 1001
   - rid: 1005
   - rid: 1008
+  - rid: 1012
   m_uid: 7777dd29-3b8e-4f3a-9070-bf5f7052d8ee
   m_name: Base Layer
   m_subGraphs: []
@@ -145,6 +147,48 @@ MonoBehaviour:
       data:
         <Uid>k__BackingField: 2efb0eb5-d7a2-45d0-9c2f-21621cff37c7
         <Execute>k__BackingField: 1
+    - rid: 1011
+      type: {class: SSMState, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        m_name: Death
+        m_uid: 79cb3edb-5bfa-40a9-bea0-9c18bc5d45dd
+        m_linkAllowance: -1
+        m_position: {x: 420, y: 170}
+        m_behaviours:
+        - rid: 1014
+        m_tags: []
+    - rid: 1012
+      type: {class: SSMLink, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
+      data:
+        permanent: 0
+        colorKey: Default
+        m_name: 
+        m_uid: 6d0b31ea-ef6c-44aa-9cc5-9a9aa16a4e57
+        m_virtualizeConnection: 0
+        m_virtualConnectionLocalPosition: {x: 0, y: 0}
+        m_sourceId: any
+        m_targetId: 79cb3edb-5bfa-40a9-bea0-9c18bc5d45dd
+        <colorDim>k__BackingField: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+        <color>k__BackingField: {r: 1, g: 1, b: 1, a: 1}
+        <colorHighlight>k__BackingField: {r: 0.27, g: 0.75, b: 1, a: 1}
+        <Mute>k__BackingField: 0
+        m_conditions:
+        - rid: 1013
+    - rid: 1013
+      type: {class: CharacterHealthStateLink, ns: Runtime.AI.StateMachines, asm: Assembly-CSharp}
+      data:
+        <Uid>k__BackingField: 327cf89d-4d0f-49cc-8bcb-48fb301d50ca
+        <Calculate>k__BackingField: 1
+        m_CheckType: 1
+    - rid: 1014
+      type: {class: CharacterDeadState, ns: Runtime.AI.StateMachines, asm: Assembly-CSharp}
+      data:
+        <Uid>k__BackingField: 8e9ef5f3-2df3-4f99-8cac-6df1adcd2ad9
+        <Execute>k__BackingField: 1
+        m_RigidbodyAction: 2
+        m_GravityScale: 1
     - rid: 8622305516768985164
       type: {class: SSMState, ns: ScriptedStateMachine.Runtime.Core, asm: ItsTheConnection.ScriptedStateMachine.Runtime}
       data:
@@ -175,6 +219,6 @@ MonoBehaviour:
         m_name: Any
         m_uid: any
         m_linkAllowance: 2
-        m_position: {x: 410, y: 100}
+        m_position: {x: 440, y: 100}
         m_behaviours: []
         m_tags: []

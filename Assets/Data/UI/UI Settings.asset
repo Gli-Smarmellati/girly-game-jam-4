@@ -197,4 +197,4 @@ MonoBehaviour:
       data:
         <Name>k__BackingField: Toggle
         m_stateTransitionTime: 0.15
-        m_toggleFadeTime: 0.4
+        m_toggleFadeTime: 0.15

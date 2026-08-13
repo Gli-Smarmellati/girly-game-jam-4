@@ -37,6 +37,8 @@ namespace Runtime.AI {
         }
 
         public void Aim(Vector2 direction) => m_Muzzle.right = direction;
+
+        public Vector3 GetPivot() => m_Muzzle.position;
         #endregion
     }
 }

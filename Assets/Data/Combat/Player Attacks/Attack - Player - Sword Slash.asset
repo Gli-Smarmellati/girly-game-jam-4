@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Attack - Player - Sword Slash
   m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Melee.AttackData2DSO
   <Type>k__BackingField: {fileID: 11400000, guid: 7afc38d5d0d4f0a49bb6445ce14f8f28, type: 2}
-  <Damage>k__BackingField: 2
+  <Damage>k__BackingField: 4
   <LungeImpulse>k__BackingField: 1
   <KnockBackForce>k__BackingField: 3
   <IsHeavy>k__BackingField: 0

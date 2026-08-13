@@ -15,11 +15,11 @@ namespace Runtime.AI.StateMachines
         #region Overrides
         protected override bool OnEvaluate()
         {
-            var target = Context.Target;
-            if (!target)
+            var target = Context.GetTarget();
+            if (!target.IsValid())
                 return false;
 
-            var dist = Vector2.Distance(target.position, transform.position);
+            var dist = Vector2.Distance(target!.Position, transform.position);
             return dist <= m_Range;
         }
 

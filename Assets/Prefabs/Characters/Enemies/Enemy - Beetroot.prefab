@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 8563378505486197160}
   - component: {fileID: 2803542610051177900}
   - component: {fileID: 7088909419065518519}
+  - component: {fileID: 1547356374137874500}
   m_Layer: 0
   m_Name: Sprite
   m_TagString: Untagged
@@ -145,6 +146,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Melee.MeleeAnimatorEventReceiver2D
   <HitBox>k__BackingField: {fileID: 5944223880443094492}
   m_autoCreateHitBoxIfNone: 1
+  m_sprite: {fileID: 2782038997487209933}
   m_selfHitBox: {fileID: 0}
   m_broadcastUp: 0
   m_filter:
@@ -208,6 +210,47 @@ MonoBehaviour:
   m_ParticlePrefab: {fileID: 5568960293826723607, guid: b447a0a1922260e478c5b70c358883a2, type: 3}
   m_SpriteRenderer: {fileID: 2782038997487209933}
   m_MaxParticles: 3
+  m_StartOnAwake: 0
+--- !u!114 &1547356374137874500
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2852593821178700799}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff6e9543a1d9f9640af504fa50288acd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.VisualEffects.VfxSpriteHitFlash
+  m_Health: {fileID: 5155415137911658710}
+  m_SpriteRoot: {fileID: 61381755739706582}
+  m_FlashColor: {r: 5.3403134, g: 0, b: 0, a: 1}
+  m_Duration: 0.25
+  m_Curve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &3908075499643660409
 GameObject:
   m_ObjectHideFlags: 0
@@ -222,6 +265,9 @@ GameObject:
   - component: {fileID: 6122823964620177325}
   - component: {fileID: 3839413387282911452}
   - component: {fileID: 5155415137911658710}
+  - component: {fileID: -8596467887122877572}
+  - component: {fileID: 9012181236307912891}
+  - component: {fileID: 1452336554392665996}
   m_Layer: 7
   m_Name: Enemy - Beetroot
   m_TagString: Untagged
@@ -349,6 +395,7 @@ MonoBehaviour:
   <Body>k__BackingField: {fileID: 8409060486691892282}
   <Animator>k__BackingField: {fileID: 2637719766016563399}
   <Sprite>k__BackingField: {fileID: 2782038997487209933}
+  <Health>k__BackingField: {fileID: 5155415137911658710}
   m_PatrolArea: {x: 2, y: 2}
 --- !u!114 &5155415137911658710
 MonoBehaviour:
@@ -364,6 +411,43 @@ MonoBehaviour:
   m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Core.Health
   <MaxHealth>k__BackingField: 3
   m_modifiers: []
+--- !u!114 &-8596467887122877572
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3908075499643660409}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4cc12250c01b40da8238260057ee7476, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Utility.Pause.PauseAI
+  m_MachineExecutor: {fileID: 6122823964620177325}
+--- !u!114 &9012181236307912891
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3908075499643660409}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87000286fd6a40ca936f63300c291f9c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Melee.MeleeHitReceiver
+--- !u!114 &1452336554392665996
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3908075499643660409}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5eb7171bd446473882b13c791e0012d8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Ranged.RangedHitReceiver
 --- !u!1 &4023575138924787852
 GameObject:
   m_ObjectHideFlags: 0
@@ -502,3 +586,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.AI.AreaTargetProvider
   m_Collider: {fileID: 5730664781594088908}
   m_Context: {fileID: 3839413387282911452}
+  m_TagFilter: Player

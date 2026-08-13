@@ -19,8 +19,8 @@ namespace Runtime.AI.StateMachines {
         #region Overrides
         protected override void OnEnable()
         {
-            var target = Context.Target;
-            if (!target)
+            var target = Context.GetTarget();
+            if (!target.IsValid())
             {
                 Debug.LogWarning("[SSM] 'Enemy Chase State' failed to start\nTarget was null\n", Executor);
                 Escape();
@@ -39,11 +39,11 @@ namespace Runtime.AI.StateMachines {
 
         protected override void OnFixedUpdate()
         {
-            var target = Context.Target;
-            if (!target)
+            var target = Context.GetTarget();
+            if (!target.IsValid())
                 return;
 
-            var dir = target.position - transform.position;
+            var dir = target!.Position - transform.position;
             dir.y = 0f;
             dir.Normalize();
             _direction = (int)Mathf.Sign(dir.x);

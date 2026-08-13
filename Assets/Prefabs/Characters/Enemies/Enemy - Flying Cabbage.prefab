@@ -15,6 +15,9 @@ GameObject:
   - component: {fileID: 2989262397451843601}
   - component: {fileID: 8365035592192518631}
   - component: {fileID: 7520339634110921767}
+  - component: {fileID: -5883267234479682155}
+  - component: {fileID: 437802661271616209}
+  - component: {fileID: 3099347743144498027}
   m_Layer: 7
   m_Name: Enemy - Flying Cabbage
   m_TagString: Untagged
@@ -97,7 +100,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -142,6 +145,7 @@ MonoBehaviour:
   <Body>k__BackingField: {fileID: 8533459903144065298}
   <Animator>k__BackingField: {fileID: 6144098621612621891}
   <Sprite>k__BackingField: {fileID: 6570753741873798886}
+  <Health>k__BackingField: {fileID: 8365035592192518631}
   m_Muzzle: {fileID: 8051185732757515962}
   m_ProjectileGhost: {fileID: 6092749624640803975}
 --- !u!114 &8365035592192518631
@@ -175,6 +179,43 @@ MonoBehaviour:
   m_defaultProjectilePrefab: {fileID: 6338388778528101602, guid: f148f3b029a41394b873bde8566ec5b4, type: 3}
   <SpawnPoint>k__BackingField: {fileID: 8051185732757515962}
   m_shootForce: 10
+--- !u!114 &-5883267234479682155
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 93484406171929316}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4cc12250c01b40da8238260057ee7476, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Utility.Pause.PauseAI
+  m_MachineExecutor: {fileID: 6909894865267243586}
+--- !u!114 &437802661271616209
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 93484406171929316}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87000286fd6a40ca936f63300c291f9c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Melee.MeleeHitReceiver
+--- !u!114 &3099347743144498027
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 93484406171929316}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5eb7171bd446473882b13c791e0012d8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Ranged.RangedHitReceiver
 --- !u!1 &419609934895280301
 GameObject:
   m_ObjectHideFlags: 0
@@ -221,6 +262,7 @@ GameObject:
   - component: {fileID: 7302186072143913513}
   - component: {fileID: 3821583740350812880}
   - component: {fileID: 2819868134465853889}
+  - component: {fileID: 3760503665180989616}
   m_Layer: 0
   m_Name: Sprite
   m_TagString: Untagged
@@ -363,6 +405,46 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a4d8dc5b61b54b1e931a5c0aaea8fdd2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.Audio.ActionSoundPlayer
+--- !u!114 &3760503665180989616
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4697990527072774638}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff6e9543a1d9f9640af504fa50288acd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.VisualEffects.VfxSpriteHitFlash
+  m_Health: {fileID: 8365035592192518631}
+  m_SpriteRoot: {fileID: 5252288551302509667}
+  m_FlashColor: {r: 5.3403134, g: 0, b: 0, a: 1}
+  m_Duration: 0.25
+  m_Curve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &5079330124573858476
 GameObject:
   m_ObjectHideFlags: 0
@@ -537,3 +619,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.AI.AreaTargetProvider
   m_Collider: {fileID: 7723050647913627507}
   m_Context: {fileID: 2989262397451843601}
+  m_TagFilter: Player

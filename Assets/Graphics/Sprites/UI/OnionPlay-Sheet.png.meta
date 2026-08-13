@@ -735,7 +735,7 @@ TextureImporter:
         width: 22
         height: 26
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -744,6 +744,28 @@ TextureImporter:
       bones: []
       spriteID: 4d80ada037bb804448dda94f8eb680a5
       internalID: -1024266645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Onion_Button_Outline
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 497
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 4, y: 4, z: 4, w: 4}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cff04ab6acd193048b303622ec7af948
+      internalID: 1055741104
       vertices: []
       indices: 
       edges: []
@@ -784,6 +806,7 @@ TextureImporter:
       UI_OnionBig_SkinRipped: -5274892111743932200
       UI_Onion_Button_Hover: 1887802032
       UI_Onion_Button_Normal: -1152990506
+      UI_Onion_Button_Outline: 1055741104
       UI_Onion_Button_Peel: -912784721
       UI_Onion_Container: -718203916
       UI_Onion_Normal: -742096986031195552

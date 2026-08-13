@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Char - Leek - Arrow
+  m_Controller: {fileID: 9100000, guid: fb282d3de75a4f44fb99c917efde6b00, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 104bb6fb38394c946a3741b124b98c44, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 9e965f03c6e5ba14e952ae3e8ce95fce, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 9ba0e7eb6aa4e8143b93526f39a63ccd, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 86931788fad3ceb46a2e23864f2fa72c, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 7d2b1c3d3417eee4e8b3e944fe2b6ad9, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: e47ae26daa7e76642aa8b5dcfcbdbd7c, type: 2}

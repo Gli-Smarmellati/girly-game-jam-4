@@ -21,8 +21,8 @@ namespace Runtime.AI.StateMachines {
         #region Overrides
         protected override void OnEnable()
         {
-            var target = Context.Target;
-            if (target)
+            var target = Context.GetTarget();
+            if (target.IsValid())
                 return;
 
             Debug.LogWarning("[SSM] 'Character Follow State' failed to start\nTarget was null\n", Executor);
@@ -36,14 +36,14 @@ namespace Runtime.AI.StateMachines {
 
 
 
-            var target = Context.Target;
-            if (!target)
+            var target = Context.GetTarget();
+            if (!target.IsValid())
             {
                 EnsureIdleAnimation();
                 return;
             }
 
-            var dist = Vector2.Distance(transform.position, target.position);
+            var dist = Vector2.Distance(transform.position, target!.Position);
             if (dist < m_StoppingDistance)
                 EnsureIdleAnimation();
             else
@@ -52,11 +52,11 @@ namespace Runtime.AI.StateMachines {
 
         protected override void OnFixedUpdate()
         {
-            var target = Context.Target;
-            if (!target)
+            var target = Context.GetTarget();
+            if (!target.IsValid())
                 return;
 
-            var dir = target.position - transform.position;
+            var dir = target!.Position - transform.position;
             dir.y = 0f;
             dir.Normalize();
             _direction = (int)Mathf.Sign(dir.x);

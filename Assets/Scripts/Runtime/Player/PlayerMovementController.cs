@@ -24,11 +24,14 @@ namespace Runtime.Player
         [Space]
         [SerializeField] private float climbingSpeed = 2f;
 
+        [Space]
+        [SerializeField] private float maxSlowDownTime = 0.25f;
+
         [Header("Ground Settings")]
         [SerializeField] private float groundAngleThreshold = 45f;
         [SerializeField] private float groundCheckDistance = 0.1f;
         [SerializeField] private ContactFilter2D groundCastFilter;
-        [SerializeField] private Runtime.PlayerAnimation playerAnimation;
+        [SerializeField] private PlayerAnimation playerAnimation;
         #endregion
         
         #region Private Variables
@@ -52,6 +55,8 @@ namespace Runtime.Player
 
         private float _coyoteTimer;
         private float _inputTimer;
+
+        private float _slowDownTimer;
         #endregion
 
         #region Behaviour Callbacks
@@ -84,15 +89,19 @@ namespace Runtime.Player
         {
             _onGround = RaycastGround();
 
+            if (_slowDownTimer > 0f)
+                _slowDownTimer -= Time.fixedDeltaTime;
+
+            var weight = maxSlowDownTime > 0f ? 1f - Mathf.Clamp01(_slowDownTimer / maxSlowDownTime) : 1f;
+
             var verticalVelocity = _rb.linearVelocity.y;
             if (_onLadder && (!_jumpAction.IsPressed() || _isInput.y))
                 verticalVelocity = _isInput.y ? _velocity.y * climbingSpeed : 0f;
 
             _rb.linearVelocity = new Vector2(
-                _velocity.x * speed,
+                Mathf.Lerp(_rb.linearVelocity.x, _velocity.x * speed, weight),
                 verticalVelocity
             );
-
 
             if (_onGround)
                 _coyoteTimer = coyoteTime;
@@ -131,6 +140,12 @@ namespace Runtime.Player
             _jumpAction.Disable();
             _dropAction.Disable();
         }
+        #endregion
+
+        #region Public Methods
+        public void Knockback(Vector2 velocity) => _rb.linearVelocity = velocity;
+
+        public void SlowDownInput() => _slowDownTimer = maxSlowDownTime;
         #endregion
 
         #region Private Methods

@@ -1,11 +1,21 @@
 {
   "dependencies": {
+    "com.annulusgames.tween-playables": {
+      "version": "https://github.com/AnnulusGames/TweenPlayables.git?path=/Assets/TweenPlayables",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.unity.textmeshpro": "2.0.1",
+        "com.unity.timeline": "1.2.14"
+      },
+      "hash": "c7e219e83dc386307116e24cc494c4eb6a8ab3f4"
+    },
     "com.itstheconnection.combatsystem": {
       "version": "https://www.gitlab.com/untold/combat-system.git",
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "644d54110ca4f043078aac0dbc38eba2e0c7eb42"
+      "hash": "de7895f5128cc2e3fef98a90951d9a3d074f8eff"
     },
     "com.itstheconnection.izinspector": {
       "version": "https://www.gitlab.com/untold/izinspector.git",
@@ -29,7 +39,7 @@
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "da65ac08d3726e0fb3a99613b69ec46aae80aaef"
+      "hash": "c05ea275fea190e16a326021f7bf2e4797d43391"
     },
     "com.itstheconnection.totalgraph": {
       "version": "https://www.gitlab.com/untold/total-graph.git",
@@ -325,6 +335,14 @@
       },
       "url": "https://packages.unity.com"
     },
+    "com.unity.textmeshpro": {
+      "version": "5.0.0",
+      "depth": 1,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.ugui": "2.0.0"
+      }
+    },
     "com.unity.timeline": {
       "version": "1.8.12",
       "depth": 0,
@@ -345,6 +363,13 @@
         "com.unity.modules.ui": "1.0.0",
         "com.unity.modules.imgui": "1.0.0"
       }
+    },
+    "nl.jeffreylanters.tweens": {
+      "version": "https://github.com/jeffreylanters/unity-tweens.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "37a1e0e350d434318dc82c96989b5e3d961f421c"
     },
     "com.unity.modules.accessibility": {
       "version": "1.0.0",

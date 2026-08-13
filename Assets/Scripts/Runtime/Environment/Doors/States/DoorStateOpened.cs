@@ -1,6 +1,4 @@
-using Izinspector.Runtime.Types;
 using Runtime.Player;
-using Runtime.Environment;
 using SmartUI.Runtime.UI;
 using UnityEngine;
 
@@ -27,7 +25,7 @@ namespace Runtime.Environment
             if (doorContext.sceneToLoad != null)
             {
                 Debug.Log("Loading next level via UiLoadingScreen.");
-                UiLoadingScreen.Singleton.TryLoadScenes(doorContext.sceneToLoad);
+                UiLoadingScreen.Singleton?.TryLoadScenes(doorContext.sceneToLoad);
             }
             else
             {
@@ -35,13 +33,8 @@ namespace Runtime.Environment
             }
         }
 
-        public void OnPlayerEnterTrigger(DoorContext doorContext, PlayerContext player)
-        {
+        public void OnPlayerEnterTrigger(DoorContext doorContext, PlayerContext player) { }
 
-        }
-
-        public void UpdateState(DoorContext doorContext)
-        {
-        }
+        public void UpdateState(DoorContext doorContext) { }
     }
 }

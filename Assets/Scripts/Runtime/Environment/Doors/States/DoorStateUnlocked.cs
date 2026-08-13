@@ -14,17 +14,10 @@ namespace Runtime.Environment
             doorContext.OnDoorStateChange?.Invoke(true);
         }
 
-        public void Interact(DoorContext doorContext, PlayerContext player)
-        {
-        }
+        public void Interact(DoorContext doorContext, PlayerContext player) => doorContext.TransitionToState(doorContext.OpenedState);
 
-        public void OnPlayerEnterTrigger(DoorContext doorContext, PlayerContext player)
-        {
-            doorContext.TransitionToState(doorContext.OpenedState);
-        }
+        public void OnPlayerEnterTrigger(DoorContext doorContext, PlayerContext player) { }
 
-        public void UpdateState(DoorContext doorContext)
-        {
-        }
+        public void UpdateState(DoorContext doorContext) { }
     }
 }

@@ -22,11 +22,11 @@ namespace Runtime.AI.StateMachines {
 
         protected override void OnUpdate()
         {
-            var target = Context.Target;
-            if (!target)
+            var target = Context.GetTarget();
+            if (!target.IsValid())
                 return;
 
-            var dir = target.position - transform.position;
+            var dir = target!.Position - Context.GetPivot();
             dir.Normalize();
 
             var sprite = Context.Sprite;

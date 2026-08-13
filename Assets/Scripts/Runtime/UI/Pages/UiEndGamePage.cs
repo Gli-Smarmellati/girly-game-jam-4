@@ -36,7 +36,7 @@ namespace Runtime.UI.Pages
             m_RetryButton.OnClicked += OnRetry;
             m_MenuButton.OnClicked += OnBackToMenu;
 
-            GameManager.OnGameLost += OnGameLost;
+            GameManager.OnGameEnd += OnGameLost;
 
             gameObject.SetActive(false);
         }

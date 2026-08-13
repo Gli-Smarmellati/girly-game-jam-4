@@ -1,3 +1,4 @@
+using CombatSystem.Runtime.Melee;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -19,7 +20,7 @@ namespace Runtime
         [Header("Weapon")]
         [SerializeField] private Transform leftHandPoint;
         [SerializeField] private Transform leftHandTarget;
-        [SerializeField] private bool hasWeapon = true;
+        [SerializeField] private ParryBox2D parryBox;
 
         [Header("Aim")]
         [SerializeField] private float armAimSmoothing = 20f;
@@ -35,6 +36,8 @@ namespace Runtime
         [SerializeField] private float leftArmAngleOffset;
         [SerializeField] private float headAngleOffset;
 
+        public event System.Action<bool> OnAttackStateChanged;
+
         private Camera _camera;
 
         private Vector2 _aimPosition;
@@ -45,6 +48,7 @@ namespace Runtime
         private bool _aimActive = true;
         private bool _facingRight = true;
         private bool _wasGrounded = true;
+        private bool _wasAttacking;
 
         private static readonly int Speed =
             Animator.StringToHash("Speed");
@@ -67,6 +71,11 @@ namespace Runtime
         private static readonly int SwordSwing =
             Animator.StringToHash("SwordSwing");
 
+        private static readonly int AttackHash =
+            Animator.StringToHash("AttackHash");
+
+        private static readonly int WeaponIndex
+            = Animator.StringToHash("Weapon");
 
         private void Awake()
         {
@@ -74,6 +83,8 @@ namespace Runtime
 
             _lastMousePosition =
                 Mouse.current.position.ReadValue();
+
+            SetWeaponIndex(0);
         }
 
 
@@ -82,18 +93,19 @@ namespace Runtime
             UpdateMouse();
             UpdateAimPosition();
 
+            RefreshAttackState();
+
             animator.SetBool(
                 ArmsRelaxed,
-                !_aimActive || !hasWeapon
+                !_aimActive || !HasWeapon()
             );
         }
-
 
         private void LateUpdate()
         {
             UpdateFacing();
 
-            if (_aimActive && hasWeapon)
+            if (_aimActive && HasWeapon())
             {
                 AimRightArm();
                 AimLeftHandToTarget();
@@ -168,30 +180,53 @@ namespace Runtime
             _wasGrounded = grounded;
         }
 
+        public bool HasWeapon() => animator.GetInteger(WeaponIndex) > 0;
 
-        public void SetHasWeapon(bool value)
+        public void SetWeaponIndex(int weaponIndex)
         {
-            hasWeapon = value;
+            animator.SetInteger(WeaponIndex, weaponIndex);
+            parryBox.gameObject.SetActive(weaponIndex == 3);
         }
 
-
-        public void PlaySwordSwing()
+        public bool IsAttacking()
         {
+            var stateInfo = animator.GetCurrentAnimatorStateInfo(0);
+            if (stateInfo.tagHash == AttackHash)
+                return true;
+
+            var transInfo = animator.GetAnimatorTransitionInfo(0);
+            return transInfo.userNameHash == AttackHash;
+        }
+
+        public void Attack()
+        {
+            if (IsAttacking())
+                return;
+
             animator.SetTrigger(SwordSwing);
         }
 
+        private void RefreshAttackState()
+        {
+            var isAttacking = IsAttacking();
+            if (isAttacking == _wasAttacking)
+                return;
+
+            OnAttackStateChanged?.Invoke(isAttacking);
+            _wasAttacking = isAttacking;
+        }
 
         private void UpdateMouse()
         {
             Vector2 mousePosition =
                 Mouse.current.position.ReadValue();
 
-            if (
-                Vector2.Distance(
-                    mousePosition,
-                    _lastMousePosition
-                ) > mouseMovementThreshold
-            )
+            var mouseDelta = Vector2.Distance(
+                mousePosition,
+                _lastMousePosition
+            );
+
+            if (mouseDelta > mouseMovementThreshold)
             {
                 _mouseIdleTimer = 0f;
                 _aimActive = true;
@@ -200,7 +235,7 @@ namespace Runtime
             {
                 _mouseIdleTimer += Time.deltaTime;
 
-                if (_mouseIdleTimer >= mouseIdleTime)
+                if (mouseIdleTime > 0 && _mouseIdleTimer >= mouseIdleTime)
                 {
                     _aimActive = false;
                 }

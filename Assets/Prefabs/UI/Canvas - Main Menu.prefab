@@ -40,7 +40,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: -64}
-  m_SizeDelta: {x: 800, y: 376.03998}
+  m_SizeDelta: {x: 800, y: 0}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &8887703841841928506
 MonoBehaviour:
@@ -207,9 +207,9 @@ MonoBehaviour:
   m_SettingsPage: {fileID: 2251352607965028285}
   m_CreditsPage: {fileID: 7611412991124039233}
   m_GamePlayScene:
-    d_sceneAsset: {fileID: 102900000, guid: cc8afe06acc374b4f9ea73af5723d17e, type: 3}
-    m_scenePath: Assets/Scenes/02 Gameplay.unity
-    m_sceneName: 02 Gameplay
+    d_sceneAsset: {fileID: 102900000, guid: ceca4b3faf42e704b9700f29e66e6ac9, type: 3}
+    m_scenePath: Assets/Scenes/05 Cutscene - Intro.unity
+    m_sceneName: 05 Cutscene - Intro
 --- !u!1001 &726182270439368117
 PrefabInstance:
   m_ObjectHideFlags: 0

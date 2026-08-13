@@ -10,7 +10,7 @@ namespace Runtime.AI.StateMachines {
         #region Private Variables
         private AnimatorEventDispatcher _dispatcher;
 
-        private Transform _targetCached;
+        private ITarget _targetCached;
 
         private static readonly int AnimState_Attack = Animator.StringToHash("Attack");
         #endregion
@@ -25,8 +25,8 @@ namespace Runtime.AI.StateMachines {
 
         protected override void OnEnable()
         {
-            _targetCached = Context.Target;
-            if (!_targetCached)
+            _targetCached = Context.GetTarget();
+            if (!_targetCached.IsValid())
             {
                 Debug.LogWarning("[SSM] 'Turret Shoot State' failed to start\nTarget was null\n", Executor);
                 Escape();
@@ -35,7 +35,7 @@ namespace Runtime.AI.StateMachines {
 
             Context.ShowGhost(true);
 
-            var dir = _targetCached.position - transform.position;
+            var dir = _targetCached!.Position - Context.GetPivot();
             dir.Normalize();
 
             var sprite = Context.Sprite;
@@ -49,11 +49,11 @@ namespace Runtime.AI.StateMachines {
 
         protected override void OnUpdate()
         {
-            Context.ShowGhost(_targetCached);
-            if (!_targetCached)
+            Context.ShowGhost(_targetCached.IsValid());
+            if (!_targetCached.IsValid())
                 return;
 
-            var dir = _targetCached.position - transform.position;
+            var dir = _targetCached.Position - Context.GetPivot();
             dir.Normalize();
 
             var sprite = Context.Sprite;

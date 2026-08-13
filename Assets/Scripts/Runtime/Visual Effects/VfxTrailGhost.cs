@@ -16,6 +16,7 @@ namespace Runtime.VisualEffects
 
         [Header("Settings")]
         [SerializeField, DesignTimeField] private int m_MaxParticles = 3;
+        [SerializeField] private bool m_StartOnAwake;
         #endregion
 
         #region Private Variables
@@ -31,7 +32,11 @@ namespace Runtime.VisualEffects
         private void Awake()
         {
             CreatePool();
-            Stop();
+
+            if (m_StartOnAwake)
+                Play();
+            else
+                Stop();
         }
 
         private void Update()

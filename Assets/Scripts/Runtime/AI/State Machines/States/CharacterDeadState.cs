@@ -40,6 +40,7 @@ namespace Runtime.AI.StateMachines {
                     break;
                 case RigidbodyAction.EnableGravity:
                     body.gravityScale = m_GravityScale;
+                    body.bodyType = RigidbodyType2D.Dynamic;
                     anim.Play(AnimState_Fall);
                     break;
                 default:
