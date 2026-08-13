@@ -382,18 +382,14 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7329791107982440703, guid: ac0eef853e1476245bb976c2ee9ee759, type: 3}
-      propertyPath: m_InitialState
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7329791107982440703, guid: ac0eef853e1476245bb976c2ee9ee759, type: 3}
-      propertyPath: m_DirectorUpdateMode
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7329791107982440703, guid: ac0eef853e1476245bb976c2ee9ee759, type: 3}
-      propertyPath: m_SceneBindings.Array.data[5].value
+      propertyPath: m_SceneBindings.Array.data[4].value
       value: 
       objectReference: {fileID: 1040480565}
     - target: {fileID: 7601055862903030186, guid: ac0eef853e1476245bb976c2ee9ee759, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7867234799215364242, guid: ac0eef853e1476245bb976c2ee9ee759, type: 3}
       propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
@@ -408,6 +404,30 @@ PrefabInstance:
     - target: {fileID: 8590551132041989811, guid: ac0eef853e1476245bb976c2ee9ee759, type: 3}
       propertyPath: m_Name
       value: '@ Cutscene 01 - Incipit'
+      objectReference: {fileID: 0}
+    - target: {fileID: 8837114728383992645, guid: ac0eef853e1476245bb976c2ee9ee759, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8837114728383992645, guid: ac0eef853e1476245bb976c2ee9ee759, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8837114728383992645, guid: ac0eef853e1476245bb976c2ee9ee759, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8837114728383992645, guid: ac0eef853e1476245bb976c2ee9ee759, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8837114728383992645, guid: ac0eef853e1476245bb976c2ee9ee759, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8837114728383992645, guid: ac0eef853e1476245bb976c2ee9ee759, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8961650721437224240, guid: ac0eef853e1476245bb976c2ee9ee759, type: 3}
       propertyPath: m_LocalPosition.x

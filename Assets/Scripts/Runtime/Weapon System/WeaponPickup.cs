@@ -28,6 +28,8 @@ namespace Runtime.Props
 
         #region Private Variables
         private Rigidbody2D _body;
+
+        private static readonly int AnimProp_Highlight = Animator.StringToHash("Highlight");
         #endregion
 
         #region Properties
@@ -35,8 +37,6 @@ namespace Runtime.Props
 
         #region Behaviour Callbacks
         private void Awake() => _body = GetComponent<Rigidbody2D>();
-
-        private void OnEnable() => m_WeaponAnimatedIcon.runtimeAnimatorController = m_WeaponData.GetIcon();
 
         private void OnDisable() => OnVanish?.Invoke(this);
         #endregion
@@ -56,9 +56,17 @@ namespace Runtime.Props
             gameObject.SetActive(false);
         }
 
-        public void Focus() => m_InteractionIndicator.SetActive(true);
+        public void Focus()
+        {
+            m_InteractionIndicator.SetActive(true);
+            m_WeaponAnimatedIcon.SetBool(AnimProp_Highlight, true);
+        }
 
-        public void Unfocus() => m_InteractionIndicator.SetActive(false);
+        public void Unfocus()
+        {
+            m_InteractionIndicator.SetActive(false);
+            m_WeaponAnimatedIcon.SetBool(AnimProp_Highlight, false);
+        }
         #endregion
 
         #region Public Methods
