@@ -726,7 +726,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0fa3c5673ab8458c9a9e180b659c3a35, type: 3}
   m_Name: 
   m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Ranged.Shooter2D
-  m_defaultProjectilePrefab: {fileID: 4101888762301705936, guid: c5a15b1549fe9e144b37e73d527fd1c0, type: 3}
+  m_defaultProjectilePrefab: {fileID: -4583138162278109496, guid: c5a15b1549fe9e144b37e73d527fd1c0, type: 3}
   <SpawnPoint>k__BackingField: {fileID: 198721567162116136}
   m_shootForce: 12
 --- !u!114 &6462871950161284743

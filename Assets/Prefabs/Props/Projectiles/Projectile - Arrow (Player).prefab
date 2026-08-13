@@ -80,8 +80,34 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 4103258357634116054, guid: 663012fc1ab08194cad2a3e900b60125, type: 3}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 6338388778528101602, guid: f148f3b029a41394b873bde8566ec5b4, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3627384892199878066, guid: f148f3b029a41394b873bde8566ec5b4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -4583138162278109496}
   m_SourcePrefab: {fileID: 100100000, guid: f148f3b029a41394b873bde8566ec5b4, type: 3}
+--- !u!1 &6723208268357076864 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3627384892199878066, guid: f148f3b029a41394b873bde8566ec5b4, type: 3}
+  m_PrefabInstance: {fileID: 8005901622055385650}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &-4583138162278109496
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6723208268357076864}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac27f7e83cab3d942bed23745fe76ac2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Props.PlayerProjectile
+  <DamageType>k__BackingField: {fileID: 11400000, guid: 7afc38d5d0d4f0a49bb6445ce14f8f28, type: 2}
+  <Damage>k__BackingField: 2
+  m_canBeParried: 1
+  m_destroyOnContact: 1
+  m_lifetime: 2

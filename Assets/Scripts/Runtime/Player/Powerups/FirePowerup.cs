@@ -46,14 +46,18 @@ namespace Runtime.Player.Powerups
         }
         #endregion
 
-        #region Event Methods
-        private void OnDidHit(Health targetHealth, AttackData2DSO attackData)
+        #region Public Methods
+        public void ApplyBonus(Health targetHealth)
         {
             if (!targetHealth.IsAlive())
                 return;
 
             targetHealth.Damage(m_DamageType, m_BonusDamage);
         }
+        #endregion
+
+        #region Event Methods
+        private void OnDidHit(Health targetHealth, AttackData2DSO attackData) => ApplyBonus(targetHealth);
         #endregion
     }
 }
