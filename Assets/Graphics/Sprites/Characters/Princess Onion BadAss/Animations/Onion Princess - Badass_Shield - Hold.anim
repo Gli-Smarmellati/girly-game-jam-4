@@ -71,7 +71,7 @@ AnimationClip:
   - serializedVersion: 2
     curve:
     - time: 0
-      value: {fileID: 4404850959105713018, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
+      value: {fileID: 4309019796604285726, guid: fad1afc901089d84e8ae07ab92f08d99, type: 3}
     attribute: m_Sprite
     path: RightArmPivot/RightArm/Weapon
     classID: 212
@@ -132,7 +132,7 @@ AnimationClip:
     pptrCurveMapping:
     - {fileID: 5362104334059148090, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
     - {fileID: 5362104334059148090, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
-    - {fileID: 4404850959105713018, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
+    - {fileID: 4309019796604285726, guid: fad1afc901089d84e8ae07ab92f08d99, type: 3}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}

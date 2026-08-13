@@ -8,6 +8,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1614357479453240835, guid: dcf4ebbb95045e144b3557921015c8c7, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 22100000, guid: 16dc2b260aa7a7d49a3a62b8423f0851, type: 2}
     - target: {fileID: 5289051139849563613, guid: dcf4ebbb95045e144b3557921015c8c7, type: 3}
       propertyPath: m_WeaponData
       value: 
@@ -16,6 +20,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Weapon Pickup - Shield
       objectReference: {fileID: 0}
+    - target: {fileID: 6848144312934651265, guid: dcf4ebbb95045e144b3557921015c8c7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8444799216081770900, guid: dcf4ebbb95045e144b3557921015c8c7, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -624147770457013024, guid: 494c6bacabd0180458ebc162d8757a2d, type: 3}
     - target: {fileID: 8496618421188021842, guid: dcf4ebbb95045e144b3557921015c8c7, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

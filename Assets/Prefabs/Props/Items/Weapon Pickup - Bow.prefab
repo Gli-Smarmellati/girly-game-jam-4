@@ -20,6 +20,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Weapon Pickup - Bow
       objectReference: {fileID: 0}
+    - target: {fileID: 6848144312934651265, guid: dcf4ebbb95045e144b3557921015c8c7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8444799216081770900, guid: dcf4ebbb95045e144b3557921015c8c7, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -7134304296918239324, guid: 8fa4db389878be348bf7a20d8ce8e204, type: 3}
     - target: {fileID: 8496618421188021842, guid: dcf4ebbb95045e144b3557921015c8c7, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
