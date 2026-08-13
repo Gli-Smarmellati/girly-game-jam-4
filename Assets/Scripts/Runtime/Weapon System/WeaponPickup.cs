@@ -1,7 +1,7 @@
-using System;
 using FMODUnity;
 using Runtime.Core;
 using Runtime.Player;
+using Runtime.Utility;
 using UnityEngine;
 
 namespace Runtime.Props
@@ -9,7 +9,7 @@ namespace Runtime.Props
     using PlayerInt = IInteractWithContext<PlayerContext>;
 
     [AddComponentMenu("Props/Weapon Pickup")]
-    public class WeaponPickup : MonoBehaviour, PlayerInt
+    public class WeaponPickup : MonoBehaviour, PlayerInt, IDrop
     {
         #region Public Variables
         [Header("References")]
@@ -23,7 +23,7 @@ namespace Runtime.Props
         [SerializeField] private EventReference m_PickupEvent;
         [SerializeField] private EventReference m_DropEvent;
 
-        public event Action<PlayerInt> OnVanish;
+        public event System.Action<PlayerInt> OnVanish;
         #endregion
 
         #region Private Variables
@@ -79,8 +79,11 @@ namespace Runtime.Props
             if (!m_DropEvent.IsNull)
                 RuntimeManager.PlayOneShot(m_DropEvent, transform.position);
 
-            if (_body)
-                _body.AddForce(Vector2.up * 2f, ForceMode2D.Impulse);
+            if (!_body)
+                return;
+
+            var dir = Quaternion.Euler(0, 0, Random.value * 35f) * Vector3.up;
+            _body.AddForce(dir * 2f, ForceMode2D.Impulse);
         }
         #endregion
 

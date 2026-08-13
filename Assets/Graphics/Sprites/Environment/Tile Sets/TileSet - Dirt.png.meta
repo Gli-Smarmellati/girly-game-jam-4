@@ -81,7 +81,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -1033,6 +1033,50 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: TileSet - Dirt_-1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49156e229b344f94190b7baec433f69f
+      internalID: -1597843420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TileSet - Dirt_-1_Bot
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebf1988e3e93e144093ca116711c36d6
+      internalID: 641509834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -1047,6 +1091,8 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
+      TileSet - Dirt_-1: 1980972903
+      TileSet - Dirt_-1_Bot: 641509834
       TileSet - Dirt_0: 4798936893810639140
       TileSet - Dirt_0A: -1583427136
       TileSet - Dirt_0_Bot: 1220884381
@@ -1067,7 +1113,6 @@ TextureImporter:
       TileSet - Dirt_6_Bot: 1108763164
       TileSet - Dirt_7: 2014129546
       TileSet - Dirt_7_Bot: 2053612113
-      TileSet - Dirt_8: 1980972903
       TileSet - Dirt_Blend_Mid: 30951325
       TileSet - Dirt_Corner_L: 358271371
       TileSet - Dirt_Footer_L: 2000119038

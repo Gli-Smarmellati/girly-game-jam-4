@@ -16,6 +16,9 @@ namespace Runtime.Props
         [SerializeField] private Animator m_Animator;
         [SerializeField] private Light2D m_Light;
 
+        [Header("Settings")]
+        [SerializeField] private bool m_StartLit = true;
+
         public UnityEvent onLit;
         #endregion
 
@@ -30,10 +33,32 @@ namespace Runtime.Props
         private void Awake()
         {
             _health = GetComponent<Health>();
+            _rangedHitReceiver = GetComponent<RangedHitReceiver>();
+
+            m_Animator.SetBool(AnimProp_IsLit, m_StartLit);
+            m_Light.enabled = m_StartLit;
+
+            if (m_StartLit)
+            {
+                CleanUp();
+                return;
+            }
+
             _health.OnResurrect += OnResurrect;
         }
 
         private void OnDestroy() => _health.OnResurrect -= OnResurrect;
+        #endregion
+
+        #region Private Methods
+        private void CleanUp()
+        {
+            Destroy(_rangedHitReceiver);
+            Destroy(_health);
+            if (TryGetComponent(out Collider2D col))
+                Destroy(col);
+            Destroy(this);
+        }
         #endregion
 
         #region Event Methods
@@ -42,7 +67,7 @@ namespace Runtime.Props
             m_Animator.SetBool(AnimProp_IsLit, true);
             m_Light.enabled = true;
             onLit?.Invoke();
-            Destroy(this);
+            CleanUp();
         }
         #endregion
     }
