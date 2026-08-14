@@ -5,7 +5,7 @@ using UnityEngine;
 namespace Runtime.Player.Powerups
 {
     [AddComponentMenu("Player/Powerups/Fire (Powerup)")]
-    public class FirePowerup : PowerupBase
+    public class FirePowerup : PowerupBase, IProjectileHitModifier
     {
         #region Public Variables
         [Header("References")]
@@ -58,6 +58,11 @@ namespace Runtime.Player.Powerups
 
         #region Event Methods
         private void OnDidHit(Health targetHealth, AttackData2DSO attackData) => ApplyBonus(targetHealth);
+
+        public void OnProjectileHit(Health targetHealth)
+        {
+            ApplyBonus(targetHealth);
+        }
         #endregion
     }
 }

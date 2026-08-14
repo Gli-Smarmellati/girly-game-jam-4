@@ -3,71 +3,66 @@ using CombatSystem.Runtime.Ranged;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.Rendering.Universal;
+using Runtime.Environment.Torch;
+using Runtime.VisualEffects;
 
 namespace Runtime.Props
 {
     [AddComponentMenu("Props/Torch")]
     [RequireComponent(typeof(Health))]
-    [RequireComponent(typeof(RangedHitReceiver))]
     public class Torch : MonoBehaviour
     {
         #region Public Variables
-        [Header("References")]
-        [SerializeField] private Animator m_Animator;
-        [SerializeField] private Light2D m_Light;
-
-        [Header("Settings")]
-        [SerializeField] private bool m_StartLit = true;
-
-        public UnityEvent onLit;
         #endregion
 
         #region Private Variables
         private Health _health;
-        private RangedHitReceiver _rangedHitReceiver;
-
-        private static readonly int AnimProp_IsLit = Animator.StringToHash("Is Lit");
+        private TorchContext _context;
         #endregion
 
         #region Behaviour Callbacks
-        private void Awake()
+        private void Start()
         {
             _health = GetComponent<Health>();
-            _rangedHitReceiver = GetComponent<RangedHitReceiver>();
+            _context = GetComponent<TorchContext>();
 
-            m_Animator.SetBool(AnimProp_IsLit, m_StartLit);
-            m_Light.enabled = m_StartLit;
-
-            if (m_StartLit)
+            TorchVisualController visual = GetComponentInChildren<TorchVisualController>();
+            if (visual != null && visual.IsStartLit)
             {
-                CleanUp();
+                CleanUp(); 
                 return;
             }
-
-            _health.OnResurrect += OnResurrect;
+            _health.OnHealthChanged += OnHealthChanged;
         }
 
-        private void OnDestroy() => _health.OnResurrect -= OnResurrect;
+        private void OnDestroy()
+        {
+            if (_health != null)
+                _health.OnHealthChanged -= OnHealthChanged;
+        }
         #endregion
 
         #region Private Methods
+        private void LightUp()
+        {
+            _context?.TriggerTorchLighten();
+            CleanUp();
+        }
+
         private void CleanUp()
         {
             Destroy(this);
-            Destroy(_rangedHitReceiver);
             Destroy(_health);
-            if (TryGetComponent(out Collider2D col))
-                Destroy(col);
+            if (TryGetComponent(out Collider2D col)) Destroy(col);
         }
         #endregion
 
         #region Event Methods
-        private void OnResurrect(Health sender)
+        private void OnHealthChanged(Health sender, Health.ChangeType changeType, float ratio)
         {
-            m_Animator.SetBool(AnimProp_IsLit, true);
-            m_Light.enabled = true;
-            onLit?.Invoke();
-            CleanUp();
+            if (changeType != Health.ChangeType.Damage) return;
+
+            LightUp();
         }
         #endregion
     }
