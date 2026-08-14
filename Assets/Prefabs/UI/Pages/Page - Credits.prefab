@@ -956,8 +956,8 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 4344933936345187833}
   m_HandleRect: {fileID: 709769955417783125}
   m_Direction: 2
-  m_Value: 1
-  m_Size: 0.4125696
+  m_Value: 0.9809104
+  m_Size: 0.4031686
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -1699,7 +1699,9 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4170868461741006070, guid: 54fd0e03cb4c8124cb5194d8e626f730, type: 3}
       propertyPath: m_text
-      value: Skybox
+      value: 'Skybox
+
+        Font'
       objectReference: {fileID: 0}
     - target: {fileID: 4170868461741006070, guid: 54fd0e03cb4c8124cb5194d8e626f730, type: 3}
       propertyPath: m_sharedMaterial
@@ -1739,7 +1741,9 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8709635995153683329, guid: 54fd0e03cb4c8124cb5194d8e626f730, type: 3}
       propertyPath: m_text
-      value: Craftpix
+      value: 'Craftpix
+
+        Heaven Castro'
       objectReference: {fileID: 0}
     - target: {fileID: 8709635995153683329, guid: 54fd0e03cb4c8124cb5194d8e626f730, type: 3}
       propertyPath: m_sharedMaterial
