@@ -1,4 +1,5 @@
 using CombatSystem.Runtime.Core;
+using Components;
 using UnityEngine;
 
 namespace Runtime.Player.Powerups
@@ -13,6 +14,14 @@ namespace Runtime.Player.Powerups
 
         [Header("Settings")]
         [SerializeField] private bool m_LoseOnDamage = true;
+
+        [Space]
+        [SerializeField] private bool m_LoseOnDuration = false;
+        [SerializeField, Min(0.1f)] private float m_Duration = 10f;
+        #endregion
+
+        #region Private Variables
+        private float[] _remaining;
         #endregion
 
         #region Behaviour Callbacks
@@ -24,7 +33,11 @@ namespace Runtime.Player.Powerups
             m_Powerups = GetComponentsInChildren<PowerupBase>(true);
         }
 
-        private void Awake() => Clear();
+        private void Awake()
+        {
+            _remaining = new float[m_Powerups.Length];
+            Clear();
+        }
 
         private void OnEnable()
         {
@@ -39,17 +52,35 @@ namespace Runtime.Player.Powerups
             if (m_Health)
                 m_Health.OnHealthChanged -= OnHealthChanged;
         }
+
+        private void Update()
+        {
+            if (!m_LoseOnDuration)
+                return;
+
+            for (var i = 0; i < m_Powerups.Length; i++)
+            {
+                if (!m_Powerups[i].gameObject.activeSelf)
+                    continue;
+
+                _remaining[i] -= Time.deltaTime;
+
+                if (_remaining[i] <= 0f)
+                    m_Powerups[i].gameObject.SetActive(false);
+            }
+        }
         #endregion
 
         #region Public Methods
         public void Apply(PowerupType type)
         {
-            foreach (PowerupBase powerup in m_Powerups)
+            for (var i = 0; i < m_Powerups.Length; i++)
             {
-                if (powerup.Type != type)
+                if (m_Powerups[i].Type != type)
                     continue;
 
-                powerup.gameObject.SetActive(true);
+                _remaining[i] = m_Duration;
+                m_Powerups[i].gameObject.SetActive(true);
                 return;
             }
 

@@ -676,6 +676,8 @@ MonoBehaviour:
   - {fileID: 496508238612274478}
   - {fileID: 1958866176462279174}
   m_LoseOnDamage: 1
+  m_LoseOnDuration: 0
+  m_Duration: 10
 --- !u!114 &1168708142057176501
 MonoBehaviour:
   m_ObjectHideFlags: 0
