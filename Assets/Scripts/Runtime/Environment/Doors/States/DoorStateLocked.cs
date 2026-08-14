@@ -5,6 +5,8 @@ namespace Runtime.Environment
 {
     public class DoorStateLocked : IDoorState
     {
+        public bool CanInteract => false;
+
         public void EnterState(DoorContext doorContext)
         {
             Debug.Log("State: Door Blocked");

@@ -5,6 +5,7 @@ namespace Runtime.Environment
     public interface IDoorState
     {
         #region Properties
+        public bool CanInteract { get; }
         #endregion
 
         #region Public Methods

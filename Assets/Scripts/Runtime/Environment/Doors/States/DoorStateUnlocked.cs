@@ -5,6 +5,8 @@ namespace Runtime.Environment
 {
     public class DoorStateUnlocked : IDoorState
     {
+        public bool CanInteract => true;
+
         public void EnterState(DoorContext doorContext)
         {
             Debug.Log("State: Door Unlocked");
@@ -12,6 +14,7 @@ namespace Runtime.Environment
             doorContext.spriteRenderer.sprite = doorContext.unlockedSprite;
             doorContext.TriggerDoorUnlocked();
             doorContext.OnDoorStateChange?.Invoke(true);
+            doorContext.Focus();
         }
 
         public void Interact(DoorContext doorContext, PlayerContext player) => doorContext.TransitionToState(doorContext.OpenedState);
