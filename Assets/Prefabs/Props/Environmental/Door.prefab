@@ -121,7 +121,7 @@ Transform:
   m_GameObject: {fileID: 5545337687976960197}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 4, y: 2, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -153,6 +153,9 @@ MonoBehaviour:
   lockedSprite: {fileID: -2364998538108853322, guid: 1e11ba512ab9fe641a0c6b4b0dce3d64, type: 3}
   unlockedSprite: {fileID: -677426880, guid: 1e11ba512ab9fe641a0c6b4b0dce3d64, type: 3}
   openSprite: {fileID: 1410538634, guid: 1e11ba512ab9fe641a0c6b4b0dce3d64, type: 3}
+  OnDoorStateChange:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &1113558089635787259
 MonoBehaviour:
   m_ObjectHideFlags: 0

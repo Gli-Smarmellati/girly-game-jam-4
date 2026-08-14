@@ -26,7 +26,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4672303606665102696, guid: 56e0a4394e2a55f46af816b3a815c9d3, type: 3}
       propertyPath: m_Name
-      value: Ladder - Side Variant
+      value: Ladder - Side - A
       objectReference: {fileID: 0}
     - target: {fileID: 5537416540209508471, guid: 56e0a4394e2a55f46af816b3a815c9d3, type: 3}
       propertyPath: m_Size.x
@@ -51,34 +51,6 @@ PrefabInstance:
     - target: {fileID: 7360087366756340094, guid: 56e0a4394e2a55f46af816b3a815c9d3, type: 3}
       propertyPath: m_LocalPosition.y
       value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 8865200818583673599, guid: 56e0a4394e2a55f46af816b3a815c9d3, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -11.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 8865200818583673599, guid: 56e0a4394e2a55f46af816b3a815c9d3, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 2.4
-      objectReference: {fileID: 0}
-    - target: {fileID: 8865200818583673599, guid: 56e0a4394e2a55f46af816b3a815c9d3, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8865200818583673599, guid: 56e0a4394e2a55f46af816b3a815c9d3, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8865200818583673599, guid: 56e0a4394e2a55f46af816b3a815c9d3, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8865200818583673599, guid: 56e0a4394e2a55f46af816b3a815c9d3, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8865200818583673599, guid: 56e0a4394e2a55f46af816b3a815c9d3, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 8865200818583673599, guid: 56e0a4394e2a55f46af816b3a815c9d3, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
