@@ -43,20 +43,20 @@ MonoBehaviour:
     - rid: 8622305627195834467
       type: {class: TutorialInfoSO/TutorialMixedElement, ns: Runtime.UI, asm: Assembly-CSharp}
       data:
-        <Image>k__BackingField: {fileID: 7331426293681184932, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
+        <Image>k__BackingField: {fileID: -6812220349866435450, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
         <Text>k__BackingField: The <color=#ff7fac>Sword</color> lets you deal <color=#ff7fac>high
           damage</color> but only from up close.\nUse it with <sprite name="UI_Key_Mouse0">.
     - rid: 8622305627195834468
       type: {class: TutorialInfoSO/TutorialMixedElement, ns: Runtime.UI, asm: Assembly-CSharp}
       data:
-        <Image>k__BackingField: {fileID: 1384947666149542408, guid: 7b94a7d24b7bf3943809e51ff5ce7b3b, type: 3}
+        <Image>k__BackingField: {fileID: 3777805254250402728, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
         <Text>k__BackingField: The <color=#ff7fac>Bow</color> lets you attack enemies
           without needing to get close.\nAim with the cursor and shoot with <sprite
           name="UI_Key_Mouse0">.
     - rid: 8622305627195834469
       type: {class: TutorialInfoSO/TutorialMixedElement, ns: Runtime.UI, asm: Assembly-CSharp}
       data:
-        <Image>k__BackingField: {fileID: 1058528026, guid: 691e5bd68c932684a9081eb945c3c0a1, type: 3}
+        <Image>k__BackingField: {fileID: 4309019796604285726, guid: fad1afc901089d84e8ae07ab92f08d99, type: 3}
         <Text>k__BackingField: The <color=#ff7fac>Shield</color> allows you to parry
           enemy attacks, it's perfect when you feel overwhelmed.\nsimply aim with
           the cursor in the direction of the incoming attack.
