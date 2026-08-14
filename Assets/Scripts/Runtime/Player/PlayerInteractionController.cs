@@ -47,10 +47,7 @@ namespace Runtime.Player
             m_PlayerContext.PlayerAnimation.OnAttackStateChanged += OnAttacking;
         }
 
-        private void OnEnable()
-        {
-            _interactAction.Enable();
-        }
+        private void OnEnable() => _interactAction.Enable();
 
         private void OnTriggerEnter2D(Collider2D other)
         {
@@ -79,9 +76,12 @@ namespace Runtime.Player
                 RefreshInteractableListFocus();
         }
 
-        private void OnDisable()
+        private void OnDisable() => _interactAction.Disable();
+
+        private void OnDestroy()
         {
-            _interactAction.Disable();
+            _interactAction.performed -= OnInteract;
+            _interactAction.canceled -= OnInteract;
         }
         #endregion
 

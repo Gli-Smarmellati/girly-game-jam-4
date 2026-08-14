@@ -21,6 +21,10 @@ namespace Runtime.Utility
         public event Action<PlayerInt> OnVanish;
         #endregion
 
+        #region Behaviour Callbacks
+        private void OnDisable() => OnVanish?.Invoke(this);
+        #endregion
+
         #region Overrides
         public void Interact(PlayerContext context) => GameManager.Singleton.RequestTutorial(m_Tutorial);
 

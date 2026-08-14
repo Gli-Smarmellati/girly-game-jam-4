@@ -74,6 +74,7 @@ namespace Runtime.Core
 
         protected override void OnBeforeDestroy()
         {
+            _pauseAction.performed -= OnPauseInput;
             _pauseAction.Disable();
         }
         #endregion

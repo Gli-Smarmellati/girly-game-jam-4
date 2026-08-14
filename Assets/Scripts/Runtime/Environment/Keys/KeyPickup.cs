@@ -15,6 +15,7 @@ namespace Runtime.Environment
         #region Public Variables
         [Header("References")]
         [SerializeField] private GameObject m_Highlight;
+        [SerializeField] private Animator m_WeaponAnimatedIcon;
 
         [Header("Settings")]
         [SerializeField] private bool m_ManualPickUp = true;
@@ -28,6 +29,8 @@ namespace Runtime.Environment
 
         #region Private Variables
         private Rigidbody2D _body;
+
+        private static readonly int AnimProp_Highlight = Animator.StringToHash("Highlight");
         #endregion
 
         #region Behaviour Callbacks
@@ -35,6 +38,8 @@ namespace Runtime.Environment
         {
             var col = GetComponent<CircleCollider2D>();
             col.isTrigger = true;
+
+            m_WeaponAnimatedIcon ??= GetComponentInChildren<Animator>();
         }
 
         private void Awake()
@@ -70,9 +75,17 @@ namespace Runtime.Environment
             ValidateAndPickupKey(context);
         }
 
-        public void Focus() => m_Highlight?.SetActive(true);
+        public void Focus()
+        {
+            m_Highlight?.SetActive(true);
+            m_WeaponAnimatedIcon.SetBool(AnimProp_Highlight, true);
+        }
 
-        public void Unfocus() => m_Highlight?.SetActive(false);
+        public void Unfocus()
+        {
+            m_Highlight?.SetActive(false);
+            m_WeaponAnimatedIcon.SetBool(AnimProp_Highlight, false);
+        }
         #endregion
 
         #region Public Methods

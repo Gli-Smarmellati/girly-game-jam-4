@@ -306,7 +306,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4b94ff2a7066481eb72dd099cde6ac63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.Utility.AnimationTime
-  m_LoopTime: 1
+  m_LoopTime: 0.9166667
 --- !u!1 &9053468985052304778
 GameObject:
   m_ObjectHideFlags: 0

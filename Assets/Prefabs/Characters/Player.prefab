@@ -2063,10 +2063,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineConfiner2D
   BoundingShape2D: {fileID: 0}
-  Damping: 0.5
-  SlowingDistance: 5
+  Damping: 1
+  SlowingDistance: 0
   OversizeWindow:
-    Enabled: 1
+    Enabled: 0
     MaxWindowSize: 6
     Padding: 0
   m_LegacyMaxWindowSize: -2

@@ -35,10 +35,9 @@ namespace Runtime.Props
         private static readonly int AnimProp_Highlight = Animator.StringToHash("Highlight");
         #endregion
 
-        #region Properties
-        #endregion
-
         #region Behaviour Callbacks
+        private void OnValidate() => m_WeaponAnimatedIcon ??= GetComponentInChildren<Animator>();
+
         private void Awake() => _body = GetComponent<Rigidbody2D>();
 
         private void OnDisable() => OnVanish?.Invoke(this);
@@ -89,12 +88,6 @@ namespace Runtime.Props
             var dir = Quaternion.Euler(0, 0, Random.value * 35f) * Vector3.up;
             _body.AddForce(dir * 2f, ForceMode2D.Impulse);
         }
-        #endregion
-
-        #region Private Methods
-        #endregion
-
-        #region Event Methods
         #endregion
     }
 }

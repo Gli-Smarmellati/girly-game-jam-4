@@ -145,6 +145,17 @@ namespace Runtime.Player
             _jumpAction.Disable();
             _dropAction.Disable();
         }
+
+        private void OnDestroy()
+        {
+            _moveAction.performed -= OnMove;
+            _moveAction.canceled -= OnMove;
+
+            _jumpAction.performed -= OnJump;
+            _jumpAction.canceled -= OnJumpCanceled;
+
+            _dropAction.performed -= OnDrop;
+        }
         #endregion
 
         #region Public Methods
