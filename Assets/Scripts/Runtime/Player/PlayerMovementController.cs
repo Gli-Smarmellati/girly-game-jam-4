@@ -24,13 +24,16 @@ namespace Runtime.Player
         [Space]
         [SerializeField] private float climbingSpeed = 2f;
 
+        [Space]
+        [SerializeField] private float maxSlowDownTime = 0.25f;
+
         [Header("Ground Settings")]
         [SerializeField] private float groundAngleThreshold = 45f;
         [SerializeField] private float groundCheckDistance = 0.1f;
         [SerializeField] private ContactFilter2D groundCastFilter;
         [SerializeField] private PlayerAnimation playerAnimation;
         #endregion
-        
+
         #region Private Variables
         private Vector2 _velocity;
 
@@ -52,6 +55,10 @@ namespace Runtime.Player
 
         private float _coyoteTimer;
         private float _inputTimer;
+
+        private float _slowDownTimer;
+        private float _jumpMultiplier = 1f;
+        private float _glideFallSpeed;
         #endregion
 
         #region Behaviour Callbacks
@@ -84,15 +91,22 @@ namespace Runtime.Player
         {
             _onGround = RaycastGround();
 
+            if (_slowDownTimer > 0f)
+                _slowDownTimer -= Time.fixedDeltaTime;
+
+            var weight = maxSlowDownTime > 0f ? 1f - Mathf.Clamp01(_slowDownTimer / maxSlowDownTime) : 1f;
+
             var verticalVelocity = _rb.linearVelocity.y;
             if (_onLadder && (!_jumpAction.IsPressed() || _isInput.y))
                 verticalVelocity = _isInput.y ? _velocity.y * climbingSpeed : 0f;
 
+            if (_glideFallSpeed > 0f && !_onGround && !_onLadder && verticalVelocity < 0f && _jumpAction.IsPressed())
+                verticalVelocity = Mathf.Max(verticalVelocity, -_glideFallSpeed);
+
             _rb.linearVelocity = new Vector2(
-                _velocity.x * speed,
+                Mathf.Lerp(_rb.linearVelocity.x, _velocity.x * speed, weight),
                 verticalVelocity
             );
-
 
             if (_onGround)
                 _coyoteTimer = coyoteTime;
@@ -131,6 +145,27 @@ namespace Runtime.Player
             _jumpAction.Disable();
             _dropAction.Disable();
         }
+
+        private void OnDestroy()
+        {
+            _moveAction.performed -= OnMove;
+            _moveAction.canceled -= OnMove;
+
+            _jumpAction.performed -= OnJump;
+            _jumpAction.canceled -= OnJumpCanceled;
+
+            _dropAction.performed -= OnDrop;
+        }
+        #endregion
+
+        #region Public Methods
+        public void Knockback(Vector2 velocity) => _rb.linearVelocity = velocity;
+
+        public void SlowDownInput() => _slowDownTimer = maxSlowDownTime;
+
+        public void SetJumpMultiplier(float multiplier) => _jumpMultiplier = multiplier;
+
+        public void SetGlideFallSpeed(float fallSpeed) => _glideFallSpeed = fallSpeed;
         #endregion
 
         #region Private Methods
@@ -171,7 +206,7 @@ namespace Runtime.Player
 
             _rb.linearVelocity = new Vector2(
                 _rb.linearVelocity.x,
-                jumpHeight
+                jumpHeight * _jumpMultiplier
             );
 
             _inputTimer = 0;
@@ -204,7 +239,7 @@ namespace Runtime.Player
 
         private void OnJumpCanceled(InputAction.CallbackContext context)
         {
-            if(_rb.linearVelocity.y > 0)
+            if (_rb.linearVelocity.y > 0)
                 _rb.linearVelocity = new Vector2(_rb.linearVelocity.x, _rb.linearVelocity.y * jumpCanceler);
         }
 

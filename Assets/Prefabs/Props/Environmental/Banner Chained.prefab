@@ -104,6 +104,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Banner
       objectReference: {fileID: 0}
+    - target: {fileID: 2836667493937298746, guid: e80fbc5e70d4b4b4a945c38657e1fe75, type: 3}
+      propertyPath: m_SortingOrder
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 4573571790424144827, guid: e80fbc5e70d4b4b4a945c38657e1fe75, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

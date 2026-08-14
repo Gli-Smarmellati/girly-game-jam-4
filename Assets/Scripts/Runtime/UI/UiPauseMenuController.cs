@@ -1,5 +1,5 @@
 using Runtime.Core;
-using SmartUI.Runtime.UI.Components;
+using Runtime.UI.Pages;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
@@ -10,7 +10,8 @@ namespace Runtime.UI
     {
         #region Public Variables
         [Header("References")]
-        [SerializeField] private UiPage m_PausePage;
+        [SerializeField] private UiPausePage m_PausePage;
+        [SerializeField] private UiTutorialPage m_TutorialPage;
         #endregion
 
         #region Private Variables
@@ -26,6 +27,9 @@ namespace Runtime.UI
 
             m_PausePage.Hide(false);
             m_PausePage.OnStateChanged += OnPageStateChanged;
+
+            m_TutorialPage.Hide(false);
+            m_TutorialPage.OnStateChanged += OnPageStateChanged;
         }
 
         protected override void OnDisable()
@@ -41,10 +45,15 @@ namespace Runtime.UI
         #endregion
 
         #region Event Methods
-        private void OnGameStateChanged(GameState state)
+        private void OnGameStateChanged(GameState state, TutorialInfoSO tutorial)
         {
             if (state == GameState.Paused)
                 m_PausePage.Show();
+            else if (state == GameState.Tutorial)
+            {
+                m_TutorialPage.SetInfo(tutorial);
+                m_TutorialPage.Show();
+            }
             else
                 m_PausePage.Hide();
         }

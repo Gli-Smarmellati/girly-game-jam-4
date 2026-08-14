@@ -30,15 +30,15 @@ MonoBehaviour:
       data:
         <Name>k__BackingField: Shared
         m_themeChangeFadeTime: 1
-        m_highlightFadeTime: 0.15
+        m_highlightFadeTime: 0.1
         m_highlightProgression:
           serializedVersion: 2
           m_Curve:
           - serializedVersion: 3
             time: 0
             value: 0
-            inSlope: 0
-            outSlope: 0
+            inSlope: 2
+            outSlope: 2
             tangentMode: 0
             weightedMode: 0
             inWeight: 0

@@ -1,19 +1,20 @@
-using System.Linq;
 using CombatSystem.Runtime.Core;
 using Izinspector.Runtime.Types;
 using Runtime.Environment;
 using Runtime.Player;
+using Runtime.UI;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 namespace Runtime.Core
 {
-    public delegate void GameStateChangeEventHandler(GameState state);
+    public delegate void GameStateChangeEventHandler(GameState state, TutorialInfoSO tutorial = null);
     public delegate void GameEndEventHandler(string endingReason);
 
     public enum GameState {
         Playing,
         Paused,
+        Tutorial,
         GameOver
     }
 
@@ -73,6 +74,7 @@ namespace Runtime.Core
 
         protected override void OnBeforeDestroy()
         {
+            _pauseAction.performed -= OnPauseInput;
             _pauseAction.Disable();
         }
         #endregion
@@ -97,7 +99,7 @@ namespace Runtime.Core
 
         public void ResumeGame()
         {
-            if (State != GameState.Paused)
+            if (State != GameState.Paused && State != GameState.Tutorial)
             {
                 Debug.LogWarning("Couldn't resume the game\nGame is not paused\n", this);
                 return;
@@ -106,6 +108,19 @@ namespace Runtime.Core
             State = GameState.Playing;
             OnGameStateChanged?.Invoke(State);
             Time.timeScale = 1;
+        }
+
+        public void RequestTutorial(TutorialInfoSO tutorial)
+        {
+            if (State != GameState.Playing && State != GameState.Tutorial)
+            {
+                Debug.LogWarning("Couldn't request tutorial\nGame is not running and it's not in a tutorial either\n", this);
+                return;
+            }
+
+            State = GameState.Tutorial;
+            OnGameStateChanged?.Invoke(State, tutorial);
+            Time.timeScale = 0;
         }
 
         public void LoseGame(string reason)
