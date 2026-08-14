@@ -129,6 +129,8 @@ GameObject:
   - component: {fileID: 5101154960485762367}
   - component: {fileID: 5091771259136366250}
   - component: {fileID: 3270172253752438750}
+  - component: {fileID: 6944659582038263875}
+  - component: {fileID: 1071440933879345426}
   m_Layer: 2
   m_Name: Torch
   m_TagString: Untagged
@@ -229,7 +231,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2828731557132048134}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
   m_Name: 
@@ -307,6 +309,34 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a79e88dc4f229344494b9beb6e8c56e0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.VisualEffects.TorchVisualController
+  _lightenAtStart: 0
   _TorchContext: {fileID: 8704769000413299944}
   _light2D: {fileID: 5101154960485762367}
   _torchFlicker: {fileID: 5091771259136366250}
+  m_Animator: {fileID: 3851058453231228168}
+--- !u!114 &6944659582038263875
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2828731557132048134}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f113eb2dd044d4cb7175b28bc447d2c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Core.Health
+  <MaxHealth>k__BackingField: 10
+  m_modifiers: []
+--- !u!114 &1071440933879345426
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2828731557132048134}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6062300cd6dd43ddb1c9dc6f61dbefd0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Props.Torch

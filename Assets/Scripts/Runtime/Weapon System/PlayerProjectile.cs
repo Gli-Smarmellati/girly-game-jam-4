@@ -22,15 +22,12 @@ namespace Runtime.Props
             if (!player)
                 return;
 
-            var fire = player.GetComponentInChildren<FirePowerup>(false);
+            var modifiers = player.GetComponentsInChildren<IProjectileHitModifier>(false);
 
-            if (fire)
-                fire.ApplyBonus(health);
-
-            var cry = player.GetComponentInChildren<CryPowerup>(false);
-
-            if (cry)
-                cry.ApplyStun(health);
+            foreach (var modifier in modifiers)
+            {
+                modifier.OnProjectileHit(health);
+            }
         }
         #endregion
     }
