@@ -1,5 +1,6 @@
 using Components;
 using Runtime.Core;
+using Runtime.UI;
 using UnityEngine;
 
 namespace Runtime.Utility.Pause
@@ -25,11 +26,11 @@ namespace Runtime.Utility.Pause
         #endregion
 
         #region Event Methods
-        private void OnGameStateChanged(GameState gameState)
+        private void OnGameStateChanged(GameState gameState, TutorialInfoSO tutorial)
         {
             m_MachineExecutor.enabled = gameState switch
             {
-                GameState.Paused => false,
+                GameState.Paused or GameState.Tutorial => false,
                 GameState.Playing => true,
                 _ => m_MachineExecutor.enabled
             };

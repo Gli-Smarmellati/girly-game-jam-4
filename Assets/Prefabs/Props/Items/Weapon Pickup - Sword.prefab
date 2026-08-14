@@ -8,14 +8,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1614357479453240835, guid: dcf4ebbb95045e144b3557921015c8c7, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 22100000, guid: 8d9b6b20a9b80fa4ba27e0a53b0e03ca, type: 2}
     - target: {fileID: 5289051139849563613, guid: dcf4ebbb95045e144b3557921015c8c7, type: 3}
       propertyPath: m_WeaponData
       value: 
       objectReference: {fileID: 11400000, guid: 441a8cd40e4e87148a1e8da749e8d314, type: 2}
     - target: {fileID: 6406123289716328685, guid: dcf4ebbb95045e144b3557921015c8c7, type: 3}
       propertyPath: m_Name
-      value: Weapon Pickup - Sword Variant
+      value: Weapon Pickup - Sword
       objectReference: {fileID: 0}
+    - target: {fileID: 6848144312934651265, guid: dcf4ebbb95045e144b3557921015c8c7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8444799216081770900, guid: dcf4ebbb95045e144b3557921015c8c7, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 5832191357465595534, guid: e49a87d32b6d8eb44a9cc60bfa7f899c, type: 3}
     - target: {fileID: 8496618421188021842, guid: dcf4ebbb95045e144b3557921015c8c7, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

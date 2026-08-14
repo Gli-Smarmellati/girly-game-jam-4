@@ -16,6 +16,18 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -4314128442690687529, guid: c78b24768a12c85429a04b10b92b5e09, type: 3}
+    - target: {fileID: 2687777084858919941, guid: a4cbdde34fe0fd7459f9085085ff1594, type: 3}
+      propertyPath: m_SortingLayer
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2687777084858919941, guid: a4cbdde34fe0fd7459f9085085ff1594, type: 3}
+      propertyPath: m_SortingOrder
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 2687777084858919941, guid: a4cbdde34fe0fd7459f9085085ff1594, type: 3}
+      propertyPath: m_SortingLayerID
+      value: 580315125
+      objectReference: {fileID: 0}
     - target: {fileID: 4075691751859062679, guid: a4cbdde34fe0fd7459f9085085ff1594, type: 3}
       propertyPath: m_Name
       value: Throne - Side

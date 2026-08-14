@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c8f7844e3eb42d291b41356f113a7ae, type: 3}
+  m_Name: Tutorial - Weapon
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.UI.TutorialInfoSO
+  m_TutorialElements:
+  - rid: 8622305627195834451
+  - rid: 8622305627195834452
+  - rid: 8622305627195834456
+  - rid: 8622305627195834467
+  - rid: 8622305627195834468
+  - rid: 8622305627195834469
+  references:
+    version: 2
+    RefIds:
+    - rid: 8622305627195834451
+      type: {class: TutorialInfoSO/TutorialTextElement, ns: Runtime.UI, asm: Assembly-CSharp}
+      data:
+        <IsTitle>k__BackingField: 1
+        <Text>k__BackingField: Weapons
+    - rid: 8622305627195834452
+      type: {class: TutorialInfoSO/TutorialTextElement, ns: Runtime.UI, asm: Assembly-CSharp}
+      data:
+        <IsTitle>k__BackingField: 0
+        <Text>k__BackingField: "A <color=#ff7fac>weapon</color> allows you to engage
+          in combat with more confidence.\t You can only hold one weapon at a time,
+          so whenever you collect a new one, you'll drop the one you're holding;
+          but don't worry, you can always swap back."
+    - rid: 8622305627195834456
+      type: {class: TutorialInfoSO/TutorialTextElement, ns: Runtime.UI, asm: Assembly-CSharp}
+      data:
+        <IsTitle>k__BackingField: 1
+        <Text>k__BackingField: Types of Weapons
+    - rid: 8622305627195834467
+      type: {class: TutorialInfoSO/TutorialMixedElement, ns: Runtime.UI, asm: Assembly-CSharp}
+      data:
+        <Image>k__BackingField: {fileID: -6812220349866435450, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
+        <Text>k__BackingField: The <color=#ff7fac>Sword</color> lets you deal <color=#ff7fac>high
+          damage</color> but only from up close.\nUse it with <sprite name="UI_Key_Mouse0">.
+    - rid: 8622305627195834468
+      type: {class: TutorialInfoSO/TutorialMixedElement, ns: Runtime.UI, asm: Assembly-CSharp}
+      data:
+        <Image>k__BackingField: {fileID: 3777805254250402728, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
+        <Text>k__BackingField: The <color=#ff7fac>Bow</color> lets you attack enemies
+          without needing to get close.\nAim with the cursor and shoot with <sprite
+          name="UI_Key_Mouse0">.
+    - rid: 8622305627195834469
+      type: {class: TutorialInfoSO/TutorialMixedElement, ns: Runtime.UI, asm: Assembly-CSharp}
+      data:
+        <Image>k__BackingField: {fileID: 4309019796604285726, guid: fad1afc901089d84e8ae07ab92f08d99, type: 3}
+        <Text>k__BackingField: The <color=#ff7fac>Shield</color> allows you to parry
+          enemy attacks, it's perfect when you feel overwhelmed.\nsimply aim with
+          the cursor in the direction of the incoming attack.

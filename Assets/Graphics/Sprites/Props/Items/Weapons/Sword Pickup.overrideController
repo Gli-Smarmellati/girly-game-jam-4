@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sword Pickup
+  m_Controller: {fileID: 9100000, guid: c15e962b5f8f3cc4bb705b1e5e1a1c42, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 6770f5fd5074a1d428665c172d52a750, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 403f63c3dae9c164e970953a0964a1b0, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: fecccae4f420f634782172008bcca656, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 00d2c80e53d10b74b968022ac83a4338, type: 2}

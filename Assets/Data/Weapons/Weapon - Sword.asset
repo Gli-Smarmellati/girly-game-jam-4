@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: baa18598be274c1287f757ce4f9119d5, type: 3}
   m_Name: Weapon - Sword
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.Props.WeaponSO
-  m_PickUpAnimator: {fileID: 9100000, guid: c15e962b5f8f3cc4bb705b1e5e1a1c42, type: 2}
+  m_PickUpAnimator: {fileID: 9100000, guid: bc82b642050ec2742951a987c747d5af, type: 2}
   m_AnimatorIndex: 1
