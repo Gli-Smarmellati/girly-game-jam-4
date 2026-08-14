@@ -26,6 +26,11 @@ namespace Runtime.Props
 
             if (fire)
                 fire.ApplyBonus(health);
+
+            var cry = player.GetComponentInChildren<CryPowerup>(false);
+
+            if (cry)
+                cry.ApplyStun(health);
         }
         #endregion
     }
