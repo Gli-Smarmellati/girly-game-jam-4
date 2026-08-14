@@ -15,10 +15,6 @@ namespace Runtime.Player.Powerups
         [SerializeField] private bool m_LoseOnDamage = true;
         #endregion
 
-        #region Properties
-        public PowerupType Current { get; private set; } = PowerupType.None;
-        #endregion
-
         #region Behaviour Callbacks
         private void OnValidate()
         {
@@ -48,15 +44,12 @@ namespace Runtime.Player.Powerups
         #region Public Methods
         public void Apply(PowerupType type)
         {
-            Clear();
-
             foreach (PowerupBase powerup in m_Powerups)
             {
                 if (powerup.Type != type)
                     continue;
 
                 powerup.gameObject.SetActive(true);
-                Current = type;
                 return;
             }
 
@@ -67,8 +60,6 @@ namespace Runtime.Player.Powerups
         {
             foreach (PowerupBase powerup in m_Powerups)
                 powerup.gameObject.SetActive(false);
-
-            Current = PowerupType.None;
         }
         #endregion
 
