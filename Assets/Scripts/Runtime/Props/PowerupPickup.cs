@@ -35,7 +35,8 @@ namespace Runtime.Props
             }
 
             context.Powerups.Apply(m_Powerup);
-            gameObject.SetActive(false);
+            //gameObject.SetActive(false);
+            // TODO: when visuals change to pedestal and book, set book sprite to false, then true again when powerup is lost
         }
 
         public void Focus() => m_InteractionIndicator.SetActive(true);
