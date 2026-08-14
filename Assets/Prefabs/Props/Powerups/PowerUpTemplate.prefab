@@ -249,7 +249,8 @@ GameObject:
   m_Component:
   - component: {fileID: 6861034552900660470}
   - component: {fileID: 711092106300358873}
-  - component: {fileID: 6697404018271432439}
+  - component: {fileID: 3066510154274019675}
+  - component: {fileID: 2856258958347519653}
   - component: {fileID: 8920772871922640633}
   m_Layer: 0
   m_Name: PowerUpTemplate
@@ -268,7 +269,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 7.34, y: 8.29, z: 0}
-  m_LocalScale: {x: 0.9046209, y: 1, z: 1}
+  m_LocalScale: {x: 3.3734782, y: 3.7291625, z: 3.7291625}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 8703184741290526096}
@@ -323,8 +324,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 75f5f34dc1b5347e0b8351032682f224, type: 3}
-  m_Color: {r: 0.36436453, g: 0.848604, b: 0.8679245, a: 1}
+  m_Sprite: {fileID: -6525541352182380429, guid: 0356742b7c2c4aa4a98b9b90dab4d4dc, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -333,7 +334,29 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!61 &6697404018271432439
+--- !u!95 &3066510154274019675
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8997094388333447226}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: d370744c75c072241accf2ceadaab9a1, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!61 &2856258958347519653
 BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -367,17 +390,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0.21133333}
+  m_Offset: {x: -0.005793661, y: 0.584564}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.28866667}
-    oldSize: {x: 1, y: 1}
+    pivot: {x: 0.5294118, y: 0}
+    oldSize: {x: 0.17, y: 0.29}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.50810033, y: 1.1772614}
   m_EdgeRadius: 0
 --- !u!114 &8920772871922640633
 MonoBehaviour:
@@ -391,5 +414,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6bef594369897d841b5ac1e1185cf519, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.Props.PowerupPickup
+  m_Animator: {fileID: 3066510154274019675}
   m_InteractionIndicator: {fileID: 8707715069022265779}
   m_Powerup: 0
