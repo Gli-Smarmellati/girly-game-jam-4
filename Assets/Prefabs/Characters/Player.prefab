@@ -674,6 +674,7 @@ MonoBehaviour:
   - {fileID: 996427587597323745}
   - {fileID: 6093669319481897350}
   - {fileID: 496508238612274478}
+  - {fileID: 1958866176462279174}
   m_LoseOnDamage: 1
 --- !u!114 &1168708142057176501
 MonoBehaviour:
@@ -1486,6 +1487,53 @@ MonoBehaviour:
   m_Type: 1
   m_Movement: {fileID: 9141156631948577809}
   m_JumpMultiplier: 1.2
+--- !u!1 &5780137524619729561
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6793503085010521282}
+  - component: {fileID: 1958866176462279174}
+  m_Layer: 6
+  m_Name: Glide
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &6793503085010521282
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5780137524619729561}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6707998212883635012}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1958866176462279174
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5780137524619729561}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 732af0e8d06b28f4b8a2a1719e2dec26, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Player.Powerups.GlidePowerup
+  m_Type: 5
+  m_Movement: {fileID: 9141156631948577809}
+  m_FallSpeed: 1.5
 --- !u!1 &6284875754940008567
 GameObject:
   m_ObjectHideFlags: 0
@@ -1614,6 +1662,7 @@ Transform:
   - {fileID: 949559409897374312}
   - {fileID: 8006965599274868050}
   - {fileID: 8546358815893497362}
+  - {fileID: 6793503085010521282}
   m_Father: {fileID: 6338846341260983270}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &7603597927083010545

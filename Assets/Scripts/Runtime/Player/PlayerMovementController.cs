@@ -58,6 +58,7 @@ namespace Runtime.Player
 
         private float _slowDownTimer;
         private float _jumpMultiplier = 1f;
+        private float _glideFallSpeed;
         #endregion
 
         #region Behaviour Callbacks
@@ -98,6 +99,9 @@ namespace Runtime.Player
             var verticalVelocity = _rb.linearVelocity.y;
             if (_onLadder && (!_jumpAction.IsPressed() || _isInput.y))
                 verticalVelocity = _isInput.y ? _velocity.y * climbingSpeed : 0f;
+
+            if (_glideFallSpeed > 0f && !_onGround && !_onLadder && verticalVelocity < 0f && _jumpAction.IsPressed())
+                verticalVelocity = Mathf.Max(verticalVelocity, -_glideFallSpeed);
 
             _rb.linearVelocity = new Vector2(
                 Mathf.Lerp(_rb.linearVelocity.x, _velocity.x * speed, weight),
@@ -149,6 +153,8 @@ namespace Runtime.Player
         public void SlowDownInput() => _slowDownTimer = maxSlowDownTime;
 
         public void SetJumpMultiplier(float multiplier) => _jumpMultiplier = multiplier;
+
+        public void SetGlideFallSpeed(float fallSpeed) => _glideFallSpeed = fallSpeed;
         #endregion
 
         #region Private Methods

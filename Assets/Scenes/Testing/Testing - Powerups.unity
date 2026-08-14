@@ -133,7 +133,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3908075499643660409, guid: f06eddb94f07f434cac83bef3c37ffe3, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5155415137911658710, guid: f06eddb94f07f434cac83bef3c37ffe3, type: 3}
       propertyPath: <MaxHealth>k__BackingField
@@ -184,6 +184,63 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f06eddb94f07f434cac83bef3c37ffe3, type: 3}
+--- !u!1001 &25087836
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4921512139338851796, guid: ded81545c20fda9468fc555a2c873c63, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.7125034
+      objectReference: {fileID: 0}
+    - target: {fileID: 4921512139338851796, guid: ded81545c20fda9468fc555a2c873c63, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.7171737
+      objectReference: {fileID: 0}
+    - target: {fileID: 4921512139338851796, guid: ded81545c20fda9468fc555a2c873c63, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4921512139338851796, guid: ded81545c20fda9468fc555a2c873c63, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4921512139338851796, guid: ded81545c20fda9468fc555a2c873c63, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4921512139338851796, guid: ded81545c20fda9468fc555a2c873c63, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4921512139338851796, guid: ded81545c20fda9468fc555a2c873c63, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4921512139338851796, guid: ded81545c20fda9468fc555a2c873c63, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4921512139338851796, guid: ded81545c20fda9468fc555a2c873c63, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4921512139338851796, guid: ded81545c20fda9468fc555a2c873c63, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7469195832483709208, guid: ded81545c20fda9468fc555a2c873c63, type: 3}
+      propertyPath: m_Name
+      value: GlidePowerup
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: ded81545c20fda9468fc555a2c873c63, type: 3}
 --- !u!4 &35253359 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4427387236062351981, guid: bf5d54bc4c445cb449af754761526ec0, type: 3}
@@ -27305,3 +27362,4 @@ SceneRoots:
   - {fileID: 352149076}
   - {fileID: 716280977}
   - {fileID: 979813277}
+  - {fileID: 25087836}
