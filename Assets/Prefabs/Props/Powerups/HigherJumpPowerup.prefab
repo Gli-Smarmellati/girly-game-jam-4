@@ -68,6 +68,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7067632083905751470, guid: 98cf0e5a6f5ecd44aada513420b48795, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 6f96d7fc7b87b5f49b7a3df04b6225e2, type: 2}
     - target: {fileID: 7113627131898373790, guid: 98cf0e5a6f5ecd44aada513420b48795, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -87,6 +91,18 @@ PrefabInstance:
     - target: {fileID: 8920772871922640633, guid: 98cf0e5a6f5ecd44aada513420b48795, type: 3}
       propertyPath: m_Powerup
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8920772871922640633, guid: 98cf0e5a6f5ecd44aada513420b48795, type: 3}
+      propertyPath: m_BookColor.b
+      value: 0.40000004
+      objectReference: {fileID: 0}
+    - target: {fileID: 8920772871922640633, guid: 98cf0e5a6f5ecd44aada513420b48795, type: 3}
+      propertyPath: m_BookColor.g
+      value: 0.67058825
+      objectReference: {fileID: 0}
+    - target: {fileID: 8920772871922640633, guid: 98cf0e5a6f5ecd44aada513420b48795, type: 3}
+      propertyPath: m_BookColor.r
+      value: 0.050980397
       objectReference: {fileID: 0}
     - target: {fileID: 8997094388333447226, guid: 98cf0e5a6f5ecd44aada513420b48795, type: 3}
       propertyPath: m_Name

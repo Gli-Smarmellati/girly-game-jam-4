@@ -68,9 +68,25 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7067632083905751470, guid: 98cf0e5a6f5ecd44aada513420b48795, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 46e0614c3fc07b14f8c2535d7dc487c3, type: 2}
     - target: {fileID: 8920772871922640633, guid: 98cf0e5a6f5ecd44aada513420b48795, type: 3}
       propertyPath: m_Powerup
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8920772871922640633, guid: 98cf0e5a6f5ecd44aada513420b48795, type: 3}
+      propertyPath: m_BookColor.b
+      value: 0.49411768
+      objectReference: {fileID: 0}
+    - target: {fileID: 8920772871922640633, guid: 98cf0e5a6f5ecd44aada513420b48795, type: 3}
+      propertyPath: m_BookColor.g
+      value: 0.81568635
+      objectReference: {fileID: 0}
+    - target: {fileID: 8920772871922640633, guid: 98cf0e5a6f5ecd44aada513420b48795, type: 3}
+      propertyPath: m_BookColor.r
+      value: 0.07450981
       objectReference: {fileID: 0}
     - target: {fileID: 8997094388333447226, guid: 98cf0e5a6f5ecd44aada513420b48795, type: 3}
       propertyPath: m_Name
