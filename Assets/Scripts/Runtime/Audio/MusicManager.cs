@@ -13,7 +13,8 @@ namespace Runtime.Audio
         [InspectorName("No Music")] None = -1,
         [InspectorName("Main Menu")] Menu = 1,
         [InspectorName("Soundtrack Tutorial")] OST_00 = 2,
-        [InspectorName("Soundtrack 01")] OST_01 = 3
+        [InspectorName("Soundtrack 01")] OST_01 = 3,
+        [InspectorName("Soundtrack 02")] OST_02 = 4
     }
     
     [System.Serializable]
