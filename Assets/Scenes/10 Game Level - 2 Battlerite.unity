@@ -1857,6 +1857,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1684374241}
     m_Modifications:
+    - target: {fileID: 265263796272870046, guid: 9b24bbb8839288145bcd0edb9a03dbbe, type: 3}
+      propertyPath: m_Distance.<Max>k__BackingField
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 265263796272870046, guid: 9b24bbb8839288145bcd0edb9a03dbbe, type: 3}
+      propertyPath: m_Distance.<Min>k__BackingField
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 1858913713036870697, guid: 9b24bbb8839288145bcd0edb9a03dbbe, type: 3}
       propertyPath: m_text
       value: 'This is the only unlit torch...
@@ -9755,6 +9763,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1684374241}
     m_Modifications:
+    - target: {fileID: 265263796272870046, guid: 9b24bbb8839288145bcd0edb9a03dbbe, type: 3}
+      propertyPath: m_Distance.<Max>k__BackingField
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 265263796272870046, guid: 9b24bbb8839288145bcd0edb9a03dbbe, type: 3}
+      propertyPath: m_Distance.<Min>k__BackingField
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 1858913713036870697, guid: 9b24bbb8839288145bcd0edb9a03dbbe, type: 3}
       propertyPath: m_text
       value: When the <color=#ff7fac>fire powerup</color> is active, your arrows
@@ -10195,6 +10211,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1684374241}
     m_Modifications:
+    - target: {fileID: 265263796272870046, guid: 9b24bbb8839288145bcd0edb9a03dbbe, type: 3}
+      propertyPath: m_Distance.<Max>k__BackingField
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 265263796272870046, guid: 9b24bbb8839288145bcd0edb9a03dbbe, type: 3}
+      propertyPath: m_Distance.<Min>k__BackingField
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 1858913713036870697, guid: 9b24bbb8839288145bcd0edb9a03dbbe, type: 3}
       propertyPath: m_text
       value: These <color=#ff7fac>arrows</color> look deadly, you need something
