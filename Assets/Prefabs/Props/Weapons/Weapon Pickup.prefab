@@ -164,18 +164,18 @@ MonoBehaviour:
   m_WeaponData: {fileID: 0}
   m_PickupEvent:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 57562361
+      Data2: 1097648662
+      Data3: 1385363646
+      Data4: 1761813931
+    Path: event:/SFX/Props/Item Pickup
   m_DropEvent:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 1780642802
+      Data2: 1229973071
+      Data3: -866640760
+      Data4: 197140314
+    Path: event:/SFX/Props/Item Drop
   onPickup:
     m_PersistentCalls:
       m_Calls: []

@@ -292,11 +292,11 @@ MonoBehaviour:
   m_KeysGiven: 1
   m_DropEvent:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: -1058060333
+      Data2: 1199399170
+      Data3: 243479709
+      Data4: 2065227442
+    Path: event:/SFX/Props/Key Drop
 --- !u!1 &5613088000078371254
 GameObject:
   m_ObjectHideFlags: 0
