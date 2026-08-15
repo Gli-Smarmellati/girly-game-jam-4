@@ -19,6 +19,8 @@ MonoBehaviour:
   - rid: 8622305627195834467
   - rid: 8622305627195834468
   - rid: 8622305627195834469
+  - rid: 8622305672025866240
+  - rid: 8622305672025866241
   references:
     version: 2
     RefIds:
@@ -47,18 +49,31 @@ MonoBehaviour:
     - rid: 8622305627195834467
       type: {class: TutorialInfoSO/TutorialMixedElement, ns: Runtime.UI, asm: Assembly-CSharp}
       data:
-        <Image>k__BackingField: {fileID: 7663525069188414197, guid: 7b94a7d24b7bf3943809e51ff5ce7b3b, type: 3}
-        <Text>k__BackingField: <color=#ff7fac>Telekinesys</color> is a spell that
+        <Image>k__BackingField: {fileID: 6198501219711533307, guid: 88f26682b861e7c4f8d7c4eeeec472aa, type: 3}
+        <Text>k__BackingField: <color=#ff7fac>Swift Foot</color> is a spell that
           lets you jump higher by holding <sprite name="UI_Key_Space">.
     - rid: 8622305627195834468
       type: {class: TutorialInfoSO/TutorialMixedElement, ns: Runtime.UI, asm: Assembly-CSharp}
       data:
-        <Image>k__BackingField: {fileID: 1384947666149542408, guid: 7b94a7d24b7bf3943809e51ff5ce7b3b, type: 3}
+        <Image>k__BackingField: {fileID: 4847423223500955447, guid: 4b3cd1cab4937fc4d836977b3e711314, type: 3}
         <Text>k__BackingField: <color=#ff7fac>Soulflame</color> infuses any <color=#ff7fac>weapon</color>
           you use with the <color=#ff7fac>Burning</color> effect
     - rid: 8622305627195834469
       type: {class: TutorialInfoSO/TutorialMixedElement, ns: Runtime.UI, asm: Assembly-CSharp}
       data:
-        <Image>k__BackingField: {fileID: 1058528026, guid: 691e5bd68c932684a9081eb945c3c0a1, type: 3}
-        <Text>k__BackingField: <color=#ff7fac>Tears of Onion</color> creates an area
-          around you that makes anyone who enters in contact with it <color=#ff7fac>cry</color>
+        <Image>k__BackingField: {fileID: -4672890756805608569, guid: a9712305f611d03428dd8980de62debd, type: 3}
+        <Text>k__BackingField: <color=#ff7fac>Tears of Onion</color> infuses any
+          <color=#ff7fac>weapon</color> you use with onion spill, making enemies
+          <color=#ff7fac>cry</color> for a brief moment
+    - rid: 8622305672025866240
+      type: {class: TutorialInfoSO/TutorialMixedElement, ns: Runtime.UI, asm: Assembly-CSharp}
+      data:
+        <Image>k__BackingField: {fileID: -5755827762057455578, guid: dce7d3267a8dd6b4d8adefa32aad8144, type: 3}
+        <Text>k__BackingField: <color=#ff7fac>Windblower</color> grants you the lightness
+          of a feather, hold <sprite name="UI_Key_Space"> while falling to <color=#ff7fac>glide</color>
+    - rid: 8622305672025866241
+      type: {class: TutorialInfoSO/TutorialMixedElement, ns: Runtime.UI, asm: Assembly-CSharp}
+      data:
+        <Image>k__BackingField: {fileID: 3160995413041696271, guid: 75117e30139f442459ebb25cf8514a27, type: 3}
+        <Text>k__BackingField: <color=#ff7fac>Smell of Onion</color> releases all
+          the smell of your suit to <color=#ff7fac>hurt your enemies</color>
