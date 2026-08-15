@@ -1,5 +1,4 @@
 using CombatSystem.Runtime.Core;
-using Components;
 using UnityEngine;
 
 namespace Runtime.Player.Powerups
@@ -22,6 +21,11 @@ namespace Runtime.Player.Powerups
 
         #region Private Variables
         private float[] _remaining;
+        #endregion
+
+        #region Properties
+        public delegate void PowerupChangedEventHandler(PowerupType type, bool isActive);
+        public event PowerupChangedEventHandler OnPowerupChanged;
         #endregion
 
         #region Behaviour Callbacks
@@ -66,7 +70,7 @@ namespace Runtime.Player.Powerups
                 _remaining[i] -= Time.deltaTime;
 
                 if (_remaining[i] <= 0f)
-                    m_Powerups[i].gameObject.SetActive(false);
+                    SetPowerupActive(i, false);
             }
         }
         #endregion
@@ -80,7 +84,7 @@ namespace Runtime.Player.Powerups
                     continue;
 
                 _remaining[i] = m_Duration;
-                m_Powerups[i].gameObject.SetActive(true);
+                SetPowerupActive(i, true);
                 return;
             }
 
@@ -89,8 +93,21 @@ namespace Runtime.Player.Powerups
 
         public void Clear()
         {
-            foreach (PowerupBase powerup in m_Powerups)
-                powerup.gameObject.SetActive(false);
+            for (var i = 0; i < m_Powerups.Length; i++)
+                SetPowerupActive(i, false);
+        }
+        #endregion
+
+        #region Private Methods
+        private void SetPowerupActive(int index, bool active)
+        {
+            var powerup = m_Powerups[index];
+
+            if (powerup.gameObject.activeSelf == active)
+                return;
+
+            powerup.gameObject.SetActive(active);
+            OnPowerupChanged?.Invoke(powerup.Type, active);
         }
         #endregion
 

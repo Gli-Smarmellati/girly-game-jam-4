@@ -9,12 +9,22 @@ namespace Runtime.Props
     [AddComponentMenu("Props/Player Projectile")]
     public class PlayerProjectile : Projectile2D
     {
-        #region Overrides
-        protected override void OnEvaluateHit(GameObject target)
-        {
-            base.OnEvaluateHit(target);
+        #region Public Variables
+        [Header("References")]
+        [SerializeField] private GameObject m_FireVisual;
+        #endregion
 
-            if (!Shooter || !target.TryGetComponent(out Health health))
+        #region Private Variables
+        private FirePowerup _fire;
+        private CryPowerup _cry;
+        #endregion
+
+        #region Overrides
+        protected override void OnShoot(Vector2 direction, float speed)
+        {
+            base.OnShoot(direction, speed);
+
+            if (!Shooter)
                 return;
 
             var player = Shooter.GetComponentInParent<PlayerContext>();
@@ -22,12 +32,24 @@ namespace Runtime.Props
             if (!player)
                 return;
 
-            var modifiers = player.GetComponentsInChildren<IProjectileHitModifier>(false);
+            _fire = player.GetComponentInChildren<FirePowerup>(false);
+            _cry = player.GetComponentInChildren<CryPowerup>(false);
 
-            foreach (var modifier in modifiers)
-            {
-                modifier.OnProjectileHit(health);
-            }
+            m_FireVisual.SetActive(_fire);
+        }
+
+        protected override void OnEvaluateHit(GameObject target)
+        {
+            base.OnEvaluateHit(target);
+
+            if (!target.TryGetComponent(out Health health))
+                return;
+
+            if (_fire)
+                _fire.ApplyBonus(health);
+
+            if (_cry)
+                _cry.ApplyStun(health);
         }
         #endregion
     }
