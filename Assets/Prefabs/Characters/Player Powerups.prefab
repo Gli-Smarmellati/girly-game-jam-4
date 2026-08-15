@@ -46,6 +46,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.Player.Powerups.GlidePowerup
   m_Type: 5
   m_Movement: {fileID: 0}
+  m_AirflowVfx: {fileID: 0}
   m_FallSpeed: 1.5
 --- !u!1 &553485453946412022
 GameObject:
@@ -257,7 +258,7 @@ Transform:
   m_GameObject: {fileID: 2254165905291113767}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -0.17, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -277,6 +278,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.HigherJumpPowerup
   m_Type: 1
   m_Movement: {fileID: 0}
+  m_AirflowVfx: {fileID: 0}
   m_JumpMultiplier: 1.2
 --- !u!1 &2649251684800276149
 GameObject:

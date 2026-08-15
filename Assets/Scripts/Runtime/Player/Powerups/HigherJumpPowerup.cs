@@ -1,3 +1,4 @@
+using Runtime.VisualEffects;
 using UnityEngine;
 
 namespace Runtime.Player.Powerups
@@ -8,6 +9,7 @@ namespace Runtime.Player.Powerups
         #region Public Variables
         [Header("References")]
         [SerializeField] private PlayerMovementController m_Movement;
+        [SerializeField] private VfxSharedVisual m_AirflowVfx;
 
         [Header("Settings")]
         [SerializeField] private float m_JumpMultiplier = 1.2f;
@@ -26,6 +28,7 @@ namespace Runtime.Player.Powerups
                 return;
 
             m_Movement.SetJumpMultiplier(m_JumpMultiplier);
+            m_AirflowVfx.Acquire();
         }
 
         private void OnDisable()
@@ -34,6 +37,7 @@ namespace Runtime.Player.Powerups
                 return;
 
             m_Movement.SetJumpMultiplier(1f);
+            m_AirflowVfx.Release();
         }
         #endregion
     }

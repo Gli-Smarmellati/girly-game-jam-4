@@ -1,3 +1,4 @@
+using Runtime.VisualEffects;
 using UnityEngine;
 
 namespace Runtime.Player.Powerups
@@ -8,6 +9,7 @@ namespace Runtime.Player.Powerups
         #region Public Variables
         [Header("References")]
         [SerializeField] private PlayerMovementController m_Movement;
+        [SerializeField] private VfxSharedVisual m_AirflowVfx;
 
         [Header("Settings")]
         [SerializeField] private float m_FallSpeed = 1.5f;
@@ -20,9 +22,17 @@ namespace Runtime.Player.Powerups
                 m_Movement = GetComponentInParent<PlayerMovementController>();
         }
 
-        private void OnEnable() => m_Movement.SetGlideFallSpeed(m_FallSpeed);
+        private void OnEnable()
+        {
+            m_Movement.SetGlideFallSpeed(m_FallSpeed);
+            m_AirflowVfx.Acquire();
+        }
 
-        private void OnDisable() => m_Movement.SetGlideFallSpeed(0f);
+        private void OnDisable()
+        {
+            m_Movement.SetGlideFallSpeed(0f);
+            m_AirflowVfx.Release();
+        }
         #endregion
     }
 }

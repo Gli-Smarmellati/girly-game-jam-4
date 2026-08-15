@@ -14,4 +14,5 @@ namespace Runtime.VisualEffects
         private void Update() => transform.Rotate(0f, 0f, m_DegreesPerSecond * Time.deltaTime);
         #endregion
     }
+
 }
