@@ -51,8 +51,8 @@ namespace Runtime.AI.StateMachines {
 
         protected override void OnCollisionEnter2D(Collision2D other)
         {
-            if (!other.gameObject.CompareTag("Ground"))
-                return;
+            /*if (!other.gameObject.CompareTag("Ground"))
+                return;*/
 
             var anim = Context.Animator;
             anim.Play(AnimState_Death);

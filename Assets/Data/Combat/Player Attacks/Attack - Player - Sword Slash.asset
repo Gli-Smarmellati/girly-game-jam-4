@@ -18,8 +18,8 @@ MonoBehaviour:
   <KnockBackForce>k__BackingField: 3
   <IsHeavy>k__BackingField: 0
   <Shape>k__BackingField: 0
-  <Point>k__BackingField: {x: 0.6, y: 0.25}
-  <Size>k__BackingField: {x: 0.5, y: 0}
+  <Point>k__BackingField: {x: 0.276, y: 0.454}
+  <Size>k__BackingField: {x: 0.6, y: 0}
   <Angle>k__BackingField: 90
   <HintRange>k__BackingField: 1
   <Persistence>k__BackingField: 0.2
