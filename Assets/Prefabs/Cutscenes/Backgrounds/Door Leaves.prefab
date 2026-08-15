@@ -192,6 +192,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4885692011883246693}
   - component: {fileID: 9131236097433067446}
+  - component: {fileID: 8261559654527493302}
   m_Layer: 0
   m_Name: Door Leaves
   m_TagString: Untagged
@@ -240,6 +241,18 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &8261559654527493302
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1340112950103631702}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 986d9a68fa924b33bc4ba16acec68ddc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Audio.AudioAnimationEvent
 --- !u!1 &2686158010278477689
 GameObject:
   m_ObjectHideFlags: 0

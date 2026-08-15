@@ -416,6 +416,7 @@ MonoBehaviour:
   m_Events:
     m_Signals:
     - {fileID: 11400000, guid: 4f4538a5ab00ce845b0992e26ee8bb1a, type: 2}
+    - {fileID: 11400000, guid: 66b330895e93dde49adc2b26cc932f0a, type: 2}
     m_Events:
     - m_PersistentCalls:
         m_Calls:
@@ -423,6 +424,21 @@ MonoBehaviour:
           m_TargetAssemblyTypeName: ThirtyFivePlus.Timeline.Runtime.Animations.TimelineSuspensionHelper,
             Assembly-CSharp
           m_MethodName: StopTimeline
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    - m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 6633276349403180163}
+          m_TargetAssemblyTypeName: ThirtyFivePlus.Timeline.Runtime.Animations.TimelineSuspensionHelper,
+            Assembly-CSharp
+          m_MethodName: PopBubble
           m_Mode: 1
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
@@ -446,6 +462,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ThirtyFivePlus.Timeline.Runtime.Animations.TimelineSuspensionHelper
   m_PlayableDirector: {fileID: 6717984038553745069}
   m_HintObject: {fileID: 8261841948432594394}
+  m_popSound:
+    Guid:
+      Data1: -985090874
+      Data2: 1291733316
+      Data3: 376911786
+      Data4: -1659193574
+    Path: event:/UI/Dialog Pop
 --- !u!1 &2760739154448897437
 GameObject:
   m_ObjectHideFlags: 0

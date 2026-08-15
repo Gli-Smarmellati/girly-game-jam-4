@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 915844265677979913}
   - component: {fileID: 1542775841011969161}
   - component: {fileID: 3628340860386276162}
+  - component: {fileID: 7980208620108851343}
   m_Layer: 0
   m_Name: Princesses - Leave Together
   m_TagString: Untagged
@@ -100,6 +101,28 @@ MonoBehaviour:
     m_ColorSpace: 0
     m_NumColorKeys: 2
     m_NumAlphaKeys: 2
+--- !u!114 &7980208620108851343
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 790471027215892889}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33b78665a3ff471aa540cf6865d8bfa6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Audio.FootstepsPlayer
+  m_FootstepsSound:
+    Guid:
+      Data1: -1663091082
+      Data2: 1315638294
+      Data3: 2029889408
+      Data4: -252687830
+    Path: event:/SFX/Footsteps
+  m_DefaultGroundType: Concrete
+  m_UseOverrideVolume: 1
+  m_OverrideVolume: 8
 --- !u!1 &3944166975957920333
 GameObject:
   m_ObjectHideFlags: 0

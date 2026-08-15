@@ -218,6 +218,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7152114028330729117, guid: 3f7209c4ac1aa6f4c89d1411311d243e, type: 3}
+      propertyPath: m_OverrideVolume
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7152114028330729117, guid: 3f7209c4ac1aa6f4c89d1411311d243e, type: 3}
+      propertyPath: m_UseOverrideVolume
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7372394092689378484, guid: 3f7209c4ac1aa6f4c89d1411311d243e, type: 3}
       propertyPath: m_Name
       value: Princess (Girl) - Crying
