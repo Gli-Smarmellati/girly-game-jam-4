@@ -1,3 +1,4 @@
+using FMODUnity;
 using UnityEngine;
 using UnityEngine.Playables;
 
@@ -8,6 +9,8 @@ namespace ThirtyFivePlus.Timeline.Runtime.Animations {
         [Header("References")]
         [SerializeField] private PlayableDirector m_PlayableDirector;
         [SerializeField] private GameObject m_HintObject;
+
+        [SerializeField] private EventReference m_popSound;
         #endregion
 
         #region Behaviour Callbacks
@@ -17,6 +20,8 @@ namespace ThirtyFivePlus.Timeline.Runtime.Animations {
         #endregion
 
         #region Public Methods
+        public void PopBubble() => RuntimeManager.PlayOneShot(m_popSound);
+
         public void StopTimeline() {
             m_PlayableDirector.timeUpdateMode = DirectorUpdateMode.Manual;
             m_HintObject.SetActive(true);

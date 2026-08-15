@@ -126,7 +126,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Untitled186_20260811181758_0
+      name: Dialogue Bubble - Right Top
       rect:
         serializedVersion: 2
         x: 0
@@ -134,8 +134,8 @@ TextureImporter:
         width: 114
         height: 100
       alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 14, y: 20, z: 29, w: 26}
       customData: 
       outline: []
       physicsShape: []
@@ -151,7 +151,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: eb243b28684abf84db2145f54a653f67
     internalID: 0
     vertices: []
     indices: 
@@ -161,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Untitled186_20260811181758_0: 4785338034183294136
+      Dialogue Bubble - Right Top: 4785338034183294136
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

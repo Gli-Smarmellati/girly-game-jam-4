@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &497312579252152748
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 475251344163574479, guid: 606bc54ecd27f3f4294dbf2d88b974c9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.92
+      objectReference: {fileID: 0}
+    - target: {fileID: 475251344163574479, guid: 606bc54ecd27f3f4294dbf2d88b974c9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.41
+      objectReference: {fileID: 0}
+    - target: {fileID: 475251344163574479, guid: 606bc54ecd27f3f4294dbf2d88b974c9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 475251344163574479, guid: 606bc54ecd27f3f4294dbf2d88b974c9, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 475251344163574479, guid: 606bc54ecd27f3f4294dbf2d88b974c9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 475251344163574479, guid: 606bc54ecd27f3f4294dbf2d88b974c9, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 475251344163574479, guid: 606bc54ecd27f3f4294dbf2d88b974c9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 475251344163574479, guid: 606bc54ecd27f3f4294dbf2d88b974c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 475251344163574479, guid: 606bc54ecd27f3f4294dbf2d88b974c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 475251344163574479, guid: 606bc54ecd27f3f4294dbf2d88b974c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2878708088310088834, guid: 606bc54ecd27f3f4294dbf2d88b974c9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -4.24
+      objectReference: {fileID: 0}
+    - target: {fileID: 2878708088310088834, guid: 606bc54ecd27f3f4294dbf2d88b974c9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.3199999
+      objectReference: {fileID: 0}
+    - target: {fileID: 3946262841585903203, guid: 606bc54ecd27f3f4294dbf2d88b974c9, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -4819863417566211647, guid: a724ed16c2bf15b40a95cf9af5e5c9a0, type: 3}
+    - target: {fileID: 5451189590321998254, guid: 606bc54ecd27f3f4294dbf2d88b974c9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5451189590321998254, guid: 606bc54ecd27f3f4294dbf2d88b974c9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6265314871747632949, guid: 606bc54ecd27f3f4294dbf2d88b974c9, type: 3}
+      propertyPath: m_Name
+      value: Door
+      objectReference: {fileID: 0}
+    - target: {fileID: 7354867301438289335, guid: 606bc54ecd27f3f4294dbf2d88b974c9, type: 3}
+      propertyPath: m_Name
+      value: Bg - Tower (Inside) Alt
+      objectReference: {fileID: 0}
+    - target: {fileID: 7708921642737268491, guid: 606bc54ecd27f3f4294dbf2d88b974c9, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 8823897849579358285, guid: a724ed16c2bf15b40a95cf9af5e5c9a0, type: 3}
+    - target: {fileID: 7708921642737268491, guid: 606bc54ecd27f3f4294dbf2d88b974c9, type: 3}
+      propertyPath: m_SortingOrder
+      value: 3
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 606bc54ecd27f3f4294dbf2d88b974c9, type: 3}
