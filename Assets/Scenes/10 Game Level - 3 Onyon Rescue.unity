@@ -3624,7 +3624,7 @@ PrefabInstance:
     - target: {fileID: 4064962238133450533, guid: 9174e056022cc6445ac0f9833cd4934c, type: 3}
       propertyPath: m_Door
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1343899079}
     - target: {fileID: 4064962238133450533, guid: 9174e056022cc6445ac0f9833cd4934c, type: 3}
       propertyPath: m_Player
       value: 
@@ -16693,16 +16693,16 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 897999982262916821, guid: 9bf9fbb88f373e448837dbb39b301f73, type: 3}
       propertyPath: sceneToLoad.m_sceneName
-      value: 01 Main Menu
+      value: 05 Cutscene - Ending
       objectReference: {fileID: 0}
     - target: {fileID: 897999982262916821, guid: 9bf9fbb88f373e448837dbb39b301f73, type: 3}
       propertyPath: sceneToLoad.m_scenePath
-      value: Assets/Scenes/01 Main Menu.unity
+      value: Assets/Scenes/05 Cutscene - Ending.unity
       objectReference: {fileID: 0}
     - target: {fileID: 897999982262916821, guid: 9bf9fbb88f373e448837dbb39b301f73, type: 3}
       propertyPath: sceneToLoad.d_sceneAsset
       value: 
-      objectReference: {fileID: 102900000, guid: 8c9cfa26abfee488c85f1582747f6a02, type: 3}
+      objectReference: {fileID: 102900000, guid: 35a15424fed933740ad62d867e26e718, type: 3}
     - target: {fileID: 5545337687976960197, guid: 9bf9fbb88f373e448837dbb39b301f73, type: 3}
       propertyPath: m_Name
       value: Door
@@ -16757,6 +16757,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7732242581231761183, guid: 9bf9fbb88f373e448837dbb39b301f73, type: 3}
   m_PrefabInstance: {fileID: 1343899077}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1343899079 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 897999982262916821, guid: 9bf9fbb88f373e448837dbb39b301f73, type: 3}
+  m_PrefabInstance: {fileID: 1343899077}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96cf41bb5f0676c48bcc26d8d8b8179d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Environment.DoorContext
 --- !u!1001 &1376322873
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -31123,11 +31134,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8568640089030637032, guid: bf905545c76e7bc49a4bac76e63e6c01, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -15
+      value: -3
       objectReference: {fileID: 0}
     - target: {fileID: 8568640089030637032, guid: bf905545c76e7bc49a4bac76e63e6c01, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.25
+      value: 0.75
       objectReference: {fileID: 0}
     - target: {fileID: 8568640089030637032, guid: bf905545c76e7bc49a4bac76e63e6c01, type: 3}
       propertyPath: m_LocalPosition.z
