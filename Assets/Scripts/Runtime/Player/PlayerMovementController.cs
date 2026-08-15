@@ -187,6 +187,8 @@ namespace Runtime.Player
                 var hit = _results[i];
                 if (hit.collider == _col) continue;
 
+                if (hit.point.y > bounds.min.y + 0.1f) continue;
+
                 var angle = Vector2.Angle(hit.normal, Vector2.up);
                 if (angle <= groundAngleThreshold)
                 {
