@@ -65,7 +65,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 20d30582d8109bc4d8608f781ae2d640, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -183,6 +183,8 @@ MonoBehaviour:
       Data4: -252687830
     Path: event:/SFX/Footsteps
   m_DefaultGroundType: Grass
+  m_UseOverrideVolume: 0
+  m_OverrideVolume: 1
 --- !u!114 &2803542610051177900
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -268,6 +270,7 @@ GameObject:
   - component: {fileID: -8596467887122877572}
   - component: {fileID: 9012181236307912891}
   - component: {fileID: 1452336554392665996}
+  - component: {fileID: 5633094722331295675}
   m_Layer: 7
   m_Name: Enemy - Beetroot
   m_TagString: Untagged
@@ -448,6 +451,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5eb7171bd446473882b13c791e0012d8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Ranged.RangedHitReceiver
+--- !u!114 &5633094722331295675
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3908075499643660409}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79031861903deca41af3deede755af14, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.VisualEffects.EnemyDissolveOnDeath
+  m_DissolveDuration: 2
+  m_DestroyOnComplete: 1
 --- !u!1 &4023575138924787852
 GameObject:
   m_ObjectHideFlags: 0
