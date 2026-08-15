@@ -82,7 +82,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 5
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 3100137805842148439, guid: 373dc1ed6acbd744fa16b1212a07018b, type: 3}
+  m_Sprite: {fileID: 4127995539256817728, guid: 373dc1ed6acbd744fa16b1212a07018b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -124,14 +124,13 @@ GameObject:
   m_Component:
   - component: {fileID: 4921982701688403694}
   - component: {fileID: 6217323119192313991}
-  - component: {fileID: 3851058453231228168}
   - component: {fileID: 8704769000413299944}
   - component: {fileID: 5101154960485762367}
   - component: {fileID: 5091771259136366250}
   - component: {fileID: 3270172253752438750}
   - component: {fileID: 6944659582038263875}
   - component: {fileID: 1071440933879345426}
-  m_Layer: 2
+  m_Layer: 7
   m_Name: Torch
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -184,34 +183,12 @@ CircleCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0.15}
   m_Radius: 0.3
---- !u!95 &3851058453231228168
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2828731557132048134}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: a48314a6a3a8e3241aa0e29a0d0d2594, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
 --- !u!114 &8704769000413299944
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -224,6 +201,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 337f13a01a6614c49a59eb47dcbb1c53, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.Environment.Torch.TorchContext
+  m_LightUpDelay: 0
   onTorchLighten:
     m_PersistentCalls:
       m_Calls: []
@@ -234,7 +212,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2828731557132048134}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
   m_Name: 
@@ -243,8 +221,8 @@ MonoBehaviour:
   m_LightType: 3
   m_BlendStyleIndex: 0
   m_FalloffIntensity: 0.5
-  m_Color: {r: 1, g: 0.57254905, b: 0.14509805, a: 1}
-  m_Intensity: 4.5
+  m_Color: {r: 0.49056602, g: 0.32280168, b: 0.15503736, a: 1}
+  m_Intensity: 1
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
   m_ApplyToSortingLayers: 796c26b99ba541ab00000000fdac6d3bf5e79622130b326f
@@ -267,8 +245,8 @@ MonoBehaviour:
     m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
-  m_PointLightInnerRadius: 0
-  m_PointLightOuterRadius: 1
+  m_PointLightInnerRadius: 2
+  m_PointLightOuterRadius: 4
   m_ShapeLightParametricSides: 5
   m_ShapeLightParametricAngleOffset: 0
   m_ShapeLightParametricRadius: 1
@@ -312,11 +290,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a79e88dc4f229344494b9beb6e8c56e0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.VisualEffects.TorchVisualController
-  _lightenAtStart: 1
-  _TorchContext: {fileID: 8704769000413299944}
-  _light2D: {fileID: 5101154960485762367}
-  _torchFlicker: {fileID: 5091771259136366250}
-  m_Animator: {fileID: 3851058453231228168}
+  m_StartLit: 1
+  m_TorchContext: {fileID: 8704769000413299944}
+  m_Light2D: {fileID: 0}
+  m_TorchFlicker: {fileID: 5091771259136366250}
+  m_Animator: {fileID: 0}
 --- !u!114 &6944659582038263875
 MonoBehaviour:
   m_ObjectHideFlags: 0

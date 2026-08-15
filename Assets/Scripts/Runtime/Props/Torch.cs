@@ -23,10 +23,10 @@ namespace Runtime.Props
             _health = GetComponent<Health>();
             _context = GetComponent<TorchContext>();
 
-            TorchVisualController visual = GetComponentInChildren<TorchVisualController>();
-            if (visual != null && visual.IsStartLit)
+            var visual = GetComponentInChildren<TorchVisualController>();
+            if (visual != null && visual.isStartLitLit)
             {
-                CleanUp(); 
+                CleanUp();
                 return;
             }
             _health.OnHealthChanged += OnHealthChanged;

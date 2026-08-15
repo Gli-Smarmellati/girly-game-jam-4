@@ -82,15 +82,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8509587615473564625, guid: 9bf9fbb88f373e448837dbb39b301f73, type: 3}
       propertyPath: m_Size.x
-      value: 0.8
+      value: 1.2
       objectReference: {fileID: 0}
     - target: {fileID: 8509587615473564625, guid: 9bf9fbb88f373e448837dbb39b301f73, type: 3}
       propertyPath: m_Offset.x
-      value: 0.4
+      value: 0.12
       objectReference: {fileID: 0}
     - target: {fileID: 9072055746737734683, guid: 9bf9fbb88f373e448837dbb39b301f73, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.122
+      value: 0.175
       objectReference: {fileID: 0}
     - target: {fileID: 9072055746737734683, guid: 9bf9fbb88f373e448837dbb39b301f73, type: 3}
       propertyPath: m_LocalPosition.y

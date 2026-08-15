@@ -8,12 +8,24 @@ namespace Runtime.Environment.Torch
     public class TorchContext : MonoBehaviour
     {
         #region Public Variables
+        [SerializeField] private float m_LightUpDelay;
+
         public UnityEvent onTorchLighten;
         public event Action OnTorchLighten;
         #endregion
 
         #region Public Methods
         public void TriggerTorchLighten()
+        {
+            if (m_LightUpDelay > 0.01f)
+                Invoke(nameof(LightUp), m_LightUpDelay);
+            else
+                LightUp();
+        }
+        #endregion
+
+        #region Private Methods
+        private void LightUp()
         {
             onTorchLighten?.Invoke();
             OnTorchLighten?.Invoke();
