@@ -32458,7 +32458,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 93484406171929316, guid: 8ea95dcd50c422745a222561563b90a9, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3083098183845141883, guid: 8ea95dcd50c422745a222561563b90a9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -32736,7 +32736,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6636943111145876921, guid: 136d260987286c0458b73f2edabf2de8, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -32800,6 +32800,63 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 57da2583754068448abb8b3173c90b1c, type: 3}
+--- !u!1001 &9193739859980284979
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2176843844619441384, guid: b327dd266bf579c459090b45313d8049, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 2176843844619441384, guid: b327dd266bf579c459090b45313d8049, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2176843844619441384, guid: b327dd266bf579c459090b45313d8049, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2176843844619441384, guid: b327dd266bf579c459090b45313d8049, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2176843844619441384, guid: b327dd266bf579c459090b45313d8049, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2176843844619441384, guid: b327dd266bf579c459090b45313d8049, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2176843844619441384, guid: b327dd266bf579c459090b45313d8049, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2176843844619441384, guid: b327dd266bf579c459090b45313d8049, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2176843844619441384, guid: b327dd266bf579c459090b45313d8049, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2176843844619441384, guid: b327dd266bf579c459090b45313d8049, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6941076417033847797, guid: b327dd266bf579c459090b45313d8049, type: 3}
+      propertyPath: m_Name
+      value: Enemy - Blackberry
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b327dd266bf579c459090b45313d8049, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -32809,6 +32866,7 @@ SceneRoots:
   - {fileID: 1470609420}
   - {fileID: 5637602145341267719}
   - {fileID: 4309527294213696584}
+  - {fileID: 9193739859980284979}
   - {fileID: 7118315636462657159}
   - {fileID: 6399885047602187288}
   - {fileID: 1787484146429967554}
