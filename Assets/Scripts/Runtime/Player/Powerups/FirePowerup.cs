@@ -1,5 +1,7 @@
 using CombatSystem.Runtime.Core;
 using CombatSystem.Runtime.Melee;
+using CombatSystem.Runtime.Utility;
+using Runtime.VisualEffects;
 using UnityEngine;
 
 namespace Runtime.Player.Powerups
@@ -13,7 +15,9 @@ namespace Runtime.Player.Powerups
 
         [Header("Settings")]
         [SerializeField] private DamageTypeSO m_DamageType;
-        [SerializeField] private float m_BonusDamage = 2f;
+        [SerializeField] private float m_DamagePerTick = 1f;
+        [SerializeField, Min(0.05f)] private float m_TickInterval = 0.5f;
+        [SerializeField, Min(0.1f)] private float m_BurnDuration = 3f;
         #endregion
 
         #region Behaviour Callbacks
@@ -52,7 +56,17 @@ namespace Runtime.Player.Powerups
             if (!targetHealth.IsAlive())
                 return;
 
-            targetHealth.Damage(m_DamageType, m_BonusDamage);
+            if (targetHealth.TryGetComponent(out DamageOverTime existing))
+                Destroy(existing);
+
+            var dot = targetHealth.gameObject.AddComponent<DamageOverTime>();
+            dot.hideFlags = HideFlags.NotEditable;
+            dot.Set(m_DamageType, m_DamagePerTick, m_TickInterval);
+
+            Destroy(dot, m_BurnDuration);
+
+            if (targetHealth.TryGetComponent(out VfxBurning burning))
+                burning.Show(dot);
         }
         #endregion
 
