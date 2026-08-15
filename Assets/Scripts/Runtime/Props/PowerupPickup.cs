@@ -2,6 +2,7 @@ using System;
 using Runtime.Core;
 using Runtime.Player;
 using Runtime.Player.Powerups;
+using Runtime.Utility;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -24,6 +25,7 @@ namespace Runtime.Props
         [SerializeField] private Animator m_Animator;
         [SerializeField] private GameObject m_InteractionIndicator;
         [SerializeField] private GameObject m_PowerupIcon;
+        [SerializeField] private SpriteSwap m_TableHighlight;
 
         [Header("Settings")]
         [SerializeField] private PowerupType m_Powerup;
@@ -98,6 +100,8 @@ namespace Runtime.Props
                 PlayState(AnimState_Closing);
             else
                 PlayState(AnimState_Closed);
+
+            m_TableHighlight.Set(!_isTaken);
 
             var showOnFocus = _isFocused && !_isTaken;
             m_InteractionIndicator.SetActive(showOnFocus);

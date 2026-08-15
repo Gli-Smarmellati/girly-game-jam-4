@@ -215,6 +215,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8397873310632420894}
   - component: {fileID: 6826128090330051903}
+  - component: {fileID: 4800227046632525706}
   m_Layer: 0
   m_Name: Stand
   m_TagString: Untagged
@@ -297,6 +298,20 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &4800227046632525706
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4038397428282948543}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0415b050972d4cfcb6b9cce71addaba6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Utility.SpriteSwap
+  m_SpriteRenderer: {fileID: 6826128090330051903}
+  m_Swap: {fileID: -2236808645805726626, guid: 0356742b7c2c4aa4a98b9b90dab4d4dc, type: 3}
 --- !u!1 &4772747859686568171
 GameObject:
   m_ObjectHideFlags: 0
@@ -508,6 +523,7 @@ MonoBehaviour:
   m_Animator: {fileID: 1047209114627147251}
   m_InteractionIndicator: {fileID: 2191082580212465461}
   m_PowerupIcon: {fileID: 3501068991784179140}
+  m_TableHighlight: {fileID: 4800227046632525706}
   m_Powerup: 0
   onPickup:
     m_PersistentCalls:
