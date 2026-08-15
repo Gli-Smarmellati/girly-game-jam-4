@@ -54,7 +54,7 @@ Material:
     m_Ints: []
     m_Floats:
     - _EnableExternalAlpha: 0
-    - _Fuzziness: 1.53
+    - _Fuzziness: 0.17
     - _Hue: 0
     - _Range: 0.18
     - _Saturation: 1
