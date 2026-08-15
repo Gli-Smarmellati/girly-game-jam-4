@@ -1,4 +1,5 @@
 using CombatSystem.Runtime.Core;
+using Runtime.VisualEffects;
 using UnityEngine;
 
 namespace Runtime.Player.Powerups
@@ -15,6 +16,9 @@ namespace Runtime.Player.Powerups
 
         [Space]
         [SerializeField] private ContactFilter2D m_TargetFilter;
+
+        [Space]
+        [SerializeField, Min(1)] private int m_VfxCount = 3;
         #endregion
 
         #region Private Variables
@@ -56,6 +60,8 @@ namespace Runtime.Player.Powerups
                     continue;
 
                 health.Damage(m_DamageType, m_Damage);
+                if (_hits[i].TryGetComponent(out VfxAcid acid))
+                    acid.Burst(m_VfxCount);
             }
         }
         #endregion
