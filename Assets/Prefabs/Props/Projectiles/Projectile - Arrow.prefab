@@ -65,10 +65,6 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 22100000, guid: bdab1295b70d53a45bf6b2cdb3523bf4, type: 2}
     - target: {fileID: 6338388778528101602, guid: f148f3b029a41394b873bde8566ec5b4, type: 3}
-      propertyPath: m_lifetime
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 6338388778528101602, guid: f148f3b029a41394b873bde8566ec5b4, type: 3}
       propertyPath: <Damage>k__BackingField
       value: 4
       objectReference: {fileID: 0}

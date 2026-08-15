@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.Events;
 
 namespace Runtime.Environment.Torch
 {
@@ -7,29 +8,16 @@ namespace Runtime.Environment.Torch
     public class TorchContext : MonoBehaviour
     {
         #region Public Variables
+        public UnityEvent onTorchLighten;
         public event Action OnTorchLighten;
-        #endregion
-
-        #region Private Variables
-        #endregion
-
-        #region Properties
-        #endregion
-
-        #region Behaviour Callbacks
         #endregion
 
         #region Public Methods
         public void TriggerTorchLighten()
         {
+            onTorchLighten?.Invoke();
             OnTorchLighten?.Invoke();
         }
-        #endregion
-
-        #region Private Methods
-        #endregion
-
-        #region Event Methods
         #endregion
     }
 }

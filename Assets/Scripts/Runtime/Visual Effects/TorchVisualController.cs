@@ -21,7 +21,7 @@ namespace Runtime.VisualEffects
         [SerializeField] private TorchFlicker _torchFlicker;
         [SerializeField] private Animator m_Animator;
 
-        private static readonly int AnimProp_IsLit = Animator.StringToHash("Is Lit");
+        private static readonly int AnimProp_IsLit = Animator.StringToHash("Lighten");
         #endregion
 
         #region Properties

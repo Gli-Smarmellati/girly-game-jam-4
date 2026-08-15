@@ -32,7 +32,11 @@ namespace Runtime.Environment
         #region Behaviour Callbacks
         private void OnValidate() => m_Rigidbody ??= GetComponentInChildren<Rigidbody2D>();
 
-        private void Awake() => m_Rigidbody.MovePosition(m_DefaultIsOutset ? m_OutsetPosition : m_RestPosition);
+        private void Awake()
+        {
+            var startPos = transform.TransformPoint(m_DefaultIsOutset ? m_OutsetPosition : m_RestPosition);
+            m_Rigidbody.MovePosition(startPos);
+        }
         #endregion
 
         #region Public Methods
@@ -51,12 +55,15 @@ namespace Runtime.Environment
         #region Private Methods
         private IEnumerator SetPositionCoroutine(bool outset)
         {
-            var startPos = transform.TransformPoint(outset ? m_Rigidbody.position : m_RestPosition);
+            var startPos = m_Rigidbody.position;
             var endPos = transform.TransformPoint(outset ? m_OutsetPosition : m_RestPosition);
 
-            _evtInstance = RuntimeManager.CreateInstance(m_MovingEvent);
-            _evtInstance.set3DAttributes(m_Rigidbody.transform.To3DAttributes());
-            _evtInstance.start();
+            if (!m_MovingEvent.IsNull)
+            {
+                _evtInstance = RuntimeManager.CreateInstance(m_MovingEvent);
+                _evtInstance.set3DAttributes(m_Rigidbody.transform.To3DAttributes());
+                _evtInstance.start();
+            }
 
             var t = 0f;
             while (t < m_AnimationTime)
@@ -68,7 +75,8 @@ namespace Runtime.Environment
             }
 
             m_Rigidbody.position = endPos;
-            _evtInstance.stop(STOP_MODE.IMMEDIATE);
+            if (_evtInstance.isValid())
+                _evtInstance.stop(STOP_MODE.IMMEDIATE);
         }
         #endregion
     }
