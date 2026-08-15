@@ -110,7 +110,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6965149568174974740, guid: 4c6b4ed17a160874e82cea10355bc051, type: 3}
       propertyPath: m_text
-      value: Lorem ipsum dolor sit amet
+      value: Lorem ipsum dolor sit amet <sprite name="UI_Key_Space">
       objectReference: {fileID: 0}
     - target: {fileID: 6965149568174974740, guid: 4c6b4ed17a160874e82cea10355bc051, type: 3}
       propertyPath: m_margin.x

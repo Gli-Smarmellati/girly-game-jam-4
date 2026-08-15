@@ -57,6 +57,6 @@ MonoBehaviour:
       type: {class: TutorialInfoSO/TutorialMixedElement, ns: Runtime.UI, asm: Assembly-CSharp}
       data:
         <Image>k__BackingField: {fileID: 4309019796604285726, guid: fad1afc901089d84e8ae07ab92f08d99, type: 3}
-        <Text>k__BackingField: The <color=#ff7fac>Shield</color> allows you to parry
-          enemy attacks, it's perfect when you feel overwhelmed.\nsimply aim with
-          the cursor in the direction of the incoming attack.
+        <Text>k__BackingField: The <color=#ff7fac>Shield</color> allows you to guard
+          from enemy attacks, it's perfect when you feel overwhelmed.\nsimply aim
+          with the cursor in the direction of the incoming attack to block it.
