@@ -224,6 +224,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 337f13a01a6614c49a59eb47dcbb1c53, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.Environment.Torch.TorchContext
+  onTorchLighten:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &5101154960485762367
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -309,7 +312,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a79e88dc4f229344494b9beb6e8c56e0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.VisualEffects.TorchVisualController
-  _lightenAtStart: 0
+  _lightenAtStart: 1
   _TorchContext: {fileID: 8704769000413299944}
   _light2D: {fileID: 5101154960485762367}
   _torchFlicker: {fileID: 5091771259136366250}

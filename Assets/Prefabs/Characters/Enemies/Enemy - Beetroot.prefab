@@ -183,6 +183,8 @@ MonoBehaviour:
       Data4: -252687830
     Path: event:/SFX/Footsteps
   m_DefaultGroundType: Grass
+  m_UseOverrideVolume: 0
+  m_OverrideVolume: 1
 --- !u!114 &2803542610051177900
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -409,7 +411,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9f113eb2dd044d4cb7175b28bc447d2c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Core.Health
-  <MaxHealth>k__BackingField: 3
+  <MaxHealth>k__BackingField: 7
   m_modifiers: []
 --- !u!114 &-8596467887122877572
 MonoBehaviour:

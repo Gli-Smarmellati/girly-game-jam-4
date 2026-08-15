@@ -1,8 +1,12 @@
 using FMOD;
+using FMOD.Studio;
 using FMODUnity;
 using Izinspector.Runtime.Types;
+using Runtime.Core;
+using Runtime.UI;
 using UnityEngine;
 using Debug = UnityEngine.Debug;
+using STOP_MODE = FMOD.Studio.STOP_MODE;
 
 namespace Runtime.Audio
 {
@@ -17,6 +21,10 @@ namespace Runtime.Audio
         [SerializeField] private bool m_Use;
         #endregion
 
+        #region Private Variables
+        private EventInstance _snapshotInstance;
+        #endregion
+
         #region Behaviour Callbacks
         protected override void OnAwaken()
         {
@@ -26,6 +34,27 @@ namespace Runtime.Audio
             SetBusVolume(m_audioSettings.GetDefaultVolumeFor(Bus.Main));
             SetBusVolume(m_audioSettings.GetDefaultVolumeFor(Bus.Music), Bus.Music);
             SetBusVolume(m_audioSettings.GetDefaultVolumeFor(Bus.SFX), Bus.SFX);
+        }
+        #endregion
+
+        #region Private Methods
+        private void SetBusPausedInternal(Bus busId, bool paused)
+        {
+            if (!m_Use)
+                return;
+
+            if (!m_audioSettings.TryGetBusName(busId, out var busName))
+            {
+                if (LogWarning())
+                    Debug.LogWarning($"[AUDIO] Failed to pause\nBus '{busId}' is not valid\n", this);
+                return;
+            }
+
+            var bus = RuntimeManager.GetBus(busName);
+            if (bus.isValid())
+                bus.setPaused(paused);
+            else if (LogWarning())
+                Debug.LogWarning($"[AUDIO] Failed to pause\nBus '{busName}' is not valid\n", this);
         }
         #endregion
 
@@ -92,6 +121,34 @@ namespace Runtime.Audio
             else if (LogWarning())
                 Debug.LogWarning($"[AUDIO] Failed to change volume\nBus '{busName}' is not valid\n", this);
         }
+
+        public void SetSnapshot(Snapshot snapshotId)
+        {
+            if (!m_Use)
+                return;
+
+            var snap = snapshotId switch
+            {
+                Snapshot.Pause => "snapshot:/Pause",
+                _ => null
+            };
+
+            if (_snapshotInstance.isValid())
+            {
+                _snapshotInstance.stop(STOP_MODE.ALLOWFADEOUT);
+                _snapshotInstance.release();
+            }
+
+            if (string.IsNullOrWhiteSpace(snap))
+                return;
+
+            _snapshotInstance = RuntimeManager.CreateInstance(snap);
+            _snapshotInstance.start();
+        }
+
+        public void PauseBus(Bus busId) => SetBusPausedInternal(busId, true);
+
+        public void ResumeBus(Bus busId) => SetBusPausedInternal(busId, false);
         #endregion
     }
 }

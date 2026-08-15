@@ -70,7 +70,11 @@ namespace Runtime.Core
             State = GameState.Playing;
         }
 
-        private void Start() => OnGameStateChanged?.Invoke(State);
+        private void Start()
+        {
+            Debug.Log($"GameManager started as {State}\n");
+            OnGameStateChanged?.Invoke(State);
+        }
 
         protected override void OnBeforeDestroy()
         {

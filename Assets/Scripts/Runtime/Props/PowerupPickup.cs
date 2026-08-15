@@ -3,6 +3,7 @@ using Runtime.Core;
 using Runtime.Player;
 using Runtime.Player.Powerups;
 using UnityEngine;
+using UnityEngine.Events;
 
 namespace Runtime.Props
 {
@@ -17,6 +18,8 @@ namespace Runtime.Props
 
         [Header("Settings")]
         [SerializeField] private PowerupType m_Powerup;
+
+        public UnityEvent onPickup;
 
         public event Action<PlayerInt> OnVanish;
         #endregion
@@ -37,6 +40,7 @@ namespace Runtime.Props
             context.Powerups.Apply(m_Powerup);
             //gameObject.SetActive(false);
             // TODO: when visuals change to pedestal and book, set book sprite to false, then true again when powerup is lost
+            onPickup.Invoke();
         }
 
         public void Focus() => m_InteractionIndicator.SetActive(true);

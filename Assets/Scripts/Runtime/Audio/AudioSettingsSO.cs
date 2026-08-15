@@ -9,6 +9,11 @@ namespace Runtime.Audio
         SFX
     }
 
+    public enum Snapshot {
+        None,
+        Pause
+    }
+
     [CreateAssetMenu(fileName = "New Audio Settings", menuName = "Audio/Audio Settings")]
     public sealed class AudioSettingsSO : ScriptableObject
     {

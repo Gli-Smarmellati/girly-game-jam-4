@@ -51,11 +51,17 @@ namespace Runtime.UI
                 m_PausePage.Show();
             else if (state == GameState.Tutorial)
             {
+                if (!tutorial)
+                    return;
+
                 m_TutorialPage.SetInfo(tutorial);
                 m_TutorialPage.Show();
             }
             else
+            {
                 m_PausePage.Hide();
+                m_TutorialPage.Hide();
+            }
         }
 
         private void OnPageStateChanged(bool isVisible)

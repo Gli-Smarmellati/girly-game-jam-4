@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.Audio.AudioSettingsSO
   m_MainBusName: bus:/Main
   m_MusicBusName: bus:/Main/Music
-  m_SfxBusName: bus:/Main/Sfx
+  m_SfxBusName: bus:/Main/Sfx (All)
   m_MainBusVolume:
     <Name>k__BackingField: mainBusVolume
     <DefaultValue>k__BackingField: 0.5

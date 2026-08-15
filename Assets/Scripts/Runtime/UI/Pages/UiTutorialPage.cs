@@ -20,12 +20,14 @@ namespace Runtime.UI.Pages
         #endregion
 
         #region Behaviour Callbacks
+#if UNITY_EDITOR
         protected override void OnValidate()
         {
             base.OnValidate();
 
             m_Inspector ??= GetComponentInChildren<InspectorControllerBase>();
         }
+#endif
 
         protected override void Awake()
         {
