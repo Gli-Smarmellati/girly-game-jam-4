@@ -323,6 +323,7 @@ GameObject:
   - component: {fileID: 3394257522783015466}
   - component: {fileID: 7067632083905751470}
   - component: {fileID: 1047209114627147251}
+  - component: {fileID: 2467503534197819292}
   m_Layer: 0
   m_Name: Book
   m_TagString: Untagged
@@ -426,6 +427,18 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &2467503534197819292
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4772747859686568171}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 986d9a68fa924b33bc4ba16acec68ddc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Audio.AudioAnimationEvent
 --- !u!1 &8997094388333447226
 GameObject:
   m_ObjectHideFlags: 0

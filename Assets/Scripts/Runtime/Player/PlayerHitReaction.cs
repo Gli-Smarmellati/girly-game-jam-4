@@ -1,5 +1,6 @@
 using CombatSystem.Runtime.Core;
 using CombatSystem.Runtime.Ranged;
+using FMODUnity;
 using UnityEngine;
 
 namespace Runtime.Player
@@ -20,6 +21,9 @@ namespace Runtime.Player
         [Space]
         [SerializeField] private float knockbackForce = 6f;
         [SerializeField, Range(0f, 1f)] private float upwardBias = 0.4f;
+
+        [Space]
+        [SerializeField] private EventReference m_HurtSound;
         #endregion
 
         #region Private Variables
@@ -88,6 +92,7 @@ namespace Runtime.Player
                 return;
 
             _hitPending = true;
+            RuntimeManager.PlayOneShotAttached(m_HurtSound, gameObject);
         }
         #endregion
     }

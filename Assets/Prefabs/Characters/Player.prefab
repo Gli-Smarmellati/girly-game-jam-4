@@ -764,6 +764,13 @@ MonoBehaviour:
   useSlowDown: 1
   knockbackForce: 6
   upwardBias: 0.4
+  m_HurtSound:
+    Guid:
+      Data1: -1651344611
+      Data2: 1100715187
+      Data3: -287678308
+      Data4: -1930895170
+    Path: event:/SFX/Actions/Hurt
 --- !u!114 &1918002716619196088
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2287,6 +2294,10 @@ PrefabInstance:
       propertyPath: m_JumpMultiplier
       value: 1.4
       objectReference: {fileID: 0}
+    - target: {fileID: 553485453946412022, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 973241447796574405, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -2325,6 +2336,18 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 973241447796574405, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2254165905291113767, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2649251684800276149, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2812526333146979496, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3869285603872979514, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}

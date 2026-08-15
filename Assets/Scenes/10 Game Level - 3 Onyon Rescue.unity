@@ -127,6 +127,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1703219694}
     m_Modifications:
+    - target: {fileID: 737878016583060347, guid: e3b4534b3f5c595439796bf38127cc16, type: 3}
+      propertyPath: m_Name
+      value: Platform - Wood 2x (4)
+      objectReference: {fileID: 0}
     - target: {fileID: 6510404878970318018, guid: e3b4534b3f5c595439796bf38127cc16, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2
@@ -166,10 +170,6 @@ PrefabInstance:
     - target: {fileID: 6510404878970318018, guid: e3b4534b3f5c595439796bf38127cc16, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 737878016583060347, guid: e3b4534b3f5c595439796bf38127cc16, type: 3}
-      propertyPath: m_Name
-      value: Platform - Wood 2x (4)
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2892,6 +2892,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 653206598758986198, guid: 7127fa8b62f90c8438f9dfd746bdccb6, type: 3}
+      propertyPath: m_Size.x
+      value: 0.4375
+      objectReference: {fileID: 0}
+    - target: {fileID: 653206598758986198, guid: 7127fa8b62f90c8438f9dfd746bdccb6, type: 3}
+      propertyPath: m_Size.y
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 2382247144118151968, guid: 7127fa8b62f90c8438f9dfd746bdccb6, type: 3}
       propertyPath: m_Name
       value: Player

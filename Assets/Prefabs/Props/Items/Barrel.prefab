@@ -107,6 +107,7 @@ GameObject:
   - component: {fileID: 2471816762313320240}
   - component: {fileID: 4518715204032599590}
   - component: {fileID: 2146697549633982974}
+  - component: {fileID: 419116715428281783}
   m_Layer: 0
   m_Name: Barrel
   m_TagString: Untagged
@@ -286,6 +287,7 @@ MonoBehaviour:
   m_Health: {fileID: 1089713819525428854}
   m_Animator: {fileID: 6255918287571219819}
   m_Highlight: {fileID: 4028152420904389060}
+  m_Decorators: {fileID: 0}
   onBroken:
     m_PersistentCalls:
       m_Calls: []
@@ -313,3 +315,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5eb7171bd446473882b13c791e0012d8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Ranged.RangedHitReceiver
+--- !u!114 &419116715428281783
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7148294449106947323}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 986d9a68fa924b33bc4ba16acec68ddc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Audio.AudioAnimationEvent
