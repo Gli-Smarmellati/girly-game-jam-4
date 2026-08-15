@@ -23,6 +23,7 @@ namespace Runtime.VisualEffects
         private SpriteRenderer[] _renderers;
         private Color[] _originalColors;
         private Coroutine _flashCoroutine;
+        private Color _tint = Color.white;
         #endregion
 
         #region Behaviour Callbacks
@@ -80,6 +81,12 @@ namespace Runtime.VisualEffects
 
             _flashCoroutine = StartCoroutine(FlashCoroutine());
         }
+
+        public void SetTint(Color tint)
+        {
+            _tint = tint;
+            RestoreColors();
+        }
         #endregion
 
         #region Private Methods
@@ -105,7 +112,7 @@ namespace Runtime.VisualEffects
                 if (!_renderers[i])
                     continue;
 
-                _renderers[i].color = Color.Lerp(_originalColors[i], m_FlashColor, strength);
+                _renderers[i].color = Color.Lerp(_originalColors[i] * _tint, m_FlashColor, strength);
             }
         }
 

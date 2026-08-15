@@ -2300,6 +2300,10 @@ PrefabInstance:
       propertyPath: m_HitBox
       value: 
       objectReference: {fileID: 8279862542637175436}
+    - target: {fileID: 8826812249396984425, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+      propertyPath: m_Target
+      value: 
+      objectReference: {fileID: 868922708019757012}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
