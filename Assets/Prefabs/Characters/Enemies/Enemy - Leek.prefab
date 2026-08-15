@@ -18,7 +18,6 @@ GameObject:
   - component: {fileID: -7848134328880906420}
   - component: {fileID: 7450739997832219223}
   - component: {fileID: 3980063966111387132}
-  - component: {fileID: 6950166655602232781}
   - component: {fileID: 8753519839216501974}
   - component: {fileID: 3198368888414099315}
   m_Layer: 7
@@ -217,20 +216,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5eb7171bd446473882b13c791e0012d8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Ranged.RangedHitReceiver
---- !u!114 &6950166655602232781
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 528636730015659708}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 79031861903deca41af3deede755af14, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Runtime.VisualEffects.EnemyDissolveOnDeath
-  m_DissolveDuration: 2
-  m_DestroyOnComplete: 1
 --- !u!114 &8753519839216501974
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -272,6 +257,7 @@ GameObject:
   - component: {fileID: 4875070719577010016}
   - component: {fileID: 1235402866396571625}
   - component: {fileID: 1699508512070347471}
+  - component: {fileID: 4047246290091394637}
   m_Layer: 0
   m_Name: Sprite
   m_TagString: Untagged
@@ -454,6 +440,21 @@ MonoBehaviour:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &4047246290091394637
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2841326135307623904}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79031861903deca41af3deede755af14, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.VisualEffects.EnemyDissolveOnDeath
+  m_EnemyObject: {fileID: 528636730015659708}
+  m_DissolveDuration: 2
+  m_DestroyOnComplete: 1
 --- !u!1 &3122990611304137110
 GameObject:
   m_ObjectHideFlags: 0
@@ -529,6 +530,7 @@ GameObject:
   - component: {fileID: 4648250257747859095}
   - component: {fileID: 3915876646502236584}
   - component: {fileID: 6699679547512452971}
+  - component: {fileID: 6727881596791706028}
   m_Layer: 7
   m_Name: Burning
   m_TagString: Untagged
@@ -632,6 +634,37 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &6727881596791706028
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6066422955694015353}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 2118804124
+      Data2: 1112170039
+      Data3: -1232818248
+      Data4: -1700491631
+    Path: event:/SFX/Actions/Fire Loop
+  Event: 
+  EventPlayTrigger: 11
+  EventStopTrigger: 12
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1 &7463591888703455431
 GameObject:
   m_ObjectHideFlags: 0

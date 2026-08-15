@@ -611,6 +611,14 @@ MonoBehaviour:
   inputBuffer: 0.2
   jumpCanceler: 0.5
   climbingSpeed: 6
+  climbingStepDistance: 0.5
+  climbingSound:
+    Guid:
+      Data1: -1663091082
+      Data2: 1315638294
+      Data3: 2029889408
+      Data4: -252687830
+    Path: event:/SFX/Footsteps
   maxSlowDownTime: 0.25
   groundAngleThreshold: 45
   groundCheckDistance: 0.1
@@ -2360,7 +2368,7 @@ PrefabInstance:
       objectReference: {fileID: 9141156631948577809}
     - target: {fileID: 5456523598329512327, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
       propertyPath: m_FallSpeed
-      value: 1
+      value: 0.6
       objectReference: {fileID: 0}
     - target: {fileID: 5456523598329512327, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
       propertyPath: m_AirflowVfx

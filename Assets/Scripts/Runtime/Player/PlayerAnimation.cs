@@ -184,6 +184,7 @@ namespace Runtime
 
         public void SetWeaponIndex(int weaponIndex)
         {
+            animator.SetBool(SwordSwing, false);
             animator.SetInteger(WeaponIndex, weaponIndex);
             parryBox.gameObject.SetActive(weaponIndex == 3);
         }
@@ -200,6 +201,9 @@ namespace Runtime
 
         public void Attack()
         {
+            if (!HasWeapon())
+                return;
+
             if (IsAttacking())
                 return;
 

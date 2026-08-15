@@ -18,6 +18,7 @@ GameObject:
   - component: {fileID: 1056683693883818659}
   - component: {fileID: 2430893913635445414}
   - component: {fileID: 5680159921150331321}
+  - component: {fileID: 7646346226964308654}
   m_Layer: 0
   m_Name: Sprite
   m_TagString: Untagged
@@ -269,6 +270,21 @@ MonoBehaviour:
   m_hitBoxes:
   - <Id>k__BackingField: spikes
     <HitBoxObject>k__BackingField: {fileID: 6927190029024889795}
+--- !u!114 &7646346226964308654
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 514704182830807220}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79031861903deca41af3deede755af14, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.VisualEffects.EnemyDissolveOnDeath
+  m_EnemyObject: {fileID: 6941076417033847797}
+  m_DissolveDuration: 2
+  m_DestroyOnComplete: 1
 --- !u!1 &602030687419631117
 GameObject:
   m_ObjectHideFlags: 0
@@ -278,6 +294,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5881542415437470198}
+  - component: {fileID: 7453002326990509076}
   m_Layer: 7
   m_Name: Burning
   m_TagString: Untagged
@@ -303,6 +320,37 @@ Transform:
   - {fileID: 872038365905123239}
   m_Father: {fileID: 8268542000943495106}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7453002326990509076
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 602030687419631117}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 2118804124
+      Data2: 1112170039
+      Data3: -1232818248
+      Data4: -1700491631
+    Path: event:/SFX/Actions/Fire Loop
+  Event: 
+  EventPlayTrigger: 11
+  EventStopTrigger: 12
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1 &1782894472124234330
 GameObject:
   m_ObjectHideFlags: 0
@@ -772,7 +820,6 @@ GameObject:
   - component: {fileID: 17743392696671337}
   - component: {fileID: 2680485003236099166}
   - component: {fileID: 7146374294200907094}
-  - component: {fileID: 7661015065386153993}
   - component: {fileID: 661964762518170643}
   - component: {fileID: 2690783645183593096}
   m_Layer: 7
@@ -955,20 +1002,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5eb7171bd446473882b13c791e0012d8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Ranged.RangedHitReceiver
---- !u!114 &7661015065386153993
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6941076417033847797}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 79031861903deca41af3deede755af14, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Runtime.VisualEffects.EnemyDissolveOnDeath
-  m_DissolveDuration: 2
-  m_DestroyOnComplete: 1
 --- !u!114 &661964762518170643
 MonoBehaviour:
   m_ObjectHideFlags: 0

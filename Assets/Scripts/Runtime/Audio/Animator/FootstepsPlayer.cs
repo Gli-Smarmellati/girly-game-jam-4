@@ -31,6 +31,10 @@ namespace Runtime.Audio
         #endregion
 
         #region Public Methods
+        public void OverrideEvent(EventReference eventReference) => m_FootstepsSound = eventReference;
+
+        public void ResetGroundType() => _groundType = m_DefaultGroundType;
+
         public void ChangeGroundType(string typeId) => _groundType = typeId;
 
         public void PlayFootstep(AnimationEvent evt)

@@ -1,4 +1,7 @@
 using System.Collections;
+using FMODUnity;
+using Runtime.Audio;
+using Runtime.Props;
 using SmartUI.Runtime.UI.Utility;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -23,6 +26,8 @@ namespace Runtime.Player
 
         [Space]
         [SerializeField] private float climbingSpeed = 2f;
+        [SerializeField] private float climbingStepDistance = 0.2f;
+        [SerializeField] private EventReference climbingSound;
 
         [Space]
         [SerializeField] private float maxSlowDownTime = 0.25f;
@@ -35,6 +40,8 @@ namespace Runtime.Player
         #endregion
 
         #region Private Variables
+        private FootstepsPlayer _footstepsPlayer;
+
         private Vector2 _velocity;
 
         private InputAction _moveAction;
@@ -64,6 +71,10 @@ namespace Runtime.Player
         #region Behaviour Callbacks
         private void Awake()
         {
+            _footstepsPlayer = gameObject.AddComponent<FootstepsPlayer>();
+            _footstepsPlayer.hideFlags = HideFlags.NotEditable;
+            _footstepsPlayer.OverrideEvent(climbingSound);
+
             _rb = GetComponent<Rigidbody2D>();
             _col = GetComponent<Collider2D>();
 
@@ -85,6 +96,22 @@ namespace Runtime.Player
             _moveAction.Enable();
             _jumpAction.Enable();
             _dropAction.Enable();
+        }
+
+        private float _lastPosY;
+        private void Update()
+        {
+            if (!_onLadder)
+                return;
+
+            var dist = Mathf.Abs(_lastPosY - transform.position.y);
+            Debug.Log($"Distance: {dist} ({dist/climbingStepDistance} %)\n");
+            if (dist < climbingStepDistance)
+                return;
+
+            _lastPosY = transform.position.y;
+            _footstepsPlayer.PlayFootstep(null);
+            Debug.Log("Playing ladder sound\n", this);
         }
 
         private void FixedUpdate()
@@ -129,14 +156,24 @@ namespace Runtime.Player
 
         private void OnTriggerEnter2D(Collider2D other)
         {
-            if (other.CompareTag("Ladder"))
-                _onLadder = true;
+            if (!other.CompareTag("Ladder"))
+                return;
+
+            _onLadder = true;
+            if (other.TryGetComponent(out Ladder ladder))
+            {
+                Debug.Log($"Stepped on ladder: {ladder.name}\n", ladder);
+                _footstepsPlayer.ChangeGroundType(ladder.GetMaterial());
+            }
         }
 
         private void OnTriggerExit2D(Collider2D other)
         {
-            if (other.CompareTag("Ladder"))
-                _onLadder = false;
+            if (!other.CompareTag("Ladder"))
+                return;
+
+            _onLadder = false;
+            _footstepsPlayer.ResetGroundType();
         }
 
         private void OnDisable()

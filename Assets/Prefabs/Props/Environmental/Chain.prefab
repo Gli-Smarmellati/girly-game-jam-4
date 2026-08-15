@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 429597792139208822}
   - component: {fileID: 8769863386120978345}
   - component: {fileID: 7446292170569773913}
+  - component: {fileID: 443159988676144441}
   m_Layer: 0
   m_Name: Chain
   m_TagString: Ladder
@@ -155,3 +156,16 @@ MonoBehaviour:
   m_BoxCollider: {fileID: 8769863386120978345}
   m_OffsetToBottom: 1
   m_Padding: {x: 0, y: 0}
+--- !u!114 &443159988676144441
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 67225155169586270}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bbf0d03b47840be992faefd96640e4e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Props.Ladder
+  m_materialType: Chain
