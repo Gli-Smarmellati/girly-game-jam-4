@@ -34,6 +34,12 @@ namespace Runtime.Player
             _dropWeaponAction = inputActions.FindAction("DropWeapon");
             _dropWeaponAction.performed += OnDropWeapon;
         }
+
+        private void OnDestroy()
+        {
+            _attackAction.performed -= OnAttack;
+            _dropWeaponAction.performed -= OnDropWeapon;
+        }
         #endregion
 
         #region Public Methods
