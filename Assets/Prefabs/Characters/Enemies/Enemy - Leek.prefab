@@ -18,6 +18,7 @@ GameObject:
   - component: {fileID: -7848134328880906420}
   - component: {fileID: 7450739997832219223}
   - component: {fileID: 3980063966111387132}
+  - component: {fileID: 6950166655602232781}
   m_Layer: 7
   m_Name: Enemy - Leek
   m_TagString: Untagged
@@ -213,6 +214,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5eb7171bd446473882b13c791e0012d8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Ranged.RangedHitReceiver
+--- !u!114 &6950166655602232781
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 528636730015659708}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79031861903deca41af3deede755af14, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.VisualEffects.EnemyDissolveOnDeath
+  m_DissolveDuration: 2
+  m_DestroyOnComplete: 1
 --- !u!1 &2841326135307623904
 GameObject:
   m_ObjectHideFlags: 0
@@ -276,7 +291,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 20d30582d8109bc4d8608f781ae2d640, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
