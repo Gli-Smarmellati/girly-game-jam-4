@@ -8,6 +8,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 6281162878683484943, guid: 98cf0e5a6f5ecd44aada513420b48795, type: 3}
+      propertyPath: m_Size.x
+      value: 0.07
+      objectReference: {fileID: 0}
+    - target: {fileID: 6281162878683484943, guid: 98cf0e5a6f5ecd44aada513420b48795, type: 3}
+      propertyPath: m_Size.y
+      value: 0.08
+      objectReference: {fileID: 0}
+    - target: {fileID: 6281162878683484943, guid: 98cf0e5a6f5ecd44aada513420b48795, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -5073515664442061336, guid: 4b3cd1cab4937fc4d836977b3e711314, type: 3}
+    - target: {fileID: 6281162878683484943, guid: 98cf0e5a6f5ecd44aada513420b48795, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6314771251763087427, guid: 98cf0e5a6f5ecd44aada513420b48795, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 2338622094353035866, guid: 4b3cd1cab4937fc4d836977b3e711314, type: 3}
     - target: {fileID: 6861034552900660470, guid: 98cf0e5a6f5ecd44aada513420b48795, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

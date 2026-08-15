@@ -22,6 +22,7 @@ namespace Runtime.Props
         [Header("References")]
         [SerializeField] private Animator m_Animator;
         [SerializeField] private GameObject m_InteractionIndicator;
+        [SerializeField] private GameObject m_PowerupIcon;
 
         [Header("Settings")]
         [SerializeField] private PowerupType m_Powerup;
@@ -94,7 +95,9 @@ namespace Runtime.Props
             else
                 PlayState(AnimState_Closed);
 
-            m_InteractionIndicator.SetActive(_isFocused && !_isTaken);
+            var showOnFocus = _isFocused && !_isTaken;
+            m_InteractionIndicator.SetActive(showOnFocus);
+            m_PowerupIcon.SetActive(showOnFocus);
         }
 
         private void PlayState(int state)
