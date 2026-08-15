@@ -23,6 +23,7 @@ namespace Runtime.Props
 
         [Space]
         [SerializeField] private GameObject m_Highlight;
+        [SerializeField] private GameObject m_Decorators;
 
         public UnityEvent onBroken;
 
@@ -85,6 +86,7 @@ namespace Runtime.Props
         {
             if (_collider)
                 Destroy(_collider);
+            Destroy(m_Decorators);
 
             m_Animator.SetTrigger(AnimProp_Break);
             enabled = false;

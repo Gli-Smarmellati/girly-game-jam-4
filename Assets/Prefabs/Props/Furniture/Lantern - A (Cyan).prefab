@@ -10,7 +10,27 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 6329611174343166130, guid: 0fa166f7c4bd9d74e87478eb59e7709d, type: 3}
       propertyPath: m_Name
-      value: Lantern - A (Cyan) Variant
+      value: Lantern - A (Cyan)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6627139429133808826, guid: 0fa166f7c4bd9d74e87478eb59e7709d, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6627139429133808826, guid: 0fa166f7c4bd9d74e87478eb59e7709d, type: 3}
+      propertyPath: m_Color.g
+      value: 0.7647059
+      objectReference: {fileID: 0}
+    - target: {fileID: 6627139429133808826, guid: 0fa166f7c4bd9d74e87478eb59e7709d, type: 3}
+      propertyPath: m_Color.r
+      value: 0.27058825
+      objectReference: {fileID: 0}
+    - target: {fileID: 6627139429133808826, guid: 0fa166f7c4bd9d74e87478eb59e7709d, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6627139429133808826, guid: 0fa166f7c4bd9d74e87478eb59e7709d, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7923769084752520148, guid: 0fa166f7c4bd9d74e87478eb59e7709d, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'

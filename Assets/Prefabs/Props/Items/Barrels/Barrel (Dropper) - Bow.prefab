@@ -432,6 +432,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4562599216704746126, guid: d62d21241b355314ca87546345344165, type: 3}
+      propertyPath: m_Decorators
+      value: 
+      objectReference: {fileID: 650816346592905074}
     - target: {fileID: 6948893323212991808, guid: d62d21241b355314ca87546345344165, type: 3}
       propertyPath: 'm_ObjectsToDropPrefabs.Array.data[0]'
       value: 

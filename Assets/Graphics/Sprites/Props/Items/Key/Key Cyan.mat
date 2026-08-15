@@ -54,18 +54,18 @@ Material:
     m_Ints: []
     m_Floats:
     - _EnableExternalAlpha: 0
-    - _Fuzziness: 3
+    - _Fuzziness: 1
     - _Hue: 0.1
-    - _Range: 0
-    - _Saturation: 1.6
-    - _Value: -2
+    - _Range: 0.28
+    - _Saturation: 1.5
+    - _Value: -0.5
     - _ZWrite: 0
     m_Colors:
     - White: {r: 1, g: 1, b: 1, a: 1}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _ColorToSwap: {r: 1, g: 0.49411768, b: 0.6784314, a: 1}
     - _RendererColor: {r: 1, g: 1, b: 1, a: 1}
-    - _SwappingColor: {r: 0.58431375, g: 0.98039216, b: 0.7492556, a: 1}
+    - _SwappingColor: {r: 0.2783019, g: 1, b: 0.6851031, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &3698456728741520339
