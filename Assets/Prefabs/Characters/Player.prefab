@@ -1442,163 +1442,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.Utility.FlipTransformByScale
   m_Target: {fileID: 6936005165749911041}
---- !u!1 &5755137255737140902
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 8098832747378149450}
-  - component: {fileID: 6337531315665146473}
-  m_Layer: 6
-  m_Name: HigherJump
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!4 &8098832747378149450
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5755137255737140902}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 6707998212883635012}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &6337531315665146473
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5755137255737140902}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0cb7b3bd7e780e24c951792d295f26f9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Runtime.HigherJumpPowerup
-  m_Type: 1
-  m_Movement: {fileID: 9141156631948577809}
-  m_JumpMultiplier: 1.2
---- !u!1 &5780137524619729561
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 6793503085010521282}
-  - component: {fileID: 1958866176462279174}
-  m_Layer: 6
-  m_Name: Glide
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!4 &6793503085010521282
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5780137524619729561}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 6707998212883635012}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1958866176462279174
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5780137524619729561}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 732af0e8d06b28f4b8a2a1719e2dec26, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Player.Powerups.GlidePowerup
-  m_Type: 5
-  m_Movement: {fileID: 9141156631948577809}
-  m_FallSpeed: 1.5
---- !u!1 &6284875754940008567
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 949559409897374312}
-  - component: {fileID: 996427587597323745}
-  m_Layer: 6
-  m_Name: Stink
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!4 &949559409897374312
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6284875754940008567}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.7, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 6707998212883635012}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &996427587597323745
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6284875754940008567}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f6f884244645b3c4b8512ae41e1f48b7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Player.Powerups.StinkPowerup
-  m_Type: 2
-  m_DamageType: {fileID: 11400000, guid: 590d777ab24ce8b4cb83d3727469f744, type: 2}
-  m_Damage: 1
-  m_Radius: 2.5
-  m_Interval: 0.5
-  m_TargetFilter:
-    useTriggers: 0
-    useLayerMask: 1
-    useDepth: 0
-    useOutsideDepth: 0
-    useNormalAngle: 0
-    useOutsideNormalAngle: 0
-    layerMask:
-      serializedVersion: 2
-      m_Bits: 128
-    minDepth: 0
-    maxDepth: 0
-    minNormalAngle: 0
-    maxNormalAngle: 0
 --- !u!1 &7275133752573563203
 GameObject:
   m_ObjectHideFlags: 0
@@ -1630,42 +1473,6 @@ Transform:
   m_Children:
   - {fileID: 2726709385001016602}
   m_Father: {fileID: 7484235663355011041}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &7288033542051326395
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 6707998212883635012}
-  m_Layer: 6
-  m_Name: $ Powerups
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &6707998212883635012
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7288033542051326395}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 8098832747378149450}
-  - {fileID: 949559409897374312}
-  - {fileID: 8006965599274868050}
-  - {fileID: 8546358815893497362}
-  - {fileID: 6793503085010521282}
-  m_Father: {fileID: 6338846341260983270}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &7603597927083010545
 GameObject:
@@ -2192,101 +1999,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 6338846341260983270}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &8381820662265181492
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 8006965599274868050}
-  - component: {fileID: 6093669319481897350}
-  m_Layer: 6
-  m_Name: Fire
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!4 &8006965599274868050
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8381820662265181492}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 6707998212883635012}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &6093669319481897350
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8381820662265181492}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 34185a3bd39566043be50a59c9318cde, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Player.Powerups.FirePowerup
-  m_Type: 3
-  m_HitBox: {fileID: 8279862542637175436}
-  m_DamageType: {fileID: 11400000, guid: f1c96f18aa0ee8c4c9c71e73c84aaa57, type: 2}
-  m_BonusDamage: 2
---- !u!1 &8619367321067065129
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 8546358815893497362}
-  - component: {fileID: 496508238612274478}
-  m_Layer: 6
-  m_Name: Cry
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!4 &8546358815893497362
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8619367321067065129}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 6707998212883635012}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &496508238612274478
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8619367321067065129}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 092024ad890a0284d988a8831b645da9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Player.Powerups.CryPowerup
-  m_Type: 4
-  m_HitBox: {fileID: 8279862542637175436}
-  m_StunDuration: 1.5
 --- !u!1 &8916871209826011630
 GameObject:
   m_ObjectHideFlags: 0
@@ -2319,3 +2031,136 @@ Transform:
   - {fileID: 1400304361203123811}
   m_Father: {fileID: 7728986948795241886}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &5806895999477109633
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 6338846341260983270}
+    m_Modifications:
+    - target: {fileID: 290256573917454855, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+      propertyPath: m_HitBox
+      value: 
+      objectReference: {fileID: 8279862542637175436}
+    - target: {fileID: 532922300922249704, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+      propertyPath: m_Movement
+      value: 
+      objectReference: {fileID: 9141156631948577809}
+    - target: {fileID: 973241447796574405, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 973241447796574405, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 973241447796574405, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 973241447796574405, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 973241447796574405, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 973241447796574405, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 973241447796574405, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 973241447796574405, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 973241447796574405, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 973241447796574405, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3869285603872979514, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+      propertyPath: m_Name
+      value: $ Powerups
+      objectReference: {fileID: 0}
+    - target: {fileID: 5456523598329512327, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+      propertyPath: m_Movement
+      value: 
+      objectReference: {fileID: 9141156631948577809}
+    - target: {fileID: 6230112957644295855, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+      propertyPath: m_HitBox
+      value: 
+      objectReference: {fileID: 8279862542637175436}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+--- !u!114 &496508238612274478 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6230112957644295855, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+  m_PrefabInstance: {fileID: 5806895999477109633}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 092024ad890a0284d988a8831b645da9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Player.Powerups.CryPowerup
+--- !u!114 &996427587597323745 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6719995963950964320, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+  m_PrefabInstance: {fileID: 5806895999477109633}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6f884244645b3c4b8512ae41e1f48b7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Player.Powerups.StinkPowerup
+--- !u!114 &1958866176462279174 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5456523598329512327, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+  m_PrefabInstance: {fileID: 5806895999477109633}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 732af0e8d06b28f4b8a2a1719e2dec26, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Player.Powerups.GlidePowerup
+--- !u!114 &6093669319481897350 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 290256573917454855, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+  m_PrefabInstance: {fileID: 5806895999477109633}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34185a3bd39566043be50a59c9318cde, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Player.Powerups.FirePowerup
+--- !u!114 &6337531315665146473 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 532922300922249704, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+  m_PrefabInstance: {fileID: 5806895999477109633}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cb7b3bd7e780e24c951792d295f26f9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.HigherJumpPowerup
+--- !u!4 &6707998212883635012 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 973241447796574405, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+  m_PrefabInstance: {fileID: 5806895999477109633}
+  m_PrefabAsset: {fileID: 0}
