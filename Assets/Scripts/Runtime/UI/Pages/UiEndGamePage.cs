@@ -40,6 +40,12 @@ namespace Runtime.UI.Pages
 
             gameObject.SetActive(false);
         }
+
+        protected override void OnDestroy()
+        {
+            GameManager.OnGameEnd -= OnGameLost;
+            base.OnDestroy();
+        }
         #endregion
 
         #region Public Methods

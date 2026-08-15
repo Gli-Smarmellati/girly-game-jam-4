@@ -101,6 +101,7 @@ MonoBehaviour:
   m_surviveSceneChanges: 0
   m_PlayerHealth: {fileID: 1521600765870838180}
   m_PlayerKeys: {fileID: 3556907084959353082}
+  m_HealthVignette: {fileID: 7823964479014918942}
 --- !u!1001 &2182306794127136016
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -214,6 +215,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 5226632287291878563, guid: 1c5988f239c87204faf7cad844246401, type: 3}
   m_PrefabInstance: {fileID: 2182306794127136016}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &7823964479014918942 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8276862168296312334, guid: 1c5988f239c87204faf7cad844246401, type: 3}
+  m_PrefabInstance: {fileID: 2182306794127136016}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ef6fff3b255b9845ba23424c0fbc279, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.UI.Elements.UiHealthVignette
 --- !u!1001 &7344779911640590260
 PrefabInstance:
   m_ObjectHideFlags: 0
