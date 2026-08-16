@@ -1,10 +1,12 @@
 using System.Collections.Generic;
 using System.Linq;
+using FMOD;
 using FMOD.Studio;
 using FMODUnity;
 using UnityEngine;
 using UnityEngine.Playables;
 using UnityEngine.Timeline;
+using Debug = UnityEngine.Debug;
 
 namespace ThirtyFivePlus.Timeline.Runtime.Animations {
     [RequireComponent(typeof(PlayableDirector))]
@@ -14,6 +16,7 @@ namespace ThirtyFivePlus.Timeline.Runtime.Animations {
         [SerializeField] private PlayableDirector m_PlayableDirector;
 
         [Header("Settings")]
+        [SerializeField] private bool m_AutoStartMusic = true;
         [SerializeField] private EventReference m_MusicEvent;
         #endregion
 
@@ -30,16 +33,13 @@ namespace ThirtyFivePlus.Timeline.Runtime.Animations {
         private void OnValidate() => m_PlayableDirector = GetComponent<PlayableDirector>();
 
         private void Awake() {
-            _musicEventInstance = RuntimeManager.CreateInstance(m_MusicEvent);
-            _musicEventInstance.start();
+            if (m_AutoStartMusic)
+                StartMusic();
 
             FetchMarkers();
         }
 
-        private void OnDestroy() {
-            _musicEventInstance.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
-            _musicEventInstance.release();
-        }
+        private void OnDestroy() => StopMusic();
         #endregion
 
         #region Public Methods
@@ -48,6 +48,22 @@ namespace ThirtyFivePlus.Timeline.Runtime.Animations {
             var m = _markers.Find(m => m.time >= t);
             var result = _musicEventInstance.setParameterByName(m.FmodParameterName, m.FmodParameterValue);
             Debug.Log($"Parameter: {m.FmodParameterName}\nValue: {m.FmodParameterValue}\nResult: {result}\n", this);
+        }
+
+        public void StartMusic() {
+            if (_musicEventInstance.isValid() && _musicEventInstance.getPlaybackState(out var state) == RESULT.OK && state != PLAYBACK_STATE.PLAYING)
+                return;
+
+            _musicEventInstance = RuntimeManager.CreateInstance(m_MusicEvent);
+            _musicEventInstance.start();
+        }
+
+        public void StopMusic() {
+            if (!_musicEventInstance.isValid())
+                return;
+
+            _musicEventInstance.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
+            _musicEventInstance.release();
         }
         #endregion
 

@@ -323,6 +323,7 @@ GameObject:
   - component: {fileID: 6717984038553745069}
   - component: {fileID: 2125135437866966124}
   - component: {fileID: 6633276349403180163}
+  - component: {fileID: 5687543368864066670}
   m_Layer: 0
   m_Name: '@ Cutscene 02 - Ending'
   m_TagString: Untagged
@@ -417,6 +418,7 @@ MonoBehaviour:
     m_Signals:
     - {fileID: 11400000, guid: 4f4538a5ab00ce845b0992e26ee8bb1a, type: 2}
     - {fileID: 11400000, guid: 66b330895e93dde49adc2b26cc932f0a, type: 2}
+    - {fileID: 11400000, guid: f87f7c3c24f5b5242b6b310e8a795566, type: 2}
     m_Events:
     - m_PersistentCalls:
         m_Calls:
@@ -448,6 +450,21 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
+    - m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 5687543368864066670}
+          m_TargetAssemblyTypeName: ThirtyFivePlus.Timeline.Runtime.Animations.TimelineFmodHelper,
+            Assembly-CSharp
+          m_MethodName: StartMusic
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
 --- !u!114 &6633276349403180163
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -469,6 +486,27 @@ MonoBehaviour:
       Data3: 376911786
       Data4: -1659193574
     Path: event:/UI/Dialog Pop
+--- !u!114 &5687543368864066670
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2210177288874200077}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77ae194200144a828d6649fde02ae70e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ThirtyFivePlus.Timeline.Runtime.Animations.TimelineFmodHelper
+  m_PlayableDirector: {fileID: 6717984038553745069}
+  m_AutoStartMusic: 0
+  m_MusicEvent:
+    Guid:
+      Data1: -665904605
+      Data2: 1199722756
+      Data3: -1984494702
+      Data4: -92915847
+    Path: event:/Soundtracks/Cutscene 02
 --- !u!1 &2760739154448897437
 GameObject:
   m_ObjectHideFlags: 0
