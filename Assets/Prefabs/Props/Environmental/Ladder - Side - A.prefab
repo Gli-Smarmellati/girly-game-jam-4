@@ -16,6 +16,10 @@ PrefabInstance:
       propertyPath: m_Padding.x
       value: 0.1
       objectReference: {fileID: 0}
+    - target: {fileID: 3735714072278875874, guid: 56e0a4394e2a55f46af816b3a815c9d3, type: 3}
+      propertyPath: m_Padding.y
+      value: 0.8
+      objectReference: {fileID: 0}
     - target: {fileID: 3984749242441049658, guid: 56e0a4394e2a55f46af816b3a815c9d3, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.0094
@@ -70,7 +74,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8892001425301518558, guid: 56e0a4394e2a55f46af816b3a815c9d3, type: 3}
       propertyPath: m_Size.y
-      value: 4.4
+      value: 4.8
       objectReference: {fileID: 0}
     - target: {fileID: 8892001425301518558, guid: 56e0a4394e2a55f46af816b3a815c9d3, type: 3}
       propertyPath: m_Offset.x
