@@ -32,6 +32,13 @@ namespace ThirtyFivePlus.Timeline.Runtime.Animations {
             m_PlayableDirector.Resume();
             m_HintObject.SetActive(false);
         }
+
+        public void SkipTimeline() {
+            m_PlayableDirector.timeUpdateMode = DirectorUpdateMode.Manual;
+            m_PlayableDirector.time = m_PlayableDirector.duration;
+            m_PlayableDirector.Evaluate();
+            m_PlayableDirector.Stop();
+        }
         #endregion
     }
 }
