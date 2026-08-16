@@ -83,7 +83,6 @@ namespace Runtime.UI.Elements {
         #region Event Methods
         private void OnKeysChanged(int count)
         {
-            Debug.Log($"Keys: {count}\n", this);
             for (var i = 0; i < _keys.Count; i++)
                 _keys[i].SetIsOwned(i < count);
         }

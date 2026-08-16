@@ -72,7 +72,7 @@ namespace Runtime.Core
 
         private void Start()
         {
-            Debug.Log($"GameManager started as {State}\n");
+            if (LogInfo()) Debug.Log($"GameManager started as {State}\n");
             OnGameStateChanged?.Invoke(State);
         }
 
@@ -94,7 +94,7 @@ namespace Runtime.Core
         {
             if (State != GameState.Playing)
             {
-                Debug.LogWarning("Couldn't pause the game\nGame is not running\n", this);
+                if (LogWarning()) Debug.LogWarning("Couldn't pause the game\nGame is not running\n", this);
                 return;
             }
 
@@ -107,7 +107,7 @@ namespace Runtime.Core
         {
             if (State != GameState.Paused && State != GameState.Tutorial)
             {
-                Debug.LogWarning("Couldn't resume the game\nGame is not paused\n", this);
+                if (LogWarning()) Debug.LogWarning("Couldn't resume the game\nGame is not paused\n", this);
                 return;
             }
 
@@ -120,7 +120,7 @@ namespace Runtime.Core
         {
             if (State != GameState.Playing && State != GameState.Tutorial)
             {
-                Debug.LogWarning("Couldn't request tutorial\nGame is not running and it's not in a tutorial either\n", this);
+                if (LogWarning()) Debug.LogWarning("Couldn't request tutorial\nGame is not running and it's not in a tutorial either\n", this);
                 return;
             }
 
@@ -133,7 +133,7 @@ namespace Runtime.Core
         {
             if (State == GameState.GameOver)
             {
-                Debug.LogWarning("Game is already over\n", this);
+                if (LogWarning()) Debug.LogWarning("Game is already over\n", this);
                 return;
             }
 
@@ -145,7 +145,7 @@ namespace Runtime.Core
         {
             if (State == GameState.GameOver)
             {
-                Debug.LogWarning("Game is already over\n", this);
+                if (LogWarning()) Debug.LogWarning("Game is already over\n", this);
                 return;
             }
 
