@@ -1,8 +1,11 @@
 using System;
 using Izinspector.Runtime.PropertyAttributes.Filters;
+using Izinspector.Runtime.Types;
+using JetBrains.Annotations;
 using Runtime.Core;
 using Runtime.Player;
 using UnityEngine;
+using UnityEngine.Events;
 
 namespace Runtime.Props
 {
@@ -14,10 +17,13 @@ namespace Runtime.Props
         #region Public Variables
         [Header("References")]
         [SerializeField] private Animator m_Animator;
+        [SerializeField] private AnimatorEventDispatcher m_Dispatcher;
         [SerializeField] private Collider2D m_TriggerCollider;
 
         [Space]
         [SerializeField] private GameObject m_Highlight;
+
+        public UnityEvent onOpened;
 
         public event Action<PlayerInt> OnVanish;
         #endregion
@@ -30,9 +36,25 @@ namespace Runtime.Props
         #endregion
 
         #region Behaviour Callbacks
+        private void OnValidate()
+        {
+            if (!m_Animator)
+                m_Animator = GetComponentInChildren<Animator>();
+
+            if (!m_TriggerCollider)
+                m_TriggerCollider = GetComponent<Collider2D>();
+        }
+
+        private void Awake()
+        {
+            m_Dispatcher.OnDispatch += OnDispatch;
+            Unfocus();
+        }
+
         private void OnDisable()
         {
             m_TriggerCollider.enabled = false;
+            Unfocus();
             OnVanish?.Invoke(this);
         }
         #endregion
@@ -49,17 +71,15 @@ namespace Runtime.Props
         #endregion
 
         #region Public Methods
-        [AnimationEvent]
-        public void OnOpened()
-        {
-            // TODO - Idk drop loot?
-        }
+        [AnimationEvent, UsedImplicitly]
+        public void OnOpened() => onOpened?.Invoke();
         #endregion
 
         #region Private Methods
         #endregion
 
         #region Event Methods
+        private void OnDispatch(AnimationEvent evt) => onOpened?.Invoke();
         #endregion
     }
 }
