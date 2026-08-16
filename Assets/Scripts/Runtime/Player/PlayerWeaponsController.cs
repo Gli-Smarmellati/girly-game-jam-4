@@ -10,6 +10,8 @@ namespace Runtime.Player
         #region Public Variables
         [Header("References")]
         [SerializeField] private InputActionAsset inputActions;
+
+        public event System.Action<int> OnWeaponChanged;
         #endregion
 
         #region Private Variables
@@ -78,10 +80,17 @@ namespace Runtime.Player
         private void TakeWeapon()
         {
             var data = CurrentWeapon.GetData();
-            _context.PlayerAnimation.SetWeaponIndex(data.GetAnimatorIndex());
+            var weaponIndex = data.GetAnimatorIndex();
+
+            _context.PlayerAnimation.SetWeaponIndex(weaponIndex);
+            OnWeaponChanged?.Invoke(weaponIndex);
         }
 
-        private void ClearWeapon() => _context.PlayerAnimation.SetWeaponIndex(0);
+        private void ClearWeapon()
+        {
+            _context.PlayerAnimation.SetWeaponIndex(0);
+            OnWeaponChanged?.Invoke(0);
+        }
         #endregion
     }
 }

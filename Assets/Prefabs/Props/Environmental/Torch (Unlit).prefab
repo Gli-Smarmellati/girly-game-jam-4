@@ -13,6 +13,10 @@ PrefabInstance:
       value: Torch (Unlit)
       objectReference: {fileID: 0}
     - target: {fileID: 3270172253752438750, guid: 7c437fbbaf7a4d54c9301c7655bf6930, type: 3}
+      propertyPath: m_StartLit
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3270172253752438750, guid: 7c437fbbaf7a4d54c9301c7655bf6930, type: 3}
       propertyPath: _lightenAtStart
       value: 0
       objectReference: {fileID: 0}
@@ -20,6 +24,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 3100137805842148439, guid: 373dc1ed6acbd744fa16b1212a07018b, type: 3}
+    - target: {fileID: 4640022726493711149, guid: 7c437fbbaf7a4d54c9301c7655bf6930, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
     - target: {fileID: 4921982701688403694, guid: 7c437fbbaf7a4d54c9301c7655bf6930, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

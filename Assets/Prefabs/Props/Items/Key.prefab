@@ -290,6 +290,13 @@ MonoBehaviour:
   m_WeaponAnimatedIcon: {fileID: 8687020110298986961}
   m_ManualPickUp: 1
   m_KeysGiven: 1
+  m_PickupEvent:
+    Guid:
+      Data1: 57562361
+      Data2: 1097648662
+      Data3: 1385363646
+      Data4: 1761813931
+    Path: event:/SFX/Props/Item Pickup
   m_DropEvent:
     Guid:
       Data1: -1058060333
@@ -297,6 +304,9 @@ MonoBehaviour:
       Data3: 243479709
       Data4: 2065227442
     Path: event:/SFX/Props/Key Drop
+  onPickup:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &5613088000078371254
 GameObject:
   m_ObjectHideFlags: 0

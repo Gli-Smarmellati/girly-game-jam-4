@@ -3,6 +3,7 @@ using Runtime.Core;
 using Runtime.Player;
 using Runtime.Utility;
 using UnityEngine;
+using UnityEngine.Events;
 
 namespace Runtime.Environment
 {
@@ -22,7 +23,10 @@ namespace Runtime.Environment
         [SerializeField] private int m_KeysGiven = 1;
 
         [Space]
+        [SerializeField] private EventReference m_PickupEvent;
         [SerializeField] private EventReference m_DropEvent;
+
+        public UnityEvent onPickup;
 
         public event System.Action<PlayerInt> OnVanish;
         #endregion
@@ -114,6 +118,10 @@ namespace Runtime.Environment
             }
 
             context.Keys.AddKey(m_KeysGiven);
+
+            RuntimeManager.PlayOneShot(m_PickupEvent);
+            onPickup?.Invoke();
+
             Destroy(gameObject);
         }
         #endregion

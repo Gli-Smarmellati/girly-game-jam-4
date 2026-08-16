@@ -147,7 +147,7 @@ MonoBehaviour:
     d_sceneAsset: {fileID: 0}
     m_scenePath: 
     m_sceneName: 
-  physicalCollider: {fileID: 3928465019550034675}
+  physicalCollider: {fileID: 0}
   spriteRenderer: {fileID: 6237699750110886267}
   highlight: {fileID: 8238429834191123264}
   lockedSprite: {fileID: -2364998538108853322, guid: 1e11ba512ab9fe641a0c6b4b0dce3d64, type: 3}
@@ -203,7 +203,7 @@ BoxCollider2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5545337687976960197}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}

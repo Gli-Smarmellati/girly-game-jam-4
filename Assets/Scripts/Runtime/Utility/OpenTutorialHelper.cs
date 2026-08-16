@@ -9,10 +9,17 @@ namespace Runtime.Utility
     {
         #region Public Variables
         [SerializeField] private TutorialInfoSO m_Tutorial;
+        [SerializeField] private bool m_OpenOnce = true;
         #endregion
 
         #region Public Methods
-        public void Open() => GameManager.Singleton.RequestTutorial(m_Tutorial);
+        public void Open()
+        {
+            GameManager.Singleton.RequestTutorial(m_Tutorial);
+
+            if (m_OpenOnce)
+                Destroy(this);
+        }
         #endregion
     }
 }

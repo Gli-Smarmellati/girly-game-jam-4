@@ -182,6 +182,8 @@ namespace Runtime
 
         public bool HasWeapon() => animator.GetInteger(WeaponIndex) > 0;
 
+        public int GetWeaponIndex() => animator.GetInteger(WeaponIndex);
+
         public void SetWeaponIndex(int weaponIndex)
         {
             animator.SetBool(SwordSwing, false);

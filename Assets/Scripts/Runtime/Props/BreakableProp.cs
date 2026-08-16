@@ -10,11 +10,9 @@ using UnityEngine.Events;
 
 namespace Runtime.Props
 {
-    using PlayerInt = IInteractWithContext<PlayerContext>;
-
     [AddComponentMenu("Props/Breakable Prop")]
     [RequireComponent(typeof(Health))]
-    public class BreakableProp : MonoBehaviour, PlayerInt
+    public class BreakableProp : MonoBehaviour
     {
         #region Public Variables
         [Header("References")]
@@ -26,12 +24,12 @@ namespace Runtime.Props
         [SerializeField] private GameObject m_Decorators;
 
         public UnityEvent onBroken;
-
-        public event Action<PlayerInt> OnVanish;
         #endregion
 
         #region Private Variables
         private Collider2D _collider;
+
+        private PlayerContext _player;
 
         private static readonly int AnimProp_Break = Animator.StringToHash("Break");
         #endregion
@@ -61,15 +59,21 @@ namespace Runtime.Props
             Unfocus();
         }
 
-        private void OnDisable() => OnVanish?.Invoke(this);
-        #endregion
+        private void Start()
+        {
+            _player = GameManager.Singleton.GetPlayer();
+            _player.Weapons.OnWeaponChanged += OnPlayerWeaponChanged;
 
-        #region Overrides
-        public void Interact(PlayerContext context) { }
+            OnPlayerWeaponChanged(_player.PlayerAnimation.GetWeaponIndex());
+        }
 
-        public void Focus() => m_Highlight.SetActive(true);
+        private void OnDestroy()
+        {
+            _player.Weapons.OnWeaponChanged -= OnPlayerWeaponChanged;
+            m_Health.OnDeath -= OnDeath;
 
-        public void Unfocus() => m_Highlight.SetActive(false);
+            Unfocus();
+        }
         #endregion
 
         #region Public Methods
@@ -79,6 +83,12 @@ namespace Runtime.Props
             onBroken?.Invoke();
             Destroy(this);
         }
+        #endregion
+
+        #region Private Methods
+        private void Focus() => m_Highlight.SetActive(true);
+
+        private void Unfocus() => m_Highlight.SetActive(false);
         #endregion
 
         #region Event Methods
@@ -99,6 +109,14 @@ namespace Runtime.Props
 
             onBroken?.Invoke();
             Destroy(this);
+        }
+
+        private void OnPlayerWeaponChanged(int weaponIndex)
+        {
+            if (weaponIndex != 0)
+                Focus();
+            else
+                Unfocus();
         }
         #endregion
     }

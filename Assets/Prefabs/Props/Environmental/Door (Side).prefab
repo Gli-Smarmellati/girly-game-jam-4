@@ -24,9 +24,17 @@ PrefabInstance:
       propertyPath: unlockedSprite
       value: 
       objectReference: {fileID: 2795702886504477645, guid: 65cbc2a2bdf50924ea8d69a353acc781, type: 3}
+    - target: {fileID: 897999982262916821, guid: 9bf9fbb88f373e448837dbb39b301f73, type: 3}
+      propertyPath: physicalCollider
+      value: 
+      objectReference: {fileID: 4496682787903013067}
     - target: {fileID: 3928465019550034675, guid: 9bf9fbb88f373e448837dbb39b301f73, type: 3}
       propertyPath: m_Size.x
       value: 0.24
+      objectReference: {fileID: 0}
+    - target: {fileID: 3928465019550034675, guid: 9bf9fbb88f373e448837dbb39b301f73, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3928465019550034675, guid: 9bf9fbb88f373e448837dbb39b301f73, type: 3}
       propertyPath: m_Offset.x
@@ -101,3 +109,8 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9bf9fbb88f373e448837dbb39b301f73, type: 3}
+--- !u!61 &4496682787903013067 stripped
+BoxCollider2D:
+  m_CorrespondingSourceObject: {fileID: 3928465019550034675, guid: 9bf9fbb88f373e448837dbb39b301f73, type: 3}
+  m_PrefabInstance: {fileID: 640596591660591672}
+  m_PrefabAsset: {fileID: 0}

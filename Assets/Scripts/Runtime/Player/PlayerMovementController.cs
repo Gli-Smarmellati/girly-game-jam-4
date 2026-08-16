@@ -105,13 +105,11 @@ namespace Runtime.Player
                 return;
 
             var dist = Mathf.Abs(_lastPosY - transform.position.y);
-            Debug.Log($"Distance: {dist} ({dist/climbingStepDistance} %)\n");
             if (dist < climbingStepDistance)
                 return;
 
             _lastPosY = transform.position.y;
             _footstepsPlayer.PlayFootstep(null);
-            Debug.Log("Playing ladder sound\n", this);
         }
 
         private void FixedUpdate()

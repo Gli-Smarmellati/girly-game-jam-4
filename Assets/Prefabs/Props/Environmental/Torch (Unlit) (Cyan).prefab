@@ -1,0 +1,131 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &5071240205801375897
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1056793336295495782, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: m_Name
+      value: Torch (Unlit) (Cyan) Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 5847461104176335752, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: m_LightUpDelay
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 5847461104176335752, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: onTorchLighten.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5847461104176335752, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: onTorchLighten.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5847461104176335752, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: onTorchLighten.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5847461104176335752, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: onTorchLighten.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5847461104176335752, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: onTorchLighten.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5847461104176335752, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: onTorchLighten.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetPosition
+      objectReference: {fileID: 0}
+    - target: {fileID: 5847461104176335752, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: onTorchLighten.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: SetPosition
+      objectReference: {fileID: 0}
+    - target: {fileID: 5847461104176335752, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: onTorchLighten.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: Runtime.Environment.DynamicPlatform, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 5847461104176335752, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: onTorchLighten.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: Runtime.Environment.DynamicPlatform, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 5847461104176335752, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: onTorchLighten.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_BoolArgument
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5847461104176335752, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: onTorchLighten.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_BoolArgument
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5847461104176335752, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: onTorchLighten.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 5847461104176335752, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: onTorchLighten.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 7606434327522059341, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 07c142ca23ccc704282ce14c543be3a3, type: 2}
+    - target: {fileID: 7900917512528640398, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -8.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 7900917512528640398, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 7.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 7900917512528640398, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7900917512528640398, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7900917512528640398, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7900917512528640398, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7900917512528640398, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7900917512528640398, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7900917512528640398, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7900917512528640398, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8007724241247423071, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: m_Color.b
+      value: 0.36862746
+      objectReference: {fileID: 0}
+    - target: {fileID: 8007724241247423071, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: m_Color.g
+      value: 0.49019608
+      objectReference: {fileID: 0}
+    - target: {fileID: 8007724241247423071, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}
+      propertyPath: m_Color.r
+      value: 0.15686275
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c1537116c0717994fa3f674a3ce727b4, type: 3}

@@ -183,7 +183,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UI_Key_E
+      name: UI_Key_E_Yellow
       rect:
         serializedVersion: 2
         x: 3
@@ -205,7 +205,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UI_Key_W
+      name: UI_Key_W_Yellow
       rect:
         serializedVersion: 2
         x: 39
@@ -227,7 +227,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UI_Key_A
+      name: UI_Key_A_Yellow
       rect:
         serializedVersion: 2
         x: 27
@@ -249,7 +249,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UI_Key_S
+      name: UI_Key_S_Yellow
       rect:
         serializedVersion: 2
         x: 39
@@ -271,7 +271,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UI_Key_D
+      name: UI_Key_D_Yellow
       rect:
         serializedVersion: 2
         x: 51
@@ -293,7 +293,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UI_Key_Space
+      name: UI_Key_Space_Yellow
       rect:
         serializedVersion: 2
         x: 3
@@ -315,7 +315,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UI_Key_WASD
+      name: UI_Key_WASD_Yellow
       rect:
         serializedVersion: 2
         x: 27
@@ -425,7 +425,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UI_Key_Mouse0
+      name: UI_Key_Mouse0_Yellow
       rect:
         serializedVersion: 2
         x: 37
@@ -433,7 +433,7 @@ TextureImporter:
         width: 11
         height: 14
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -447,10 +447,98 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UI_Key_Mouse1
+      name: UI_Key_Mouse1_Yellow
       rect:
         serializedVersion: 2
         x: 50
+        y: 2
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0212abff6cd9b14abfc82dfac1bad7f
+      internalID: 1231868893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Key_E
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 18
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8215078ec7436d34996826cb1712c462
+      internalID: 1956606120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Key_Space
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 6
+        width: 32
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 480380d54aa59f84aa64a083cc47fda2
+      internalID: -759313922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Key_A
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 18
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b52496c325a95244abaca1de587828d
+      internalID: 1277980007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Key_Mouse0
+      rect:
+        serializedVersion: 2
+        x: 102
         y: 2
         width: 11
         height: 14
@@ -462,8 +550,118 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a0212abff6cd9b14abfc82dfac1bad7f
-      internalID: 1231868893
+      spriteID: 2868761dc84e7e34c83ac81899559ccc
+      internalID: -213540365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Key_Mouse1
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 2
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f02d311debcca6488eee622f8f1398a
+      internalID: -1981643089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Key_S
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 18
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b1e7adbba6e9d648b3dc99816162f84
+      internalID: -819298188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Key_D
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 18
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 072cd82b0037298469e491d28a2edbe0
+      internalID: -1922731386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Key_W
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 30
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2025c7b2b7d7eae4b8aacf75fcc00d22
+      internalID: -187626399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Key_WASD
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 18
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e6bf1025e11bb74e903f99275d41f7d
+      internalID: -1570447063
       vertices: []
       indices: 
       edges: []
@@ -487,15 +685,24 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       Square: 7482667652216324306
-      UI_Key_A: 1451466489
-      UI_Key_D: 1611525849
-      UI_Key_E: -794913447
-      UI_Key_Mouse0: -76392169
-      UI_Key_Mouse1: 1231868893
-      UI_Key_S: -1663133575
-      UI_Key_Space: 835818509
-      UI_Key_W: -653666496
-      UI_Key_WASD: 415400233
+      UI_Key_A: 1277980007
+      UI_Key_A_Yellow: 1451466489
+      UI_Key_D: -1922731386
+      UI_Key_D_Yellow: 1611525849
+      UI_Key_E: 1956606120
+      UI_Key_E_Yellow: -794913447
+      UI_Key_Mouse0: -213540365
+      UI_Key_Mouse0_Yellow: -76392169
+      UI_Key_Mouse1: -1981643089
+      UI_Key_Mouse1_Yellow: 1231868893
+      UI_Key_S: -819298188
+      UI_Key_S_Yellow: -1663133575
+      UI_Key_Space: -759313922
+      UI_Key_Space_Yellow: 835818509
+      UI_Key_W: -187626399
+      UI_Key_WASD: -1570447063
+      UI_Key_WASD_Yellow: 415400233
+      UI_Key_W_Yellow: -653666496
       UI_OnionIcon_Audio: 946036217
       UI_OnionIcon_Close: -1641962808
       UI_OnionIcon_Home: 827648564

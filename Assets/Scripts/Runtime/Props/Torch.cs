@@ -57,7 +57,8 @@ namespace Runtime.Props
         #region Event Methods
         private void OnHealthChanged(Health sender, Health.ChangeType changeType, float ratio)
         {
-            if (changeType != Health.ChangeType.Damage) return;
+            if (changeType != Health.ChangeType.Damage)
+                return;
 
             LightUp();
         }
