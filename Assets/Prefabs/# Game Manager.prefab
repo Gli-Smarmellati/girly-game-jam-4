@@ -45,7 +45,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.Core.GameManager
   m_surviveSceneChanges: 0
-  <Severity>k__BackingField: 7
+  <Severity>k__BackingField: 3
   m_Player: {fileID: 0}
   m_Door: {fileID: 0}
   m_playerDeathLoseReason: All your layers have been peeled off and you didn't make

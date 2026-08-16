@@ -2553,7 +2553,7 @@ MonoBehaviour:
   priority: 0
   blendDistance: 0
   weight: 1
-  sharedProfile: {fileID: 11400000, guid: 3f9215ea0144899419cfbc0957140d3f, type: 2}
+  sharedProfile: {fileID: 11400000, guid: 48770dfe43d3bf84689b85fbd1fe0c65, type: 2}
 --- !u!4 &719519339
 Transform:
   m_ObjectHideFlags: 0

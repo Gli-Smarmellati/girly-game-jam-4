@@ -47,8 +47,6 @@ namespace Runtime.UI.Elements
 
             foreach (var feedback in _feedbacks)
                 feedback.PlayFeedback();
-
-            Debug.Log($"Health step: {healthStep}\n", this);
         }
         #endregion
     }
