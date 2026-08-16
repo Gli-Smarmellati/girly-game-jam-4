@@ -65,7 +65,7 @@ Material:
     - _AlphaClip: 0.5
     - _ColorMask: 15
     - _EnableExternalAlpha: 0
-    - _Pixels: 256
+    - _Pixels: 0
     - _PixelsPerUnit: 512
     - _QueueControl: 0
     - _QueueOffset: 0
