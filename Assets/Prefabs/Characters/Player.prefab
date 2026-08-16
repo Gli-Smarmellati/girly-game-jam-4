@@ -686,6 +686,13 @@ MonoBehaviour:
   m_LoseOnDamage: 1
   m_LoseOnDuration: 0
   m_Duration: 10
+  m_GainPowerupSound:
+    Guid:
+      Data1: -1396114396
+      Data2: 1163761604
+      Data3: -1272256833
+      Data4: 385860908
+    Path: event:/SFX/Actions/Powerup Equip
 --- !u!114 &1168708142057176501
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2405,7 +2412,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 553485453946412022, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 735127017902526641}
   m_SourcePrefab: {fileID: 100100000, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
 --- !u!114 &496508238612274478 stripped
 MonoBehaviour:
@@ -2423,7 +2433,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 6719995963950964320, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
   m_PrefabInstance: {fileID: 5806895999477109633}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 6284875754940008567}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f6f884244645b3c4b8512ae41e1f48b7, type: 3}
@@ -2451,6 +2461,42 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 34185a3bd39566043be50a59c9318cde, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.Player.Powerups.FirePowerup
+--- !u!1 &6284875754940008567 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 553485453946412022, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}
+  m_PrefabInstance: {fileID: 5806895999477109633}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &735127017902526641
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6284875754940008567}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -311691385
+      Data2: 1258290508
+      Data3: -1601512303
+      Data4: -484792740
+    Path: event:/SFX/Actions/Acid Ring
+  Event: 
+  EventPlayTrigger: 11
+  EventStopTrigger: 12
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!114 &6337531315665146473 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 532922300922249704, guid: 940e2ca1cee41694d987f39105b8531b, type: 3}

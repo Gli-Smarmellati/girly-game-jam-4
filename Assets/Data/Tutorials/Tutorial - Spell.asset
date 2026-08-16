@@ -36,11 +36,12 @@ MonoBehaviour:
         <Text>k__BackingField: 'A <color=#ff7fac>spell</color> is a magical powerup
           that allows you to gain a special power.
 
-          You can only have one
-          spell active at a time, and if you get hurt, you''ll lose it.
+          You can activate as
+          many spells as you can find, but if you get hurt... you''ll lose ''em all.
 
           But
-          don''t worry, it will reappear where you first gained it.'
+          worry not fellow witch, they will all reappear on the stands where you
+          first found them.'
     - rid: 8622305627195834456
       type: {class: TutorialInfoSO/TutorialTextElement, ns: Runtime.UI, asm: Assembly-CSharp}
       data:

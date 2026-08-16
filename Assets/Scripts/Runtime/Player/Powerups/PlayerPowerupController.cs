@@ -1,4 +1,5 @@
 using CombatSystem.Runtime.Core;
+using FMODUnity;
 using UnityEngine;
 
 namespace Runtime.Player.Powerups
@@ -17,6 +18,9 @@ namespace Runtime.Player.Powerups
         [Space]
         [SerializeField] private bool m_LoseOnDuration = false;
         [SerializeField, Min(0.1f)] private float m_Duration = 10f;
+
+        [Space]
+        [SerializeField] private EventReference m_GainPowerupSound;
         #endregion
 
         #region Private Variables
@@ -107,6 +111,7 @@ namespace Runtime.Player.Powerups
                 return;
 
             powerup.gameObject.SetActive(active);
+            RuntimeManager.PlayOneShotAttached(m_GainPowerupSound, gameObject);
             OnPowerupChanged?.Invoke(powerup.Type, active);
         }
         #endregion
