@@ -374,11 +374,11 @@ Camera:
     y: 0
     width: 1
     height: 1
-  near clip plane: 0
+  near clip plane: 0.01
   far clip plane: 100
   field of view: 60
   orthographic: 1
-  orthographic size: 3
+  orthographic size: 2.04
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -455,9 +455,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ThirtyFivePlus.Timeline.Runtime.Animations.LoadSceneAfterTimeline
   m_Director: {fileID: 7329791108644433160}
   m_SceneReference:
-    d_sceneAsset: {fileID: 0}
-    m_scenePath: 
-    m_sceneName: 
+    d_sceneAsset: {fileID: 102900000, guid: 8c9cfa26abfee488c85f1582747f6a02, type: 3}
+    m_scenePath: Assets/Scenes/01 Main Menu.unity
+    m_sceneName: 01 Main Menu
 --- !u!1001 &1564629626
 PrefabInstance:
   m_ObjectHideFlags: 0

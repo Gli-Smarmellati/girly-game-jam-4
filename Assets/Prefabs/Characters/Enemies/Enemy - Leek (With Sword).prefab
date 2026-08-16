@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &7820330304549377802
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 270483976016818750, guid: 11e362671488f8844877bac760ad7d8e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.256
+      objectReference: {fileID: 0}
+    - target: {fileID: 270483976016818750, guid: 11e362671488f8844877bac760ad7d8e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.542
+      objectReference: {fileID: 0}
+    - target: {fileID: 394665182128868316, guid: 11e362671488f8844877bac760ad7d8e, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -7637077892056801658, guid: 659aeb6a01494c8469d1a7461f537470, type: 3}
+    - target: {fileID: 2583364100688030792, guid: 11e362671488f8844877bac760ad7d8e, type: 3}
+      propertyPath: m_Name
+      value: Enemy - Leek (With Sword) Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 4799006650041056149, guid: 11e362671488f8844877bac760ad7d8e, type: 3}
+      propertyPath: 'm_ObjectsToDropPrefabs.Array.data[0]'
+      value: 
+      objectReference: {fileID: 6422609162431967559, guid: 1b62db636fad15a41823252ce154cf0d, type: 3}
+    - target: {fileID: 6826351328695529137, guid: 11e362671488f8844877bac760ad7d8e, type: 3}
+      propertyPath: m_Name
+      value: Sword
+      objectReference: {fileID: 0}
+    - target: {fileID: 7135687065153355306, guid: 11e362671488f8844877bac760ad7d8e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -8.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7135687065153355306, guid: 11e362671488f8844877bac760ad7d8e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7135687065153355306, guid: 11e362671488f8844877bac760ad7d8e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7135687065153355306, guid: 11e362671488f8844877bac760ad7d8e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7135687065153355306, guid: 11e362671488f8844877bac760ad7d8e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7135687065153355306, guid: 11e362671488f8844877bac760ad7d8e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7135687065153355306, guid: 11e362671488f8844877bac760ad7d8e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7135687065153355306, guid: 11e362671488f8844877bac760ad7d8e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7135687065153355306, guid: 11e362671488f8844877bac760ad7d8e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7135687065153355306, guid: 11e362671488f8844877bac760ad7d8e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 11e362671488f8844877bac760ad7d8e, type: 3}
