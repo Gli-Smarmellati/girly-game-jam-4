@@ -24,7 +24,7 @@ namespace Runtime.Environment
         #endregion
 
         #region Private Variables
-        private EventInstance _evtInstance;
+        // private EventInstance _evtInstance;
 
         private Coroutine _coroutine;
         #endregion
@@ -44,7 +44,7 @@ namespace Runtime.Environment
         {
             if (_coroutine != null)
             {
-                _evtInstance.stop(STOP_MODE.IMMEDIATE);
+                // _evtInstance.stop(STOP_MODE.IMMEDIATE);
                 StopCoroutine(_coroutine);
             }
 
@@ -60,9 +60,10 @@ namespace Runtime.Environment
 
             if (!m_MovingEvent.IsNull)
             {
-                _evtInstance = RuntimeManager.CreateInstance(m_MovingEvent);
-                _evtInstance.set3DAttributes(m_Rigidbody.transform.To3DAttributes());
-                _evtInstance.start();
+                var evtInstance = RuntimeManager.CreateInstance(m_MovingEvent);
+                evtInstance.set3DAttributes(m_Rigidbody.transform.To3DAttributes());
+                evtInstance.start();
+                evtInstance.release();
             }
 
             var t = 0f;
@@ -75,8 +76,8 @@ namespace Runtime.Environment
             }
 
             m_Rigidbody.position = endPos;
-            if (_evtInstance.isValid())
-                _evtInstance.stop(STOP_MODE.IMMEDIATE);
+            /*if (_evtInstance.isValid())
+                _evtInstance.stop(STOP_MODE.IMMEDIATE);*/
         }
         #endregion
     }
