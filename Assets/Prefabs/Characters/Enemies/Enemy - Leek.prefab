@@ -20,6 +20,7 @@ GameObject:
   - component: {fileID: 3980063966111387132}
   - component: {fileID: 8753519839216501974}
   - component: {fileID: 3198368888414099315}
+  - component: {fileID: 8279417127103516616}
   m_Layer: 7
   m_Name: Enemy - Leek
   m_TagString: Untagged
@@ -242,6 +243,25 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.VisualEffects.VfxAcid
   m_Particles: {fileID: 3564657986388224022}
+--- !u!114 &8279417127103516616
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 528636730015659708}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6f5cbb6cf06416cad9f539e7a29a56d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Audio.HurtSfx
+  m_HurtSound:
+    Guid:
+      Data1: 1680890904
+      Data2: 1262887664
+      Data3: -1845574468
+      Data4: -991836567
+    Path: event:/SFX/Actions/Hit
 --- !u!1 &2841326135307623904
 GameObject:
   m_ObjectHideFlags: 0
