@@ -131,6 +131,10 @@ PrefabInstance:
       value: 0.2
       objectReference: {fileID: 0}
     - target: {fileID: 3582040415414223342, guid: f148f3b029a41394b873bde8566ec5b4, type: 3}
+      propertyPath: m_Offset.x
+      value: -0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3582040415414223342, guid: f148f3b029a41394b873bde8566ec5b4, type: 3}
       propertyPath: m_IsTrigger
       value: 0
       objectReference: {fileID: 0}
