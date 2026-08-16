@@ -130,6 +130,10 @@ PrefabInstance:
       propertyPath: m_Size.y
       value: 0.2
       objectReference: {fileID: 0}
+    - target: {fileID: 3582040415414223342, guid: f148f3b029a41394b873bde8566ec5b4, type: 3}
+      propertyPath: m_IsTrigger
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3596822553467972437, guid: f148f3b029a41394b873bde8566ec5b4, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.4118342
@@ -188,7 +192,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6992868186230861607, guid: f148f3b029a41394b873bde8566ec5b4, type: 3}
       propertyPath: m_IncludeLayers.m_Bits
-      value: 128
+      value: 129
       objectReference: {fileID: 0}
     - target: {fileID: 7179701231722816186, guid: f148f3b029a41394b873bde8566ec5b4, type: 3}
       propertyPath: m_Sprite

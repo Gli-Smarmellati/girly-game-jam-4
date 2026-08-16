@@ -139,6 +139,8 @@ namespace Runtime.Core
 
             State = GameState.GameOver;
             OnGameEnd?.Invoke($"{reason}\n\nDo you wish to try again?");
+            OnGameStateChanged?.Invoke(State);
+            Time.timeScale = 0;
         }
 
         public void WinGame(string reason)
@@ -151,6 +153,8 @@ namespace Runtime.Core
 
             State = GameState.GameOver;
             OnGameEnd?.Invoke($"{reason}\n\nThanks for playing!");
+            OnGameStateChanged?.Invoke(State);
+            Time.timeScale = 0;
         }
         #endregion
 

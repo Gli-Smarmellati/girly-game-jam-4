@@ -60,15 +60,15 @@ namespace Runtime.Player
         {
             switch (gameState)
             {
-                case GameState.Paused or GameState.Tutorial:
-                    Health.enabled = false;
-                    PlayerMovement.enabled = false;
-                    PlayerInteraction.enabled = false;
-                    break;
                 case GameState.Playing:
                     Health.enabled = true;
                     PlayerMovement.enabled = true;
                     PlayerInteraction.enabled = true;
+                    break;
+                default:
+                    Health.enabled = false;
+                    PlayerMovement.enabled = false;
+                    PlayerInteraction.enabled = false;
                     break;
             }
         }

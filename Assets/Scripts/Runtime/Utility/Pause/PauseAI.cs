@@ -30,9 +30,8 @@ namespace Runtime.Utility.Pause
         {
             m_MachineExecutor.enabled = gameState switch
             {
-                GameState.Paused or GameState.Tutorial => false,
                 GameState.Playing => true,
-                _ => m_MachineExecutor.enabled
+                _ => false
             };
         }
         #endregion

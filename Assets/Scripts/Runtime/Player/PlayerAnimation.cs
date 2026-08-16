@@ -1,4 +1,5 @@
 using CombatSystem.Runtime.Melee;
+using Runtime.Core;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -224,6 +225,9 @@ namespace Runtime
 
         private void UpdateMouse()
         {
+            if (GameManager.Singleton.State != GameState.Playing)
+                return;
+
             Vector2 mousePosition =
                 Mouse.current.position.ReadValue();
 
@@ -253,6 +257,9 @@ namespace Runtime
 
         private void UpdateAimPosition()
         {
+            if (GameManager.Singleton.State != GameState.Playing)
+                return;
+
             Vector2 mouse =
                 Mouse.current.position.ReadValue();
 

@@ -77,7 +77,7 @@ namespace Runtime.VisualEffects
 
         private void RestoreTimeScale()
         {
-            if (GameManager.Singleton.State == GameState.Paused)
+            if (GameManager.Singleton.State != GameState.Playing)
                 return;
 
             Time.timeScale = 1f;
