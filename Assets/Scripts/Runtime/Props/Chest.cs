@@ -19,10 +19,12 @@ namespace Runtime.Props
         [SerializeField] private Animator m_Animator;
         [SerializeField] private AnimatorEventDispatcher m_Dispatcher;
         [SerializeField] private Collider2D m_TriggerCollider;
-
-        [Space]
         [SerializeField] private GameObject m_Highlight;
 
+        [Header("Settings")]
+        [SerializeField, Min(0)] private int m_KeysRequired;
+
+        [Space]
         public UnityEvent onOpened;
 
         public event Action<PlayerInt> OnVanish;
@@ -62,6 +64,9 @@ namespace Runtime.Props
         #region Overrides
         public void Interact(PlayerContext context)
         {
+            if (!TryUseKeys(context))
+                return;
+
             m_Animator.SetBool(AnimProp_IsOpen, true);
             enabled = false;
         }
@@ -76,6 +81,17 @@ namespace Runtime.Props
         #endregion
 
         #region Private Methods
+        private bool TryUseKeys(PlayerContext context)
+        {
+            if (m_KeysRequired <= 0)
+                return true;
+
+            if (context.Keys.UseKey(m_KeysRequired))
+                return true;
+
+            context.Keys.Shake();
+            return false;
+        }
         #endregion
 
         #region Event Methods
