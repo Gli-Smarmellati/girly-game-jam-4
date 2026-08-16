@@ -1,6 +1,7 @@
 using SmartUI.Runtime.UI;
 using SmartUI.Runtime.UI.Components;
 using UnityEngine;
+using UnityEngine.UI;
 
 namespace Runtime.UI.Pages
 {
@@ -11,6 +12,7 @@ namespace Runtime.UI.Pages
         [Header("References")]
         [SerializeField] private InspectorControllerBase m_Inspector;
         [SerializeField] private UiButton m_ResumeButton;
+        [SerializeField] private ScrollRect m_ScrollRect;
         #endregion
 
         #region Private Variables
@@ -26,6 +28,7 @@ namespace Runtime.UI.Pages
             base.OnValidate();
 
             m_Inspector ??= GetComponentInChildren<InspectorControllerBase>();
+            m_ScrollRect ??= GetComponentInChildren<ScrollRect>();
         }
 #endif
 
@@ -50,10 +53,19 @@ namespace Runtime.UI.Pages
             m_Inspector.RemoveAllControls();
 
             tutorialInfo.PopulateInspector(in m_Inspector);
+
+            ResetScroll();
         }
         #endregion
 
         #region Private Methods
+        private void ResetScroll()
+        {
+            Canvas.ForceUpdateCanvases();
+
+            m_ScrollRect.velocity = Vector2.zero;
+            m_ScrollRect.verticalNormalizedPosition = 1f;
+        }
         #endregion
 
         #region Event Methods
