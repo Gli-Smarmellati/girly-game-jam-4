@@ -3,6 +3,8 @@ using CombatSystem.Runtime.Utility;
 using UnityEngine;
 using Runtime.Environment.Torch;
 using Runtime.VisualEffects;
+using Runtime.Core;
+using Runtime.Player.Powerups;
 
 namespace Runtime.Props
 {
@@ -41,6 +43,12 @@ namespace Runtime.Props
         #endregion
 
         #region Private Methods
+        private bool IsFireActive()
+        {
+            var player = GameManager.Singleton.GetPlayer();
+            return player.GetComponentInChildren<FirePowerup>(false);
+        }
+
         private void LightUp()
         {
             _context?.TriggerTorchLighten();
@@ -63,7 +71,7 @@ namespace Runtime.Props
         #region Event Methods
         private void OnHealthChanged(Health sender, Health.ChangeType changeType, float ratio)
         {
-            if (changeType != Health.ChangeType.Damage)
+            if (changeType != Health.ChangeType.Damage || !IsFireActive())
                 return;
 
             LightUp();
