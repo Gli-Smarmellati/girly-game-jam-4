@@ -58,6 +58,9 @@ namespace Runtime.Player
 
         public void DropWeapon()
         {
+            if (!CurrentWeapon)
+                return;
+
             CurrentWeapon?.DropAt(transform.position);
             ClearWeapon();
         }
@@ -88,6 +91,7 @@ namespace Runtime.Player
 
         private void ClearWeapon()
         {
+            CurrentWeapon = null;
             _context.PlayerAnimation.SetWeaponIndex(0);
             OnWeaponChanged?.Invoke(0);
         }
