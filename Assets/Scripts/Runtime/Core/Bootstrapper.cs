@@ -19,6 +19,7 @@ namespace Runtime.Core
         #endregion
 
         #region Behaviour Callbacks
+#if !UNITY_WEBGL
         private IEnumerator Start() {
             yield return null;
 
@@ -26,9 +27,11 @@ namespace Runtime.Core
 
             SceneManager.LoadScene(m_SceneToLoadNext);
         }
+#endif
         #endregion
 
         #region Public Methods
+        public void Boot() => SceneManager.LoadScene(m_SceneToLoadNext);
         #endregion
 
         #region Private Methods
