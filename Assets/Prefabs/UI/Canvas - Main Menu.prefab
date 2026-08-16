@@ -892,8 +892,28 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7409801412082400178, guid: 5ea386ecc365f694e9f024bf0a1fc259, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8745044270879247423}
   m_SourcePrefab: {fileID: 100100000, guid: 5ea386ecc365f694e9f024bf0a1fc259, type: 3}
+--- !u!1 &2557312633456098261 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7409801412082400178, guid: 5ea386ecc365f694e9f024bf0a1fc259, type: 3}
+  m_PrefabInstance: {fileID: 5019685553686118503}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8745044270879247423
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2557312633456098261}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d50d2162bf2a4c7b9ac905d236e6e49e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Utility.HideOnWebGL
 --- !u!224 &7855338880418508335 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 2930229814477975112, guid: 5ea386ecc365f694e9f024bf0a1fc259, type: 3}
@@ -1022,7 +1042,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2782133706590552235, guid: e19e2583268b0c04d9192d6cd72f3d61, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8258306434089156001}
   m_SourcePrefab: {fileID: 100100000, guid: e19e2583268b0c04d9192d6cd72f3d61, type: 3}
 --- !u!224 &1606199316477111742 stripped
 RectTransform:
@@ -1034,12 +1057,29 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4586869091150391205, guid: e19e2583268b0c04d9192d6cd72f3d61, type: 3}
   m_PrefabInstance: {fileID: 6491415786439352982}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 8974050759073866301}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 3756c3564cf64fd7b03df178e5323887, type: 3}
   m_Name: 
   m_EditorClassIdentifier: SmartUI.Runtime::SmartUI.Runtime.UI.Components.UiButtonLabeled
+--- !u!1 &8974050759073866301 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2782133706590552235, guid: e19e2583268b0c04d9192d6cd72f3d61, type: 3}
+  m_PrefabInstance: {fileID: 6491415786439352982}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8258306434089156001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8974050759073866301}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d50d2162bf2a4c7b9ac905d236e6e49e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Utility.HideOnWebGL
 --- !u!1001 &8250796688848010452
 PrefabInstance:
   m_ObjectHideFlags: 0
