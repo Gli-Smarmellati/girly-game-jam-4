@@ -105,7 +105,7 @@ namespace Runtime.Core
 
         public void ResumeGame()
         {
-            if (State != GameState.Paused && State != GameState.Tutorial)
+            if (State == GameState.Playing)
             {
                 if (LogWarning()) Debug.LogWarning("Couldn't resume the game\nGame is not paused\n", this);
                 return;
