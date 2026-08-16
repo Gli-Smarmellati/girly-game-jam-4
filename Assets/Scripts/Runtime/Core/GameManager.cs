@@ -78,6 +78,8 @@ namespace Runtime.Core
 
         protected override void OnBeforeDestroy()
         {
+            ResumeGame();
+
             _pauseAction.performed -= OnPauseInput;
             _pauseAction.Disable();
         }
