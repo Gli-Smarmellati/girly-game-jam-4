@@ -21,11 +21,11 @@ namespace Runtime.UI.Elements
         #region Private Variables
         private Health _health;
 
-        private IUiFeedback _feedback;
+        private IUiFeedback[] _feedbacks;
         #endregion
 
         #region Public Methods
-        protected override void Awake() => _feedback = GetComponent<IUiFeedback>();
+        protected override void Awake() => _feedbacks = GetComponents<IUiFeedback>();
 
         public void Bind(Health health)
         {
@@ -45,7 +45,8 @@ namespace Runtime.UI.Elements
             healthStep = Mathf.Clamp(healthStep, 1, m_HealthSteps.Count);
             m_HealthIndicator.overrideSprite = m_HealthSteps[^healthStep];
 
-            _feedback.PlayFeedback();
+            foreach (var feedback in _feedbacks)
+                feedback.PlayFeedback();
 
             Debug.Log($"Health step: {healthStep}\n", this);
         }
