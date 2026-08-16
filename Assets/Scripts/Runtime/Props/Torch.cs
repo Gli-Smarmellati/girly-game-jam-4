@@ -1,4 +1,5 @@
 using CombatSystem.Runtime.Core;
+using CombatSystem.Runtime.Ranged;
 using CombatSystem.Runtime.Utility;
 using UnityEngine;
 using Runtime.Environment.Torch;
@@ -10,6 +11,7 @@ namespace Runtime.Props
 {
     [AddComponentMenu("Props/Torch")]
     [RequireComponent(typeof(Health))]
+    [RequireComponent(typeof(RangedHitReceiver))]
     public class Torch : MonoBehaviour
     {
         #region Public Variables
@@ -18,6 +20,7 @@ namespace Runtime.Props
         #region Private Variables
         private Health _health;
         private TorchContext _context;
+        private RangedHitReceiver _receiver;
         #endregion
 
         #region Behaviour Callbacks
@@ -25,6 +28,7 @@ namespace Runtime.Props
         {
             _health = GetComponent<Health>();
             _context = GetComponent<TorchContext>();
+            _receiver = GetComponent<RangedHitReceiver>();
 
             var visual = GetComponentInChildren<TorchVisualController>();
             if (visual != null && visual.isStartLitLit)
@@ -32,13 +36,13 @@ namespace Runtime.Props
                 CleanUp();
                 return;
             }
-            _health.OnHealthChanged += OnHealthChanged;
+            _receiver.OnHit += OnHit;
         }
 
         private void OnDestroy()
         {
-            if (_health != null)
-                _health.OnHealthChanged -= OnHealthChanged;
+            if (_receiver)
+                _receiver.OnHit -= OnHit;
         }
         #endregion
 
@@ -69,9 +73,9 @@ namespace Runtime.Props
         #endregion
 
         #region Event Methods
-        private void OnHealthChanged(Health sender, Health.ChangeType changeType, float ratio)
+        private void OnHit()
         {
-            if (changeType != Health.ChangeType.Damage || !IsFireActive())
+            if (!IsFireActive())
                 return;
 
             LightUp();
