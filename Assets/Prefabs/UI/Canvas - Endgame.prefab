@@ -70,8 +70,8 @@ MonoBehaviour:
 
     Do you wish to try again?'
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e86ab42e82f82e041959d4030373d087, type: 2}
-  m_sharedMaterial: {fileID: 6264988429074513132, guid: e86ab42e82f82e041959d4030373d087, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: aa05fd42bcf29c24589c9779b30c94db, type: 2}
+  m_sharedMaterial: {fileID: 6918552772452463591, guid: aa05fd42bcf29c24589c9779b30c94db, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -95,13 +95,13 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 32
+  m_fontSizeBase: 32
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 1
+  m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
