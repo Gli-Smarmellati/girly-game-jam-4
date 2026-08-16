@@ -27,6 +27,9 @@ EditorBuildSettings:
     path: Assets/Scenes/10 Game Level - 3 Onyon Rescue.unity
     guid: dd59ae8c981d99449aef869b68fd9be9
   - enabled: 1
+    path: Assets/Scenes/10 Game Level - 4 Incoming.unity
+    guid: 24880a4c09d8d8847843fbd06d6d0276
+  - enabled: 1
     path: Assets/Scenes/05 Cutscene - Ending.unity
     guid: 35a15424fed933740ad62d867e26e718
   m_configObjects:

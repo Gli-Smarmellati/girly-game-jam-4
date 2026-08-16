@@ -51,7 +51,6 @@ namespace Runtime.VisualEffects
         #region Private Methods
         private IEnumerator DissolveRoutine()
         {
-            Debug.Log("<color=yellow>Iniciando efecto de disolución...</color>");
             float elapsed = 0f;
             MaterialPropertyBlock propBlock = new MaterialPropertyBlock();
 
@@ -64,12 +63,9 @@ namespace Runtime.VisualEffects
                 propBlock.SetFloat(ShaderProp_DissolveAmount, ratio);
                 _sprite.SetPropertyBlock(propBlock);
 
-                Debug.Log($"Disolviendo... Tiempo: {elapsed:F2} | Ratio: {ratio:F2}");
-
                 yield return null;
             }
 
-            Debug.Log("<color=red>Disolución terminada. Destruyendo objeto.</color>");
             if (m_DestroyOnComplete)
                 Destroy(m_EnemyObject);
         }

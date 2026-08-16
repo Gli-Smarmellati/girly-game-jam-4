@@ -12,7 +12,7 @@ namespace Runtime.Environment
 
         public void EnterState(DoorContext doorContext)
         {
-            Debug.Log("State: Open Door.");
+            // Debug.Log("State: Open Door.");
 
             this.doorContext = doorContext;
             doorContext.spriteRenderer.sprite = doorContext.openSprite;
@@ -29,13 +29,13 @@ namespace Runtime.Environment
         {
             if (doorContext.sceneToLoad)
             {
-                Debug.Log("Loading next level via UiLoadingScreen.");
+                // Debug.Log("Loading next level via UiLoadingScreen.");
                 UiLoadingScreen.Singleton?.TryLoadScenes(doorContext.sceneToLoad);
             }
             else
             {
                 // It's intended now, and it's because the door is just an obstacle
-                Debug.LogWarning("Scene to load is not assigned on this door!");
+                // Debug.LogWarning("Scene to load is not assigned on this door!");
             }
         }
 

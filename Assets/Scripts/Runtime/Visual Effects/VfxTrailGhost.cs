@@ -74,14 +74,9 @@ namespace Runtime.VisualEffects
         {
             _nextT = 0f;
             enabled = true;
-            Debug.Log("Play\n", this);
         }
 
-        public void Stop()
-        {
-            enabled = false;
-            Debug.Log("Stop\n", this);
-        }
+        public void Stop() => enabled = false;
         #endregion
 
         #region Private Methods

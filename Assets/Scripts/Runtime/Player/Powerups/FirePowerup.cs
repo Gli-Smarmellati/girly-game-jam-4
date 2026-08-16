@@ -1,6 +1,7 @@
 using CombatSystem.Runtime.Core;
 using CombatSystem.Runtime.Melee;
 using CombatSystem.Runtime.Utility;
+using Runtime.Props;
 using Runtime.VisualEffects;
 using UnityEngine;
 
@@ -55,6 +56,12 @@ namespace Runtime.Player.Powerups
         {
             if (!targetHealth.IsAlive())
                 return;
+
+            if (targetHealth.TryGetComponent(out Torch _))
+            {
+                targetHealth.Damage(m_DamageType, targetHealth.MaxHealth);
+                return;
+            }
 
             if (targetHealth.TryGetComponent(out DamageOverTime existing))
                 Destroy(existing);

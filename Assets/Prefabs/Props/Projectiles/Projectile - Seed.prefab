@@ -94,7 +94,7 @@ Rigidbody2D:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 128
+    m_Bits: 1154
   m_Interpolate: 1
   m_SleepingMode: 0
   m_CollisionDetection: 1
@@ -113,6 +113,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Ranged.Projectile2D
   <DamageType>k__BackingField: {fileID: 11400000, guid: 7afc38d5d0d4f0a49bb6445ce14f8f28, type: 2}
   <Damage>k__BackingField: 1
+  m_canBeParried: 1
+  m_allowCrossTriggerDetection: 0
   m_destroyOnContact: 1
   m_lifetime: 2
 --- !u!1 &3750990882993123684

@@ -27,7 +27,7 @@ Transform:
   m_GameObject: {fileID: 4062084733904447897}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.2205, y: -0.0156, z: 0}
+  m_LocalPosition: {x: 0.3, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -184,7 +184,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6992868186230861607, guid: f148f3b029a41394b873bde8566ec5b4, type: 3}
       propertyPath: m_ExcludeLayers.m_Bits
-      value: 64
+      value: 1090
       objectReference: {fileID: 0}
     - target: {fileID: 6992868186230861607, guid: f148f3b029a41394b873bde8566ec5b4, type: 3}
       propertyPath: m_IncludeLayers.m_Bits
@@ -230,6 +230,7 @@ MonoBehaviour:
   <DamageType>k__BackingField: {fileID: 11400000, guid: 7afc38d5d0d4f0a49bb6445ce14f8f28, type: 2}
   <Damage>k__BackingField: 2
   m_canBeParried: 1
+  m_allowCrossTriggerDetection: 1
   m_destroyOnContact: 1
   m_lifetime: 2
   m_FireVisual: {fileID: 4062084733904447897}

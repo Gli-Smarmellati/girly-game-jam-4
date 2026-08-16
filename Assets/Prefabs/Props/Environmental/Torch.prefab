@@ -125,11 +125,12 @@ GameObject:
   - component: {fileID: 4921982701688403694}
   - component: {fileID: 6217323119192313991}
   - component: {fileID: 8704769000413299944}
-  - component: {fileID: 5101154960485762367}
-  - component: {fileID: 5091771259136366250}
-  - component: {fileID: 3270172253752438750}
-  - component: {fileID: 6944659582038263875}
   - component: {fileID: 1071440933879345426}
+  - component: {fileID: 3270172253752438750}
+  - component: {fileID: 5091771259136366250}
+  - component: {fileID: 5101154960485762367}
+  - component: {fileID: 6944659582038263875}
+  - component: {fileID: 2897264356182896783}
   m_Layer: 7
   m_Name: Torch
   m_TagString: Untagged
@@ -183,7 +184,7 @@ CircleCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -205,6 +206,56 @@ MonoBehaviour:
   onTorchLighten:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1071440933879345426
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2828731557132048134}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6062300cd6dd43ddb1c9dc6f61dbefd0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Props.Torch
+--- !u!114 &3270172253752438750
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2828731557132048134}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79e88dc4f229344494b9beb6e8c56e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.VisualEffects.TorchVisualController
+  m_StartLit: 1
+  m_TorchContext: {fileID: 8704769000413299944}
+  m_Light2D: {fileID: 0}
+  m_TorchFlicker: {fileID: 5091771259136366250}
+  m_Animator: {fileID: 0}
+--- !u!114 &5091771259136366250
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2828731557132048134}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6c1670f98406014bb2357d98f5261a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Runtime.VisualEffects.TorchFlicker
+  lightComponent: {fileID: 5101154960485762367}
+  flickerIntensity: 1
+  baseIntensity: 1.2
+  intensityVariation: 0.25
+  intensitySpeed: 8
+  flickerRadius: 1
+  baseOuterRadius: 3.5
+  radiusVariation: 0.2
+  radiusSpeed: 5
 --- !u!114 &5101154960485762367
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -257,44 +308,6 @@ MonoBehaviour:
   - {x: 0.5, y: -0.5, z: 0}
   - {x: 0.5, y: 0.5, z: 0}
   - {x: -0.5, y: 0.5, z: 0}
---- !u!114 &5091771259136366250
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2828731557132048134}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a6c1670f98406014bb2357d98f5261a4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Runtime.VisualEffects.TorchFlicker
-  lightComponent: {fileID: 5101154960485762367}
-  flickerIntensity: 1
-  baseIntensity: 1.2
-  intensityVariation: 0.25
-  intensitySpeed: 8
-  flickerRadius: 1
-  baseOuterRadius: 3.5
-  radiusVariation: 0.2
-  radiusSpeed: 5
---- !u!114 &3270172253752438750
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2828731557132048134}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a79e88dc4f229344494b9beb6e8c56e0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Runtime.VisualEffects.TorchVisualController
-  m_StartLit: 1
-  m_TorchContext: {fileID: 8704769000413299944}
-  m_Light2D: {fileID: 0}
-  m_TorchFlicker: {fileID: 5091771259136366250}
-  m_Animator: {fileID: 0}
 --- !u!114 &6944659582038263875
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -309,7 +322,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Core.Health
   <MaxHealth>k__BackingField: 10
   m_modifiers: []
---- !u!114 &1071440933879345426
+--- !u!114 &2897264356182896783
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -318,6 +331,6 @@ MonoBehaviour:
   m_GameObject: {fileID: 2828731557132048134}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6062300cd6dd43ddb1c9dc6f61dbefd0, type: 3}
+  m_Script: {fileID: 11500000, guid: 5eb7171bd446473882b13c791e0012d8, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Runtime.Props.Torch
+  m_EditorClassIdentifier: ItsTheConnection.CombatSystem.Runtime::CombatSystem.Runtime.Ranged.RangedHitReceiver

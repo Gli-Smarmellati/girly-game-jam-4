@@ -35,7 +35,15 @@ namespace Runtime.Props
             _fire = player.GetComponentInChildren<FirePowerup>(false);
             _cry = player.GetComponentInChildren<CryPowerup>(false);
 
-            m_FireVisual.SetActive(_fire);
+            m_FireVisual?.SetActive(_fire?.isActiveAndEnabled ?? false);
+        }
+
+        // Shouldn't destroy when hitting a torch
+        protected override bool OnCanDestroyOnTrigger(Collider2D other) {
+            if (!other.TryGetComponent(out RangedHitReceiver _))
+                return false;
+
+            return !other.transform.TryGetComponent(out Torch _);
         }
 
         protected override void OnEvaluateHit(GameObject target)

@@ -21,15 +21,15 @@ namespace Runtime.Environment.Torch
                 Invoke(nameof(LightUp), m_LightUpDelay);
             else
                 LightUp();
+
+            LightUpInternal();
         }
         #endregion
 
         #region Private Methods
-        private void LightUp()
-        {
-            onTorchLighten?.Invoke();
-            OnTorchLighten?.Invoke();
-        }
+        private void LightUp() => onTorchLighten?.Invoke();
+
+        private void LightUpInternal() => OnTorchLighten?.Invoke();
         #endregion
     }
 }

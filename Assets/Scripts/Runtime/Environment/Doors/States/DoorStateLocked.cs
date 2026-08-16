@@ -9,7 +9,7 @@ namespace Runtime.Environment
 
         public void EnterState(DoorContext doorContext)
         {
-            Debug.Log("State: Door Blocked");
+            // Debug.Log("State: Door Blocked");
 
             if (doorContext.physicalCollider != null)
             {
@@ -26,7 +26,7 @@ namespace Runtime.Environment
             if (player.Keys && player.Keys.KeyCount >= doorContext.keysRequired)
             {
                 player.Keys.UseKey(doorContext.keysRequired);
-                Debug.Log("Door unlocked");
+                // Debug.Log("Door unlocked");
 
                 doorContext.TransitionToState(doorContext.UnlockedState);
             }
@@ -34,7 +34,7 @@ namespace Runtime.Environment
             {
                 var missingKeys = doorContext.keysRequired - player.Keys.KeyCount;
                 player.Keys.Shake();
-                Debug.Log($"Not enough keys! You need {missingKeys} more.");
+                // Debug.Log($"Not enough keys! You need {missingKeys} more.");
             }
         }
 

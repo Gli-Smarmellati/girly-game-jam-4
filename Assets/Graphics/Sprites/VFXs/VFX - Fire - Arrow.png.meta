@@ -138,12 +138,12 @@ TextureImporter:
       name: VFX - Fire - Arrow_0
       rect:
         serializedVersion: 2
-        x: 0
+        x: 1
         y: 0
-        width: 10
+        width: 7
         height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.9285714, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -162,10 +162,10 @@ TextureImporter:
         serializedVersion: 2
         x: 8
         y: 0
-        width: 9
+        width: 8
         height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.9375, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -182,12 +182,12 @@ TextureImporter:
       name: VFX - Fire - Arrow_2
       rect:
         serializedVersion: 2
-        x: 16
+        x: 17
         y: 0
-        width: 9
+        width: 7
         height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.9285714, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -204,12 +204,12 @@ TextureImporter:
       name: VFX - Fire - Arrow_3
       rect:
         serializedVersion: 2
-        x: 24
+        x: 25
         y: 0
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 7
+        height: 7
+      alignment: 9
+      pivot: {x: 0.9285714, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -226,7 +226,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 322f1677114efd64285e5f279d10800d
     internalID: 0
     vertices: []
     indices: 

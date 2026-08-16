@@ -159,10 +159,7 @@ namespace Runtime.Player
 
             _onLadder = true;
             if (other.TryGetComponent(out Ladder ladder))
-            {
-                Debug.Log($"Stepped on ladder: {ladder.name}\n", ladder);
                 _footstepsPlayer.ChangeGroundType(ladder.GetMaterial());
-            }
         }
 
         private void OnTriggerExit2D(Collider2D other)

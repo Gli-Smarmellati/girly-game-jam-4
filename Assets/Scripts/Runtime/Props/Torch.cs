@@ -1,4 +1,5 @@
 using CombatSystem.Runtime.Core;
+using CombatSystem.Runtime.Utility;
 using UnityEngine;
 using Runtime.Environment.Torch;
 using Runtime.VisualEffects;
@@ -48,9 +49,14 @@ namespace Runtime.Props
 
         private void CleanUp()
         {
+            if (TryGetComponent(out DamageOverTime dot))
+                Destroy(dot);
+
             Destroy(this);
             Destroy(_health);
-            if (TryGetComponent(out Collider2D col)) Destroy(col);
+
+            if (TryGetComponent(out Collider2D col))
+                Destroy(col);
         }
         #endregion
 
