@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 3582040415414223342}
   - component: {fileID: 6992868186230861607}
   - component: {fileID: 6338388778528101602}
+  - component: {fileID: 5491505649418704508}
   m_Layer: 10
   m_Name: Projectile - Seed
   m_TagString: Untagged
@@ -117,6 +118,37 @@ MonoBehaviour:
   m_allowCrossTriggerDetection: 0
   m_destroyOnContact: 1
   m_lifetime: 2
+--- !u!114 &5491505649418704508
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3627384892199878066}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 501607983
+      Data2: 1184380379
+      Data3: -1989710453
+      Data4: -917356404
+    Path: event:/SFX/Actions/Arrow Hit
+  Event: 
+  EventPlayTrigger: 9
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1 &3750990882993123684
 GameObject:
   m_ObjectHideFlags: 0

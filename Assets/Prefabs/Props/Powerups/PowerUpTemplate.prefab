@@ -311,7 +311,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Runtime.Utility.SpriteSwap
   m_SpriteRenderer: {fileID: 6826128090330051903}
-  m_Default: {fileID: -6525541352182380429, guid: 0356742b7c2c4aa4a98b9b90dab4d4dc, type: 3}
+  m_Default: {fileID: 7162243579802318061, guid: 0356742b7c2c4aa4a98b9b90dab4d4dc, type: 3}
   m_Swap: {fileID: -2236808645805726626, guid: 0356742b7c2c4aa4a98b9b90dab4d4dc, type: 3}
 --- !u!1 &4772747859686568171
 GameObject:
